@@ -1,0 +1,240 @@
+{
+ "snaps": [
+  {
+   "agencies": [
+    {
+     "address": "4019 NW 28th St",
+     "examples": "",
+     "from": 11,
+     "name": "HDC Rent a Car",
+     "rating": 5,
+     "to": 61,
+     "type": "Local"
+    },
+    {
+     "address": "",
+     "examples": "",
+     "from": 18,
+     "name": "Blue Auto Trading",
+     "rating": 5.5,
+     "to": 232,
+     "type": "Local"
+    },
+    {
+     "address": "3947 NW 26th St",
+     "examples": "",
+     "from": 19,
+     "name": "NU Car Rentals",
+     "rating": 5.9,
+     "to": 29,
+     "type": "Local"
+    },
+    {
+     "address": "4101 NW 28th St",
+     "examples": "",
+     "from": 23,
+     "name": "Zezgo",
+     "rating": 6.3,
+     "to": 108,
+     "type": "Local"
+    },
+    {
+     "address": "",
+     "examples": "",
+     "from": 26,
+     "name": "Zoom Rent A Car",
+     "rating": 6.3,
+     "to": 69,
+     "type": "Local"
+    },
+    {
+     "address": "3256 NW 24th Street Rd",
+     "examples": "",
+     "from": 37,
+     "name": "Carwiz",
+     "rating": 3.4,
+     "to": 101,
+     "type": "Local"
+    },
+    {
+     "address": "4111 NW 27th St",
+     "examples": "",
+     "from": 39,
+     "name": "U-Save",
+     "rating": 6.1,
+     "to": 208,
+     "type": "Local"
+    },
+    {
+     "address": "3901 NW 28th St",
+     "examples": "",
+     "from": 39,
+     "name": "RightCars",
+     "rating": 5.2,
+     "to": 120,
+     "type": "Local"
+    },
+    {
+     "address": "2875 NW 42nd Ave",
+     "examples": "Económico (Kia Rio) $39.59 · Compacto (Nissan Versa) $40.70 · Intermedio (Honda Civic) $42.92 · SUV grande (Toyota Highlander) $54.01",
+     "from": 41,
+     "name": "GO Rent A Car",
+     "rating": 4,
+     "to": 90,
+     "type": "Local"
+    },
+    {
+     "address": "3256 NW 24th Street Rd",
+     "examples": "Económico (Chevrolet Spark) y Compacto (Hyundai Accent / Toyota Yaris) $41.35",
+     "from": 14,
+     "name": "AddCar",
+     "rating": 4.2,
+     "to": 1035,
+     "type": "Local"
+    },
+    {
+     "address": "2175 NW 34th Ave",
+     "examples": "",
+     "from": 43,
+     "name": "Victory Car Rental",
+     "rating": 7.9,
+     "to": 74,
+     "type": "Local"
+    },
+    {
+     "address": "3939 NW 26th St",
+     "examples": "",
+     "from": 48,
+     "name": "Drive A Rent a Car",
+     "rating": 8.3,
+     "to": 149,
+     "type": "Local"
+    },
+    {
+     "address": "3275 NW 24th Street Rd",
+     "examples": "",
+     "from": 70,
+     "name": "Fox Rent A Car",
+     "rating": 7.6,
+     "to": 87,
+     "type": "Local"
+    },
+    {
+     "address": "",
+     "examples": "",
+     "from": 99,
+     "name": "Boutique Rent a Car",
+     "rating": 4.3,
+     "to": 154,
+     "type": "Local"
+    },
+    {
+     "address": "4019 NW 28th St",
+     "examples": "Sin precio publicado hoy",
+     "from": null,
+     "name": "Hub Rent a Car",
+     "rating": 4.2,
+     "to": null,
+     "type": "Local"
+    },
+    {
+     "address": "4019 NW 28th St",
+     "examples": "Sin precio publicado hoy",
+     "from": null,
+     "name": "Fly n Drive Rent a Car",
+     "rating": 5.3,
+     "to": null,
+     "type": "Local"
+    },
+    {
+     "address": "4120 NW 28th St",
+     "examples": "Sin precio publicado hoy",
+     "from": null,
+     "name": "Priceless",
+     "rating": 5.7,
+     "to": null,
+     "type": "Local"
+    },
+    {
+     "address": "3900 NW 25th St (Rental Car Center)",
+     "examples": "",
+     "from": 51,
+     "name": "Alamo",
+     "rating": 9.4,
+     "to": 543,
+     "type": "Grande"
+    },
+    {
+     "address": "3900 NW 25th St #414 (Rental Car Center)",
+     "examples": "",
+     "from": 54,
+     "name": "SIXT",
+     "rating": 8.5,
+     "to": 223,
+     "type": "Grande"
+    },
+    {
+     "address": "",
+     "examples": "",
+     "from": 70,
+     "name": "Budget",
+     "rating": 7.4,
+     "to": 346,
+     "type": "Grande"
+    },
+    {
+     "address": "",
+     "examples": "",
+     "from": 76,
+     "name": "Avis",
+     "rating": 7.8,
+     "to": 346,
+     "type": "Grande"
+    },
+    {
+     "address": "",
+     "examples": "",
+     "from": 94,
+     "name": "Hertz",
+     "rating": 8.9,
+     "to": 321,
+     "type": "Grande"
+    },
+    {
+     "address": "",
+     "examples": "",
+     "from": 186,
+     "name": "Enterprise",
+     "rating": 8.8,
+     "to": 872,
+     "type": "Grande"
+    }
+   ],
+   "categoryMin": {
+    "compacto": 40.7,
+    "economico": 39.59,
+    "intermedio": 42.92,
+    "suv": 54.01
+   },
+   "categoryWho": {
+    "compacto": "GO Rent A Car",
+    "economico": "GO Rent A Car",
+    "intermedio": "GO Rent A Car",
+    "suv": "GO Rent A Car"
+   },
+   "date": "2026-12-15",
+   "searchFrom": "2026-12-17",
+   "searchTo": "2026-12-25",
+   "source": "DiscoverCars (MIA)",
+   "summary": "Primera búsqueda. Las locales más baratas son HDC (desde $11), Blue Auto Trading ($18), NU Car ($19), Zezgo ($23) y Zoom ($26). Entre las locales con mejor rating están Drive A (8.3, desde $48) y Victory (7.9, desde $43). Los precios por categoría salen solo de las ofertas destacadas de la fuente, así que son orientativos."
+  }
+ ],
+ "cfg": {
+  "loopPrices": {
+   "compacto": null,
+   "economico": null,
+   "intermedio": null,
+   "suv": null
+  }
+ }
+}
