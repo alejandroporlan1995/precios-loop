@@ -702,25 +702,6 @@
      }
     },
     {
-     "name": "HDC Rent a Car",
-     "type": "Local",
-     "rating": null,
-     "cats": {},
-     "direct": {
-      "cats": {
-       "economico": 7,
-       "compacto": 7,
-       "intermedio": 8,
-       "grande": 10,
-       "suv": 13,
-       "suv_grande": 300,
-       "van": 300
-      },
-      "note": "Tarifa base sin impuestos ni seguros, que seguramente se cobran aparte en el mostrador. Así es como se ven tan baratos en los comparadores.",
-      "centro": "Sin sede en el centro: su oficina de Miami está en 4019 NW 28th St, en la zona del aeropuerto."
-     }
-    },
-    {
      "name": "Hub Rent a Car",
      "type": "Local",
      "rating": null,
@@ -771,23 +752,23 @@
     "van": "AddCar",
     "premium": "U-Save"
    },
-   "summary": "Búsqueda con retiro el 23-dic y devolución el 26-dic. En KAYAK, NU Car es la más barata en económico ($20,67/día), compacto e intermedio, y Fox en SUV ($43,33). En las webs propias, HDC publica la tarifa base más baja ($7/día, sin impuestos ni seguros) y NU Car la más baja con impuestos incluidos ($21,60/día). Varias rentadoras cobran en su web mucho más que en KAYAK (Fox, Mex, Zezgo, RightCars), y otras mucho menos (Carwiz, AddCar). En el centro de Miami solo hay cadenas grandes; la más barata es Hertz, con económico a $98,67/día.",
+   "summary": "Búsqueda con retiro el 23-dic y devolución el 26-dic. En KAYAK, NU Car es la más barata en económico ($20,67/día), compacto e intermedio, y Fox en SUV ($43,33). En las webs propias, NU Car es la más barata con impuestos incluidos ($21,60/día). Varias rentadoras cobran en su web mucho más que en KAYAK (Fox, Mex, Zezgo, RightCars), y otras mucho menos (Carwiz, AddCar). En el centro de Miami solo hay cadenas grandes; la más barata es Hertz, con económico a $98,67/día.",
    "categoryMinDirect": {
-    "economico": 7,
-    "compacto": 7,
-    "intermedio": 8,
-    "grande": 10,
-    "suv": 13,
+    "economico": 21.6,
+    "compacto": 21.87,
+    "intermedio": 22.14,
+    "grande": 32.47,
+    "suv": 39.49,
     "suv_grande": 50.0,
     "van": 36.0,
     "premium": 93
    },
    "categoryWhoDirect": {
-    "economico": "HDC Rent a Car",
-    "compacto": "HDC Rent a Car",
-    "intermedio": "HDC Rent a Car",
-    "grande": "HDC Rent a Car",
-    "suv": "HDC Rent a Car",
+    "economico": "NU Car",
+    "compacto": "NU Car",
+    "intermedio": "NU Car",
+    "grande": "Carwiz",
+    "suv": "Senda",
     "suv_grande": "Senda",
     "van": "Senda",
     "premium": "AddCar"

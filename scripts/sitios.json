@@ -26,7 +26,6 @@
   "United Rent A Car": "united-rent-a-car.com",
   "Zoom Rent A Car": "zoomrentals.com",
   "Victory": "victoryrentalcar.com",
-  "HDC Rent a Car": "hdcrentacar.com",
   "Hub Rent a Car": "hubrentacar.com",
   "Priceless": "pricelesscarrental.com",
   "RightCars": "right-cars.com",
@@ -95,10 +94,6 @@
    "note": "Su web no deja cotizar 3 días en esas fechas: pide un alquiler mínimo de 4 días (también lo rechazó con 4) y deriva a WhatsApp.",
    "centro": "Ofrece 'Miami y alrededores' con entrega en hotel, puerto y estación Brightline (centro)."
   },
-  "HDC Rent a Car": {
-   "note": "Tarifa base sin impuestos ni seguros, que seguramente se cobran aparte en el mostrador. Así es como se ven tan baratos en los comparadores.",
-   "centro": "Sin sede en el centro: su oficina de Miami está en 4019 NW 28th St, en la zona del aeropuerto."
-  },
   "Hub Rent a Car": {
    "note": "En su web dice 'No Rates Found': no tiene tarifas para esas fechas en el aeropuerto. Comparte dirección en Miami Beach con Stride (2609 Collins Ave).",
    "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach."
@@ -115,5 +110,8 @@
    "note": "Mejor precio por día en su web. Sale más del doble que en KAYAK (ahí económico ~$30/día).",
    "centro": "Sin sede en el centro según KAYAK; en su web cotizado solo en el aeropuerto."
   }
+ },
+ "excluidas": {
+  "HDC Rent a Car": "Excluida por pedido del dueño: publica tarifas sin impuestos ni cargos, así que no son comparables."
  }
 }

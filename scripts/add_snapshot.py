@@ -20,7 +20,7 @@ fecha, desde, hasta, archivo, resumen = args[:5]
 dias = (date.fromisoformat(hasta) - date.fromisoformat(desde)).days
 K = ['economico', 'compacto', 'intermedio', 'grande', 'suv', 'suv_grande', 'van', 'premium']
 NOMBRES = {"MEXRENTACAR": "Mex Rent A Car", "GREEN MOTION": "Green Motion", "ADDCAR RENTAL": "AddCar", "SURPRICE CAR RENTAL": "Surprice", "DRIVUS": "Drivus", "Enterprise Rent-A-Car": "Enterprise", "drive365": "Drive365", "Autounion Car Rental": "Autounion", "Routes Car & Truck Rentals": "Routes", "CarWiz": "Carwiz", "Sixt": "SIXT", "Right Cars": "RightCars"}
-EXCLUIR = {"Turo", "DISCOUNT.QUEBEC"}
+EXCLUIR = {"Turo", "DISCOUNT.QUEBEC", "HDC Rent A Car", "HDC Rent a Car", "HDC RENT A CAR"}
 GRANDES = {"Alamo", "Enterprise", "National", "Avis", "Budget", "Payless", "Hertz", "Dollar", "Thrifty", "SIXT", "Europcar"}
 
 data = json.load(open('data.json', encoding='utf-8'))
@@ -35,7 +35,7 @@ def leer_kayak(path):
         if ':' not in part:
             continue
         n, v = part.rsplit(':', 1); n = n.strip()
-        if n in EXCLUIR:
+        if n in EXCLUIR or n.upper().startswith('HDC'):
             continue
         n = NOMBRES.get(n, n)
         cats = {k: round(int(x) / dias, 2) for k, x in zip(K, v.strip().split(',')) if x.strip()}
@@ -62,13 +62,15 @@ if loop and loop.get('cats'):
     if loop.get('note'):
         data['cfg']['loopNote'] = loop['note']
 for n, r in directo.items():
+    if n in EXCLUIR or n.upper().startswith('HDC'):
+        continue
     a = by.get(n) or by.setdefault(n, {"name": n, "type": "Grande" if n in GRANDES else "Local", "rating": ratings.get(n), "cats": {}})
     if a not in ag:
         ag.append(a)
     a['direct'] = {"cats": r.get('cats', {}), "note": r.get('note', ''), "centro": r.get('centro', '')}
 # notas de rentadoras no cotizadas hoy en su web: se arrastran sin precio
 for o in anterior.get('agencies', []):
-    if o.get('direct') and o['name'] not in directo:
+    if o.get('direct') and o['name'] not in directo and not o['name'].upper().startswith('HDC'):
         a = by.get(o['name'])
         if a is None:
             a = {"name": o['name'], "type": o.get('type', 'Local'), "rating": o.get('rating'), "cats": {}}
