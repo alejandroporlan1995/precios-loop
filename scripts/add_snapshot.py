@@ -77,6 +77,11 @@ for o in anterior.get('agencies', []):
             ag.append(a); by[a['name']] = a
         a['direct'] = {"cats": {}, "note": "(dato anterior, hoy no se cotizó su web) " + o['direct'].get('note', ''), "centro": o['direct'].get('centro', '')}
 
+# valoraciones de Google: se arrastran de la búsqueda anterior (se actualizan a mano o con --google)
+gprev = {a['name']: a.get('google') for a in anterior.get('agencies', []) if a.get('google')}
+for a in ag:
+    if a['name'] in gprev and not a.get('google'):
+        a['google'] = gprev[a['name']]
 cmin, cwho = minimos(ag)
 dmin, dwho = minimos([a for a in ag if a.get('direct')], lambda a: a['direct']['cats'])
 snap = {"date": fecha, "search": {"location": "Aeropuerto de Miami (MIA)", "from": desde, "to": hasta, "days": dias, "time": "10:00"},
@@ -88,6 +93,10 @@ if '--centro' in opt:
     c = leer_kayak(opt['--centro'])
     for a in c:
         a['type'] = 'Grande' if a['name'] in GRANDES else a['type']
+    gc = {a['name']: a.get('google') for a in anterior.get('centro', {}).get('agencies', []) if a.get('google')}
+    for a in c:
+        if a['name'] in gc:
+            a['google'] = gc[a['name']]
     m, w = minimos(c)
     snap['centro'] = {"source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)", "note": "Sucursales del centro de Miami (Downtown/Brickell).", "agencies": c, "categoryMin": m, "categoryWho": w}
 elif anterior.get('centro'):
