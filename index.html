@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Precios de la competencia Loop Miami</title>
-<meta name="claude:search" content="Tablero de precios de la competencia para una rentadora de autos en Miami. Muestra el precio por día de cada agencia, la comparación por categoría con las tarifas propias, la evolución histórica y los cambios del día. Se actualiza con una búsqueda diaria y tiene un panel para configurar qué competidores seguir.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="claude:search" content="Tablero de precios de la competencia para una rentadora de autos en Miami, separado por categoría de auto. Muestra el precio por día de cada agencia en una búsqueda con fechas reales, un mapa de precios por categoría, los cambios del día y la evolución histórica.">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaf0);--mute:light-dark(#5b6170,#9aa1b0);--line:light-dark(#e3e5ea,#262b35);--card:light-dark(#f6f7f9,#161a22);--red:light-dark(#c1121f,#ff5a66);--blue:light-dark(#0b4f8a,#5aa9f0);--soft:light-dark(#e8f0f8,#16263a)}
@@ -16,17 +15,15 @@ h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 section{padding:36px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(24px,3.2vw,32px);margin-bottom:6px}
-.sub{color:var(--mute);font-size:15px;margin:0 0 20px}
-button,input,select,textarea{font:inherit;font-size:16px}
+.sub{color:var(--mute);font-size:15px;margin:0 0 20px;max-width:75ch}
+button,select{font:inherit;font-size:16px}
 button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
-button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+select{min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-input,select,textarea{min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
-pre,.scroll{overflow-x:auto}
+.scroll{overflow-x:auto}
+.empty{color:var(--mute);font-size:15px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start!important}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 
@@ -37,67 +34,84 @@ pre,.scroll{overflow-x:auto}
 .top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
 .top a{color:#fff;text-decoration:none;opacity:.9}
 .top a:hover{opacity:1;text-decoration:underline}
-.hero{padding-block:36px 28px}
-.hero h1{font-size:clamp(30px,4.6vw,50px);max-width:20ch}
+.hero{padding-block:32px 28px}
+.hero h1{font-size:clamp(30px,4.6vw,50px);max-width:22ch}
 .meta{color:var(--mute);font-size:15px;margin:12px 0 0}
-.status{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:6px 12px;border-radius:99px;background:var(--soft);font-size:14px}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--blue)}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:26px}
+.catbar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
+.pills button{flex:none;border-radius:99px}
+.pills button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:24px}
 .kpi{background:var(--bg);padding:18px}
 .kpi b{display:block;font-size:clamp(28px,3.6vw,40px);line-height:1.05;font-weight:700}
 .kpi span{color:var(--mute);font-size:14px}
 .kpi .acc{color:var(--red)}
 </style>
 <header class="top"><div class="wrap">
-  <div class="brand">Loop Rent a Car · Radar de precios</div>
-  <nav><a href="#mercado">Mercado</a><a href="#categorias">Categorías</a><a href="#cambios">Cambios</a><a href="#historial">Historial</a><a href="#detalle">Detalle</a></nav>
+  <div class="brand">Loop Rent a Car · Precios de la competencia</div>
+  <nav><a href="#mercado">Mercado</a><a href="#mapa">Mapa de precios</a><a href="#categorias">Categorías</a><a href="#cambios">Cambios</a><a href="#historial">Historial</a></nav>
 </div></header>
+<div class="catbar"><div class="wrap"><div class="pills" id="pills" role="group" aria-label="Categoría de auto"></div></div></div>
 <div class="wrap hero">
   <h1 id="title">Cargando los precios de hoy…</h1>
   <p class="meta" id="meta"></p>
-    <div class="kpis" id="kpis"></div>
+  <div class="kpis" id="kpis"></div>
 </div>
 
 <style>
 .bars{display:grid;gap:6px}
-.row{display:grid;grid-template-columns:minmax(110px,190px) minmax(0,1fr) 92px;gap:12px;align-items:center;font-size:15px}
+.row{display:grid;grid-template-columns:minmax(110px,200px) minmax(0,1fr) 84px;gap:12px;align-items:center;font-size:15px}
 .track{position:relative;height:24px;background:var(--card);border-radius:4px}
-.rng{position:absolute;top:9px;height:6px;border-radius:3px;background:light-dark(#c9d6e6,#2b3b52)}
-.from{position:absolute;top:2px;width:20px;height:20px;border-radius:50%;margin-left:-10px;background:var(--blue);border:2px solid var(--bg)}
-.row.big .from{background:var(--mute)}
-.row.top1 .from{background:var(--red)}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--blue)}
+.row.big .fill{background:var(--mute)}
+.row.top1 .fill{background:var(--red)}
 .row .v{text-align:end;font-variant-numeric:tabular-nums}
 .row .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.loopline{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--red)}
+.loopline{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
 .legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin:0 0 14px}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
 .seg{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 </style>
 <section id="mercado"><div class="wrap">
-  <h2>Precio por día de cada competidor</h2>
-  <p class="sub">El punto marca el precio "desde" y la barra llega hasta el precio más alto publicado. La escala está cortada en $300 para que se lean las locales.</p>
+  <h2 id="mkTitle">Precio por día de cada competidor</h2>
+  <p class="sub">El auto más barato que ofrece cada agencia en esta categoría, en dólares por día. Las barras se cortan en el triple del más barato, para que se lean las diferencias.</p>
   <div class="seg" role="group" aria-label="Filtrar agencias">
-    <button data-f="all" aria-pressed="true">Todas</button><button data-f="Local" aria-pressed="false">Locales</button><button data-f="Grande" aria-pressed="false">Grandes</button>
+    <button data-f="all" aria-pressed="true">Todas</button><button data-f="Local" aria-pressed="false">Locales</button><button data-f="Grande" aria-pressed="false">Cadenas grandes</button>
   </div>
-  <div class="legend"><span><i style="background:var(--red)"></i>La más barata</span><span><i style="background:var(--blue)"></i>Local (fuera del aeropuerto)</span><span><i style="background:var(--mute)"></i>Cadena grande</span><span id="lgLoop" hidden><i style="background:var(--red);border-radius:0;width:3px"></i>Tu precio económico</span></div>
+  <div class="legend"><span><i style="background:var(--red)"></i>La más barata</span><span><i style="background:var(--blue)"></i>Agencia local</span><span><i style="background:var(--mute)"></i>Cadena grande</span><span id="lgLoop" hidden><i style="background:var(--ink);width:3px"></i>Tu precio</span></div>
   <div class="bars" id="bars"></div>
 </div></section>
 
 <style>
+.mx{border-collapse:collapse;font-size:14px;width:100%;min-width:860px}
+.mx th,.mx td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mx th{color:var(--mute);font-weight:600;cursor:pointer;position:sticky;top:0;background:var(--bg)}
+.mx th:first-child,.mx td:first-child{text-align:start;position:sticky;left:0;background:var(--bg);z-index:1}
+.mx td.c{border-radius:4px}
+.mx td.best{color:var(--red);font-weight:700}
+.mx th.sel{color:var(--blue)}.mx td.sel{box-shadow:inset 2px 0 var(--blue),inset -2px 0 var(--blue)}
+.mx .tag{font-size:12px;color:var(--mute);margin-left:6px}
+</style>
+<section id="mapa"><div class="wrap">
+  <h2>Mapa de precios por categoría</h2>
+  <p class="sub">Cada celda es el precio por día del auto más barato de esa agencia en esa categoría. El tono más intenso marca lo más barato de cada columna, y en rojo va el mínimo. Tocá un encabezado para ordenar.</p>
+  <div class="scroll"><table class="mx" id="mx"></table></div>
+</div></section>
+
+<style>
 .cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.cat{background:var(--card);border-radius:12px;padding:18px}
-.cat h3{font-size:19px;margin-bottom:12px}
-.cmp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px;align-items:center}
-.cmp .bar{height:10px;border-radius:5px;background:var(--blue)}
-.cmp .bar.l{background:var(--red)}
-.verdict{margin-top:12px;font-size:15px}
+.cat{background:var(--card);border-radius:12px;padding:18px;border:2px solid transparent;cursor:pointer;text-align:start;font:inherit;color:inherit;display:block;width:100%;min-height:0}
+.cat[aria-pressed=true]{border-color:var(--blue)}
+.cat h3{font-size:19px;margin-bottom:8px}
+.cat .big{font-size:30px;font-weight:700;line-height:1.1}
+.cat .who{color:var(--mute);font-size:14px}
+.verdict{margin-top:10px;font-size:15px}
 .verdict b{color:var(--red)}
-.empty{color:var(--mute);font-size:15px}
 </style>
 <section id="categorias"><div class="wrap">
-  <h2>Loop contra el más barato, por categoría</h2>
-  <p class="sub" id="catSub">Las tarifas de Loop todavía no están cargadas.</p>
+  <h2>El más barato de cada categoría</h2>
+  <p class="sub" id="catSub"></p>
   <div class="cats" id="cats"></div>
 </div></section>
 
@@ -116,168 +130,131 @@ pre,.scroll{overflow-x:auto}
 
 <style>
 .hctl{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-bottom:14px}
-.hctl label{display:grid;gap:4px;font-size:14px;color:var(--mute);width:min(320px,100%)}
+.hctl label{display:grid;gap:4px;font-size:14px;color:var(--mute);width:min(300px,100%)}
 #hsvg{width:100%;height:280px;display:block}
+footer{padding:28px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer p{margin:0 0 8px;max-width:90ch}
 </style>
 <section id="historial"><div class="wrap">
-  <h2>Cómo se movió el precio "desde"</h2>
-  <p class="sub">Cada búsqueda diaria suma un punto. Elegí una agencia para ver su evolución.</p>
-  <div class="hctl"><label>Agencia<select id="hsel"></select></label></div>
+  <h2>Cómo se movió el precio</h2>
+  <p class="sub">Cada búsqueda diaria suma un punto. La línea punteada es el más barato del mercado en esa categoría.</p>
+  <div class="hctl"><label>Agencia<select id="hsel"></select></label><label>Categoría<select id="hcat"></select></label></div>
   <svg id="hsvg" role="img" aria-label="Evolución del precio"></svg>
 </div></section>
 
-<style>
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-weight:600;color:var(--mute);font-size:14px;cursor:pointer;white-space:nowrap}
-td.num{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
-.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:13px;background:var(--soft)}
-.dctl{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.dctl input{max-width:320px}
-</style>
-<section id="detalle"><div class="wrap">
-  <h2>Detalle completo</h2>
-  <p class="sub">Tocá un encabezado para ordenar.</p>
-  <div class="dctl"><input id="q" type="search" placeholder="Buscar agencia o dirección" aria-label="Buscar"></div>
-  <table class="stack"><thead><tr><th data-k="name">Agencia</th><th data-k="from">Desde</th><th data-k="to">Hasta</th><th data-k="rating">Rating</th><th data-k="type">Tipo</th><th data-k="examples">Ejemplos por categoría</th><th data-k="address">Dirección</th></tr></thead><tbody id="tb"></tbody></table>
-</div></section>
-
-<style>
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
-.box{background:var(--card);border-radius:12px;padding:20px}
-.box h3{font-size:20px;margin-bottom:6px}
-.box p{color:var(--mute);font-size:15px;margin:0 0 14px}
-.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.prices label,.box label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
-.comp{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.chip{display:inline-flex;align-items:center;gap:4px;padding:4px 4px 4px 12px;border-radius:99px;background:var(--bg);border:1px solid var(--line);font-size:14px}
-.chip button{min-height:32px;width:32px;padding:0;border:0;background:none;font-size:18px;line-height:1}
-.addrow{display:flex;gap:8px}
-.saved{color:var(--blue);font-size:14px;min-height:20px;margin-top:8px}
-textarea{min-height:110px;resize:vertical}
-footer{padding:28px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-</style>
-
-<footer><div class="wrap" id="foot">Fuente principal: DiscoverCars (precios publicados para la búsqueda de referencia). Los precios de alquiler varían según las fechas, así que compará siempre con la misma búsqueda.</div></footer>
+<footer><div class="wrap"><p id="method"></p><p>Los precios cambian según las fechas, así que todas las búsquedas usan la misma regla: retiro dentro de 7 días a las 10:00 en el aeropuerto de Miami, por 3 días.</p></div></footer>
 
 <script>
 {
-const CATS=[["economico","Económico"],["compacto","Compacto"],["intermedio","Intermedio"],["suv","SUV"]];
+const CATS=[["economico","Económico"],["compacto","Compacto"],["intermedio","Intermedio"],["grande","Full-size"],["suv","SUV"],["suv_grande","SUV grande"],["van","Minivan"],["premium","Premium"]];
+const CN=Object.fromEntries(CATS);const cl=k=>k.startsWith("suv")?CN[k]:CN[k].toLowerCase();
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const usd=n=>n==null||n===""||isNaN(n)?"—":"$"+(Math.round(n*100)/100).toLocaleString("es-AR",{minimumFractionDigits:n%1?2:0,maximumFractionDigits:2});
-const fdate=d=>{if(!d)return"";const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("es-AR",{day:"numeric",month:"short",year:"numeric"})};
-let snaps=[],cfg={loopPrices:{},competitors:[],instructions:""},cfgVer=null,filter="all",sortK="from",sortDir=1,db=null;
+const usd=n=>n==null||n===""||isNaN(n)?"—":(n<0?"-":"")+"$"+Math.abs(n).toLocaleString("es-AR",{minimumFractionDigits:Math.abs(n)%1?2:0,maximumFractionDigits:2});
+const fdate=d=>{if(!d)return"";const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("es-AR",{day:"numeric",month:"short"})};
+let snaps=[],cfg={loopPrices:{}},cat="economico",filter="all",sortK=null,sortDir=1;
+const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
+const price=(a,k)=>a?.cats?.[k]??null;
+const lp=k=>{const v=+cfg.loopPrices?.[k];return v>0?v:null};
 
-function latest(){return snaps[snaps.length-1]}
-function prev(){return snaps[snaps.length-2]}
+function renderPills(){
+  const s=latest(),has=new Set(CATS.map(c=>c[0]).filter(k=>(s?.agencies||[]).some(a=>price(a,k)!=null)));
+  $("pills").innerHTML=CATS.filter(([k])=>has.has(k)).map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===cat}">${l}</button>`).join("");
+}
 
 function render(){
   const s=latest();
-  if(!s){$("title").textContent="Todavía no hay búsquedas guardadas";$("meta").textContent="La primera búsqueda automática va a cargar los datos acá.";return}
-  const ag=(s.agencies||[]).filter(a=>a&&a.name);
-  const priced=ag.filter(a=>a.from!=null);
-  const locals=priced.filter(a=>a.type==="Local").sort((a,b)=>a.from-b.from);
-  const cheapest=[...priced].sort((a,b)=>a.from-b.from)[0];
-  $("title").textContent=cheapest?`${cheapest.name} es la más barata hoy: desde ${usd(cheapest.from)} por día`:"Precios de la competencia";
-  $("meta").textContent=`Actualizado el ${fdate(s.date)} · Búsqueda de referencia: ${s.searchFrom?fdate(s.searchFrom):"?"} a ${s.searchTo?fdate(s.searchTo):"?"} · ${ag.length} agencias · Fuente: ${s.source||"—"}`;
-  const avgL=locals.length?locals.reduce((t,a)=>t+a.from,0)/locals.length:null;
-  const big=priced.filter(a=>a.type==="Grande");
-  const avgB=big.length?big.reduce((t,a)=>t+a.from,0)/big.length:null;
-  const lp=+cfg.loopPrices?.economico||null, cm=s.categoryMin?.economico;
-  const k=[
-    [usd(cheapest?.from),`Precio más bajo · ${cheapest?.name||""}`],
-    [usd(avgL),`Promedio "desde" de ${locals.length} locales`],
-    [usd(avgB),`Promedio "desde" de ${big.length} cadenas grandes`],
-    lp&&cm!=null?[(lp-cm>0?"+":"")+usd(lp-cm).replace("$-","-$"),`Loop económico vs. el más barato (${usd(cm)})`,true]:["—","Tarifas de Loop sin cargar"]
-  ];
+  if(!s){$("title").textContent="Todavía no hay búsquedas guardadas";return}
+  renderPills();
+  const ag=(s.agencies||[]).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat));
+  const best=ag[0],L=ag.filter(a=>a.type==="Local"),B=ag.filter(a=>a.type==="Grande");
+  const avg=x=>x.length?x.reduce((t,a)=>t+price(a,cat),0)/x.length:null;
+  $("title").textContent=best?`${best.name} es la más barata en ${cl(cat)}: ${usd(price(best,cat))} por día`:`Sin ofertas en ${CN[cat]}`;
+  const sr=s.search||{};
+  $("meta").textContent=`Búsqueda del ${fdate(s.date)}: ${sr.location||"MIA"}, retiro el ${fdate(sr.from)} y devolución el ${fdate(sr.to)} (${sr.days||"?"} días) · ${(s.agencies||[]).length} agencias · Fuente: ${s.source||"—"}`;
+  const me=lp(cat);
+  const k=[[usd(price(best,cat)),`Más barato · ${best?.name||""}`],[usd(avg(L)),`Promedio de ${L.length} agencias locales`],[usd(avg(B)),`Promedio de ${B.length} cadenas grandes`],
+    me&&best?[(me-price(best,cat)>0?"+":"")+usd(me-price(best,cat)),`Loop (${usd(me)}) vs. el más barato`,true]:["—","Tarifa de Loop sin cargar"]];
   $("kpis").innerHTML=k.map(x=>`<div class="kpi"><b class="${x[2]?"acc":""}">${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("");
-  renderBars(ag,cheapest,lp);renderCats(s);renderChanges();renderHistSel();renderTable();
+  $("mkTitle").textContent=`Precio por día en ${cl(cat)}`;
+  renderBars(ag,best,me);renderMatrix();renderCats();renderChanges();renderHist();
+  $("method").textContent=s.priceNote||"";
 }
 
-function renderBars(ag,cheapest,lp){
-  const MAX=300,pct=v=>Math.min(v,MAX)/MAX*100;
-  const list=ag.filter(a=>filter==="all"||a.type===filter).sort((a,b)=>(a.from??1e9)-(b.from??1e9));
-  $("lgLoop").hidden=!lp;
-  $("bars").innerHTML=list.map(a=>{
-    const has=a.from!=null;
-    return `<div class="row ${a.type==="Grande"?"big":""} ${cheapest&&a.name===cheapest.name?"top1":""}"><span class="n" title="${esc(a.name)}">${esc(a.name)}</span><div class="track">${has?`<div class="rng" style="left:${pct(a.from)}%;width:${Math.max(pct(a.to??a.from)-pct(a.from),0)}%"></div><div class="from" style="left:${pct(a.from)}%"></div>`:""}${lp?`<div class="loopline" style="left:${pct(lp)}%" title="Loop económico"></div>`:""}</div><span class="v">${has?esc(usd(a.from))+(a.to!=null?"–"+esc(usd(a.to)):""):"sin precio"}</span></div>`}).join("")||`<p class="empty">No hay agencias en este filtro.</p>`;
+function renderBars(ag,best,me){
+  const list=ag.filter(a=>filter==="all"||a.type===filter),MAX=Math.max((price(best,cat)||1)*3,me||0),pct=v=>Math.min(v,MAX)/MAX*100;
+  $("lgLoop").hidden=!me;
+  $("bars").innerHTML=list.map(a=>{const v=price(a,cat);return `<div class="row ${a.type==="Grande"?"big":""} ${a===best?"top1":""}"><span class="n" title="${esc(a.name)}">${esc(a.name)}</span><div class="track"><div class="fill" style="width:${pct(v)}%"></div>${me?`<div class="loopline" style="left:${pct(me)}%"></div>`:""}</div><span class="v">${esc(usd(v))}</span></div>`}).join("")||`<p class="empty">No hay agencias en este filtro.</p>`;
 }
 
-function renderCats(s){
-  const cm=s.categoryMin||{},cw=s.categoryWho||{};
-  const any=CATS.some(([k])=>+cfg.loopPrices?.[k]);
-  $("catSub").textContent=any?"Comparado con el precio más bajo que encontró la última búsqueda en cada categoría.":"Las tarifas de Loop todavía no están cargadas.";
-  $("cats").innerHTML=CATS.map(([k,l])=>{
-    const c=cm[k],me=+cfg.loopPrices?.[k]||null,mx=Math.max(c||0,me||0)||1;
-    let v="";
-    if(me&&c!=null){const d=me-c,p=d/c*100;v=d>0?`Loop está <b>${esc(usd(d))} más caro</b> (${p.toFixed(0)}%)`:d<0?`Loop está ${esc(usd(-d))} más barato (${(-p).toFixed(0)}%)`:"Mismo precio que el más barato"}
-    return `<div class="cat"><h3>${l}</h3>${c==null&&!me?`<p class="empty">Sin datos en esta búsqueda.</p>`:`<div class="cmp"><span>Mercado</span><div class="bar" style="width:${(c||0)/mx*100}%"></div><span></span><span style="font-size:14px;color:var(--mute)">${esc(usd(c))}${cw[k]?" · "+esc(cw[k]):""}</span><span>Loop</span><div class="bar l" style="width:${(me||0)/mx*100}%"></div><span></span><span style="font-size:14px;color:var(--mute)">${me?esc(usd(me)):"sin cargar"}</span></div><p class="verdict">${v}</p>`}</div>`}).join("");
+function renderMatrix(){
+  const s=latest(),cs=CATS.filter(([k])=>(s.agencies||[]).some(a=>price(a,k)!=null));
+  const mins=Object.fromEntries(cs.map(([k])=>{const v=(s.agencies||[]).map(a=>price(a,k)).filter(x=>x!=null);return [k,[Math.min(...v),Math.max(...v)]]}));
+  const sk=sortK||cat;
+  const rows=[...(s.agencies||[])].sort((a,b)=>sk==="name"?a.name.localeCompare(b.name)*sortDir:((price(a,sk)??1e9)-(price(b,sk)??1e9))*sortDir);
+  const loopRow=cs.some(([k])=>lp(k))?`<tr><td><b>Loop (tus tarifas)</b></td>${cs.map(([k])=>`<td class="${k===cat?"sel":""}"><b>${esc(usd(lp(k)))}</b></td>`).join("")}</tr>`:"";
+  $("mx").innerHTML=`<thead><tr><th data-s="name">Agencia</th>${cs.map(([k,l])=>`<th data-s="${k}" class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${loopRow}${rows.map(a=>`<tr><td>${esc(a.name)}<span class="tag">${a.type==="Grande"?"grande":"local"}${a.rating?" · "+esc(Number(a.rating).toFixed(1)):""}</span></td>${cs.map(([k])=>{const v=price(a,k);if(v==null)return `<td class="${k===cat?"sel":""}" style="color:var(--mute)">·</td>`;const[mn,mx]=mins[k],t=mx>mn?1-(Math.log(v)-Math.log(mn))/(Math.log(mx)-Math.log(mn)):1;return `<td class="c ${v===mn?"best":""} ${k===cat?"sel":""}" style="background:color-mix(in srgb,var(--blue) ${Math.round(t*28)}%,transparent)">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")}</tbody>`;
+}
+
+function renderCats(){
+  const s=latest(),cm=s.categoryMin||{},cw=s.categoryWho||{};
+  const any=CATS.some(([k])=>lp(k));
+  $("catSub").textContent=any?"Comparado con tus tarifas. Tocá una categoría para ver todo el tablero en esa categoría.":"Tocá una categoría para ver todo el tablero en esa categoría. Cuando cargues las tarifas de Loop, acá vas a ver si estás por encima o por debajo del mercado.";
+  $("cats").innerHTML=CATS.filter(([k])=>cm[k]!=null).map(([k,l])=>{const c=cm[k],me=lp(k);let v="";
+    if(me){const d=me-c,p=d/c*100;v=d>0?`Loop está <b>${esc(usd(d))} más caro</b> por día (${p.toFixed(0)}%)`:d<0?`Loop está ${esc(usd(-d))} más barato (${(-p).toFixed(0)}%)`:"Loop iguala al más barato"}
+    return `<button class="cat" data-k="${k}" aria-pressed="${k===cat}"><h3>${l}</h3><div class="big">${esc(usd(c))}<span style="font-size:15px;font-weight:400"> /día</span></div><div class="who">${esc(cw[k]||"")}</div>${v?`<p class="verdict">${v}</p>`:""}</button>`}).join("");
 }
 
 function renderChanges(){
   const s=latest(),p=prev();
-  const sm=s.summary;$("summary").hidden=!sm;$("summary").textContent=sm||"";
-  if(!p){$("chgSub").textContent="Hay una sola búsqueda guardada. Desde mañana vas a ver acá las subas, bajas y agencias nuevas.";$("chg").innerHTML="";return}
-  $("chgSub").textContent=`Comparación entre el ${fdate(p.date)} y el ${fdate(s.date)}.`;
+  $("summary").hidden=!s.summary;$("summary").textContent=s.summary||"";
+  if(!p){$("chgSub").textContent="Hay una sola búsqueda guardada. Desde la próxima vas a ver acá las subas, bajas y agencias nuevas en "+cl(cat)+".";$("chg").innerHTML="";return}
+  $("chgSub").textContent=`${CN[cat]}: comparación entre la búsqueda del ${fdate(p.date)} y la del ${fdate(s.date)}. Se muestran los cambios de más del 5%.`;
   const pm=new Map((p.agencies||[]).map(a=>[a.name,a])),out=[];
-  for(const a of s.agencies||[]){const o=pm.get(a.name);
-    if(!o){out.push([a.name,"Nueva en la búsqueda","",0]);continue}
-    if(a.from!=null&&o.from!=null&&a.from!==o.from){const d=a.from-o.from;out.push([a.name,`${usd(o.from)} → ${usd(a.from)}`,d>0?"up":"down",Math.abs(d)])}}
-  const cur=new Set((s.agencies||[]).map(a=>a.name));
-  for(const o of p.agencies||[])if(!cur.has(o.name))out.push([o.name,"Ya no aparece","",0]);
+  for(const a of s.agencies||[]){const v=price(a,cat);if(v==null)continue;const o=price(pm.get(a.name),cat);
+    if(o==null){out.push([a.name,`Nueva en esta categoría: ${usd(v)}`,"",1e6]);continue}
+    const d=v-o;if(Math.abs(d)/o>0.05)out.push([a.name,`${usd(o)} → ${usd(v)} (${d>0?"+":""}${(d/o*100).toFixed(0)}%)`,d>0?"up":"down",Math.abs(d)])}
+  for(const o of p.agencies||[])if(price(o,cat)!=null&&price((s.agencies||[]).find(a=>a.name===o.name),cat)==null)out.push([o.name,"Ya no ofrece esta categoría","",0]);
   out.sort((a,b)=>b[3]-a[3]);
-  $("chg").innerHTML=out.length?out.map(x=>`<div><span>${esc(x[0])}</span><span class="${x[2]}">${x[2]==="up"?"Subió ":x[2]==="down"?"Bajó ":""}${esc(x[1])}</span></div>`).join(""):`<p class="empty">Sin cambios en los precios "desde".</p>`;
+  $("chg").innerHTML=out.length?out.map(x=>`<div><span>${esc(x[0])}</span><span class="${x[2]}">${x[2]==="up"?"Subió ":x[2]==="down"?"Bajó ":""}${esc(x[1])}</span></div>`).join(""):`<p class="empty">Sin cambios importantes en esta categoría.</p>`;
 }
 
-function renderHistSel(){
-  const names=[...new Set(snaps.flatMap(s=>(s.agencies||[]).filter(a=>a.from!=null).map(a=>a.name)))].sort((a,b)=>a.localeCompare(b));
-  const sel=$("hsel"),cur=sel.value;
-  sel.innerHTML=names.map(n=>`<option>${esc(n)}</option>`).join("");
-  const c=[...priceSorted()][0];
-  sel.value=names.includes(cur)?cur:(c||names[0]||"");drawHist();
+function renderHist(){
+  const hs=$("hsel"),hc=$("hcat");
+  const names=[...new Set(snaps.flatMap(s=>(s.agencies||[]).map(a=>a.name)))].sort((a,b)=>a.localeCompare(b));
+  const cur=hs.value;hs.innerHTML=names.map(n=>`<option>${esc(n)}</option>`).join("");
+  const bestNow=(latest().agencies||[]).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat))[0]?.name;
+  hs.value=names.includes(cur)?cur:(bestNow||names[0]);
+  hc.innerHTML=CATS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");hc.value=cat;drawHist();
 }
-function priceSorted(){return (latest()?.agencies||[]).filter(a=>a.from!=null&&a.type==="Local").sort((a,b)=>a.from-b.from).map(a=>a.name)}
 
 function drawHist(){
-  const svg=$("hsvg"),W=svg.clientWidth||600,H=280,pad={l:52,r:16,t:16,b:34},name=$("hsel").value;
-  const pts=snaps.map(s=>{const a=(s.agencies||[]).find(x=>x.name===name);return a&&a.from!=null?{d:s.date,v:a.from}:null}).filter(Boolean);
-  const lp=+cfg.loopPrices?.economico||null;
-  if(!pts.length){svg.innerHTML=`<text x="${pad.l}" y="40" fill="currentColor" opacity=".6" font-size="15">Sin datos para esta agencia.</text>`;return}
-  const vals=pts.map(p=>p.v).concat(lp?[lp]:[]),mx=Math.max(...vals)*1.15||1;
+  const svg=$("hsvg"),W=svg.clientWidth||600,H=280,pad={l:56,r:16,t:16,b:34},name=$("hsel").value,k=$("hcat").value;
+  const pts=snaps.map(s=>{const a=(s.agencies||[]).find(x=>x.name===name);const v=price(a,k);return v!=null?{d:s.date,v,m:s.categoryMin?.[k]}:null}).filter(Boolean);
+  if(!pts.length){svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=`<text x="${pad.l}" y="40" fill="currentColor" opacity=".6" font-size="15">${esc(name)} no tiene precios en esta categoría.</text>`;return}
+  const me=lp(k),vals=pts.flatMap(p=>[p.v,p.m||0]).concat(me?[me]:[]),mx=Math.max(...vals)*1.15||1;
   const x=i=>pts.length===1?(pad.l+W-pad.r)/2:pad.l+i*(W-pad.l-pad.r)/(pts.length-1),y=v=>H-pad.b-(v/mx)*(H-pad.t-pad.b);
-  let g="";for(let i=0;i<=4;i++){const v=mx*i/4;g+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".12"/><text x="${pad.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${esc(usd(v))}</text>`}
-  const step=Math.ceil(pts.length/6);
-  const lab=pts.map((p,i)=>i%step===0||i===pts.length-1?`<text x="${x(i)}" y="${H-10}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".6">${esc(fdate(p.d).replace(/ de \d{4}|\s\d{4}$/,""))}</text>`:"").join("");
-  const path=pts.map((p,i)=>`${i?"L":"M"}${x(i)},${y(p.v)}`).join("");
-  const loop=lp?`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(lp)}" y2="${y(lp)}" stroke="var(--red)" stroke-dasharray="5 4"/><text x="${W-pad.r}" y="${y(lp)-6}" text-anchor="end" font-size="12" fill="var(--red)">Loop económico ${esc(usd(lp))}</text>`:"";
+  let g="";for(let i=0;i<=4;i++){const v=mx*i/4;g+=`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".12"/><text x="${pad.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${esc(usd(Math.round(v)))}</text>`}
+  const step=Math.ceil(pts.length/7);
+  const lab=pts.map((p,i)=>i%step===0||i===pts.length-1?`<text x="${x(i)}" y="${H-10}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".6">${esc(fdate(p.d))}</text>`:"").join("");
+  const line=(f,st)=>`<path d="${pts.map((p,i)=>`${i?"L":"M"}${x(i)},${y(f(p))}`).join("")}" fill="none" ${st}/>`;
+  const minL=pts.every(p=>p.m!=null)?line(p=>p.m,'stroke="var(--red)" stroke-width="2" stroke-dasharray="5 4"'):"";
+  const loop=me?`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(me)}" y2="${y(me)}" stroke="currentColor" stroke-width="2"/><text x="${W-pad.r}" y="${y(me)-6}" text-anchor="end" font-size="12" fill="currentColor">Loop ${esc(usd(me))}</text>`:"";
   svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
-  svg.innerHTML=g+loop+`<path d="${path}" fill="none" stroke="var(--blue)" stroke-width="2.5"/>`+pts.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.v)}" r="4.5" fill="var(--blue)"><title>${esc(fdate(p.d))}: ${esc(usd(p.v))}</title></circle>`).join("")+lab;
+  svg.innerHTML=g+minL+loop+line(p=>p.v,'stroke="var(--blue)" stroke-width="2.5"')+pts.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.v)}" r="4.5" fill="var(--blue)"><title>${esc(fdate(p.d))}: ${esc(usd(p.v))}</title></circle>`).join("")+lab;
 }
 
-function renderTable(){
-  const q=$("q").value.trim().toLowerCase();
-  const rows=(latest()?.agencies||[]).filter(a=>!q||(a.name+" "+(a.address||"")).toLowerCase().includes(q));
-  rows.sort((a,b)=>{const A=a[sortK],B=b[sortK];if(A==null)return 1;if(B==null)return -1;return (typeof A==="number"?A-B:String(A).localeCompare(String(B)))*sortDir});
-  $("tb").innerHTML=rows.map(a=>`<tr><td><b>${esc(a.name)}</b></td><td class="num">${esc(usd(a.from))}</td><td class="num">${esc(usd(a.to))}</td><td class="num">${a.rating!=null?esc(Number(a.rating).toFixed(1)):"—"}</td><td><span class="tag">${esc(a.type||"")}</span></td><td>${esc(a.examples||"")}</td><td>${esc(a.address||"")}</td></tr>`).join("");
-}
-
-function renderCfg(){
-  $("loopIn").innerHTML=CATS.map(([k,l])=>`<label>${l}<input type="number" min="0" step="0.01" inputmode="decimal" id="lp_${k}" value="${esc(cfg.loopPrices?.[k]??"")}"></label>`).join("");
-  renderComp();$("instr").value=cfg.instructions||"";
-}
-function renderComp(){
-  $("comp").innerHTML=(cfg.competitors||[]).map((c,i)=>`<span class="chip">${esc(c)}<button aria-label="Quitar ${esc(c)}" data-i="${i}">×</button></span>`).join("")||`<span class="empty">Sin lista: el agente elige los competidores de la zona.</span>`;
-}
-
+const setCat=k=>{if(!k||k===cat)return;cat=k;sortK=null;render()};
+$("pills").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b)setCat(b.dataset.k)});
+$("cats").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b){setCat(b.dataset.k);$("mercado").scrollIntoView({behavior:"smooth"})}});
+$("mx").addEventListener("click",e=>{const th=e.target.closest("th[data-s]");if(!th)return;const k=th.dataset.s;sortDir=(sortK||cat)===k?-sortDir:1;sortK=k;renderMatrix()});
 document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()}));
-document.querySelectorAll("th[data-k]").forEach(th=>th.addEventListener("click",()=>{const k=th.dataset.k;sortDir=sortK===k?-sortDir:1;sortK=k;renderTable()}));
-$("q").addEventListener("input",renderTable);
-$("hsel").addEventListener("change",drawHist);
+$("hsel").addEventListener("change",drawHist);$("hcat").addEventListener("change",drawHist);
 const hro=new ResizeObserver(drawHist);hro.observe($("hsvg"));
 
-
-fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(D=>{snaps=(D.snaps||[]).filter(d=>d&&d.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},competitors:[],...(D.cfg||{})};render()}).catch(()=>{$("title").textContent="No se pudieron cargar los datos. Probá recargar la página."});
+fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(D=>{
+  snaps=(D.snaps||[]).filter(d=>d&&d.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(D.cfg||{})};render()
+}).catch(()=>{$("title").textContent="No se pudieron cargar los datos. Probá recargar la página."});
 }
 </script>
 </body>

@@ -1,240 +1,555 @@
 {
  "snaps": [
   {
+   "date": "2026-12-16",
+   "search": {
+    "location": "Aeropuerto de Miami (MIA)",
+    "from": "2026-12-23",
+    "to": "2026-12-26",
+    "days": 3,
+    "time": "10:00"
+   },
+   "source": "KAYAK (búsqueda real con fechas, 409 ofertas de 25 sitios)",
+   "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3, tal como lo muestra KAYAK.",
    "agencies": [
     {
-     "address": "4019 NW 28th St",
-     "examples": "",
-     "from": 11,
-     "name": "HDC Rent a Car",
-     "rating": 5,
-     "to": 61,
-     "type": "Local"
-    },
-    {
-     "address": "",
-     "examples": "",
-     "from": 18,
-     "name": "Blue Auto Trading",
-     "rating": 5.5,
-     "to": 232,
-     "type": "Local"
-    },
-    {
-     "address": "3947 NW 26th St",
-     "examples": "",
-     "from": 19,
-     "name": "NU Car Rentals",
+     "name": "NU Car",
+     "type": "Local",
      "rating": 5.9,
-     "to": 29,
-     "type": "Local"
+     "cats": {
+      "economico": 20.67,
+      "compacto": 22.0,
+      "intermedio": 21.33,
+      "suv": 47.33
+     }
     },
     {
-     "address": "4101 NW 28th St",
-     "examples": "",
-     "from": 23,
-     "name": "Zezgo",
-     "rating": 6.3,
-     "to": 108,
-     "type": "Local"
+     "name": "Mex Rent A Car",
+     "type": "Local",
+     "rating": 5.5,
+     "cats": {
+      "economico": 24.67,
+      "compacto": 24.67,
+      "intermedio": 24.67,
+      "grande": 34.33,
+      "suv": 53.0,
+      "van": 483.67
+     }
     },
     {
-     "address": "",
-     "examples": "",
-     "from": 26,
-     "name": "Zoom Rent A Car",
-     "rating": 6.3,
-     "to": 69,
-     "type": "Local"
+     "name": "NextCar",
+     "type": "Local",
+     "rating": 6.7,
+     "cats": {
+      "economico": 26.33,
+      "compacto": 26.33,
+      "intermedio": 26.33,
+      "grande": 82.67,
+      "suv": 107.33,
+      "suv_grande": 297.0
+     }
     },
     {
-     "address": "3256 NW 24th Street Rd",
-     "examples": "",
-     "from": 37,
-     "name": "Carwiz",
-     "rating": 3.4,
-     "to": 101,
-     "type": "Local"
-    },
-    {
-     "address": "4111 NW 27th St",
-     "examples": "",
-     "from": 39,
-     "name": "U-Save",
-     "rating": 6.1,
-     "to": 208,
-     "type": "Local"
-    },
-    {
-     "address": "3901 NW 28th St",
-     "examples": "",
-     "from": 39,
-     "name": "RightCars",
-     "rating": 5.2,
-     "to": 120,
-     "type": "Local"
-    },
-    {
-     "address": "2875 NW 42nd Ave",
-     "examples": "Económico (Kia Rio) $39.59 · Compacto (Nissan Versa) $40.70 · Intermedio (Honda Civic) $42.92 · SUV grande (Toyota Highlander) $54.01",
-     "from": 41,
-     "name": "GO Rent A Car",
-     "rating": 4,
-     "to": 90,
-     "type": "Local"
-    },
-    {
-     "address": "3256 NW 24th Street Rd",
-     "examples": "Económico (Chevrolet Spark) y Compacto (Hyundai Accent / Toyota Yaris) $41.35",
-     "from": 14,
-     "name": "AddCar",
-     "rating": 4.2,
-     "to": 1035,
-     "type": "Local"
-    },
-    {
-     "address": "2175 NW 34th Ave",
-     "examples": "",
-     "from": 43,
-     "name": "Victory Car Rental",
-     "rating": 7.9,
-     "to": 74,
-     "type": "Local"
-    },
-    {
-     "address": "3939 NW 26th St",
-     "examples": "",
-     "from": 48,
-     "name": "Drive A Rent a Car",
-     "rating": 8.3,
-     "to": 149,
-     "type": "Local"
-    },
-    {
-     "address": "3275 NW 24th Street Rd",
-     "examples": "",
-     "from": 70,
-     "name": "Fox Rent A Car",
+     "name": "Fox",
+     "type": "Local",
      "rating": 7.6,
-     "to": 87,
-     "type": "Local"
+     "cats": {
+      "economico": 30.0,
+      "compacto": 30.67,
+      "intermedio": 31.67,
+      "grande": 33.0,
+      "suv": 43.33,
+      "suv_grande": 71.33
+     }
     },
     {
-     "address": "",
-     "examples": "",
-     "from": 99,
-     "name": "Boutique Rent a Car",
-     "rating": 4.3,
-     "to": 154,
-     "type": "Local"
+     "name": "Europcar",
+     "type": "Grande",
+     "rating": 6.0,
+     "cats": {
+      "economico": 31.0,
+      "compacto": 32.0,
+      "intermedio": 32.67,
+      "grande": 33.67,
+      "suv": 45.33,
+      "van": 136.67
+     }
     },
     {
-     "address": "4019 NW 28th St",
-     "examples": "Sin precio publicado hoy",
-     "from": null,
-     "name": "Hub Rent a Car",
+     "name": "Green Motion",
+     "type": "Local",
+     "rating": 6.9,
+     "cats": {
+      "economico": 38.67,
+      "compacto": 35.0,
+      "intermedio": 35.67,
+      "grande": 40.67,
+      "suv": 65.33,
+      "suv_grande": 151.67,
+      "premium": 84.33
+     }
+    },
+    {
+     "name": "Global Rent A Car",
+     "type": "Local",
+     "rating": null,
+     "cats": {
+      "economico": 61.0,
+      "compacto": 35.33,
+      "intermedio": 42.33,
+      "grande": 57.33,
+      "suv": 91.67,
+      "suv_grande": 257.67,
+      "premium": 96.67
+     }
+    },
+    {
+     "name": "U-Save",
+     "type": "Local",
+     "rating": 6.1,
+     "cats": {
+      "economico": 45.0,
+      "compacto": 35.33,
+      "intermedio": 36.33,
+      "grande": 42.33,
+      "suv": 51.0,
+      "suv_grande": 215.33,
+      "premium": 79.33
+     }
+    },
+    {
+     "name": "AddCar",
+     "type": "Local",
      "rating": 4.2,
-     "to": null,
-     "type": "Local"
+     "cats": {
+      "economico": 37.33,
+      "compacto": 37.33,
+      "intermedio": 38.33,
+      "grande": 52.33,
+      "suv": 66.67,
+      "suv_grande": 322.67,
+      "van": 107.67,
+      "premium": 161.33
+     }
     },
     {
-     "address": "4019 NW 28th St",
-     "examples": "Sin precio publicado hoy",
-     "from": null,
-     "name": "Fly n Drive Rent a Car",
-     "rating": 5.3,
-     "to": null,
-     "type": "Local"
+     "name": "Easirent",
+     "type": "Local",
+     "rating": 5.6,
+     "cats": {
+      "economico": 49.0,
+      "compacto": 60.0,
+      "grande": 109.33,
+      "suv": 111.67,
+      "premium": 117.67
+     }
     },
     {
-     "address": "4120 NW 28th St",
-     "examples": "Sin precio publicado hoy",
-     "from": null,
-     "name": "Priceless",
-     "rating": 5.7,
-     "to": null,
-     "type": "Local"
+     "name": "Ace",
+     "type": "Local",
+     "rating": 6.7,
+     "cats": {
+      "intermedio": 54.33,
+      "grande": 64.67,
+      "suv": 114.0,
+      "suv_grande": 160.67,
+      "premium": 177.33
+     }
     },
     {
-     "address": "3900 NW 25th St (Rental Car Center)",
-     "examples": "",
-     "from": 51,
-     "name": "Alamo",
-     "rating": 9.4,
-     "to": 543,
-     "type": "Grande"
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "cats": {
+      "economico": 56.67,
+      "compacto": 61.67,
+      "intermedio": 57.67,
+      "grande": 60.67,
+      "suv": 61.33,
+      "suv_grande": 435.0,
+      "van": 187.67
+     }
     },
     {
-     "address": "3900 NW 25th St #414 (Rental Car Center)",
-     "examples": "",
-     "from": 54,
-     "name": "SIXT",
-     "rating": 8.5,
-     "to": 223,
-     "type": "Grande"
+     "name": "Carwiz",
+     "type": "Local",
+     "rating": 3.4,
+     "cats": {
+      "economico": 58.67,
+      "compacto": 60.33,
+      "intermedio": 70.67,
+      "grande": 200.0,
+      "suv": 200.0,
+      "suv_grande": 500.0,
+      "van": 500.0,
+      "premium": 642.33
+     }
     },
     {
-     "address": "",
-     "examples": "",
-     "from": 70,
-     "name": "Budget",
-     "rating": 7.4,
-     "to": 346,
-     "type": "Grande"
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "cats": {
+      "economico": 62.33,
+      "compacto": 62.33,
+      "intermedio": 62.33,
+      "grande": 123.33,
+      "suv": 187.33
+     }
     },
     {
-     "address": "",
-     "examples": "",
-     "from": 76,
+     "name": "Autounion",
+     "type": "Local",
+     "rating": 5.6,
+     "cats": {
+      "economico": 64.0,
+      "compacto": 69.33,
+      "intermedio": 69.33,
+      "grande": 73.67,
+      "suv": 81.33
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "cats": {
+      "economico": 64.33,
+      "compacto": 64.33,
+      "intermedio": 64.33,
+      "grande": 128.33,
+      "suv": 194.33
+     }
+    },
+    {
+     "name": "Routes",
+     "type": "Local",
+     "rating": 5.6,
+     "cats": {
+      "economico": 64.67,
+      "compacto": 64.67,
+      "intermedio": 64.67,
+      "grande": 74.0,
+      "suv": 82.33,
+      "van": 244.0,
+      "premium": 196.0
+     }
+    },
+    {
+     "name": "America Car Rental",
+     "type": "Local",
+     "rating": null,
+     "cats": {
+      "economico": 66.33,
+      "compacto": 66.33,
+      "intermedio": 66.33,
+      "grande": 66.33,
+      "suv": 100.0
+     }
+    },
+    {
+     "name": "Surprice",
+     "type": "Local",
+     "rating": 5.4,
+     "cats": {
+      "economico": 66.67,
+      "compacto": 70.0,
+      "intermedio": 66.67,
+      "grande": 73.33,
+      "suv": 107.67,
+      "suv_grande": 296.33,
+      "premium": 129.33
+     }
+    },
+    {
+     "name": "Drivus",
+     "type": "Local",
+     "rating": null,
+     "cats": {
+      "intermedio": 68.67,
+      "suv": 131.33,
+      "van": 231.33,
+      "premium": 178.0
+     }
+    },
+    {
+     "name": "Rent-A-Wreck",
+     "type": "Local",
+     "rating": null,
+     "cats": {
+      "economico": 72.0,
+      "compacto": 72.0,
+      "intermedio": 72.0,
+      "grande": 103.0,
+      "suv": 114.67
+     }
+    },
+    {
      "name": "Avis",
+     "type": "Grande",
      "rating": 7.8,
-     "to": 346,
-     "type": "Grande"
+     "cats": {
+      "economico": 118.0,
+      "compacto": 118.0,
+      "intermedio": 126.0,
+      "grande": 134.67,
+      "suv": 77.33,
+      "suv_grande": 223.67
+     }
     },
     {
-     "address": "",
-     "examples": "",
-     "from": 94,
-     "name": "Hertz",
-     "rating": 8.9,
-     "to": 321,
-     "type": "Grande"
+     "name": "FlexWays",
+     "type": "Local",
+     "rating": 6.8,
+     "cats": {
+      "compacto": 97.67,
+      "suv": 83.0
+     }
     },
     {
-     "address": "",
-     "examples": "",
-     "from": 186,
+     "name": "Alamo",
+     "type": "Grande",
+     "rating": 9.4,
+     "cats": {
+      "intermedio": 89.67,
+      "grande": 211.67,
+      "suv": 88.33,
+      "premium": 237.0
+     }
+    },
+    {
      "name": "Enterprise",
+     "type": "Grande",
      "rating": 8.8,
-     "to": 872,
-     "type": "Grande"
+     "cats": {
+      "intermedio": 92.0,
+      "grande": 217.67,
+      "suv": 217.67,
+      "premium": 278.67
+     }
+    },
+    {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "cats": {
+      "economico": 93.0,
+      "compacto": 93.0,
+      "intermedio": 162.0,
+      "suv": 301.33,
+      "suv_grande": 301.33,
+      "van": 173.33
+     }
+    },
+    {
+     "name": "Ecovia",
+     "type": "Local",
+     "rating": 4.9,
+     "cats": {
+      "economico": 97.0,
+      "compacto": 97.0,
+      "intermedio": 102.0,
+      "grande": 109.33
+     }
+    },
+    {
+     "name": "Budget",
+     "type": "Grande",
+     "rating": 7.4,
+     "cats": {
+      "economico": 101.67,
+      "compacto": 101.67,
+      "intermedio": 109.33,
+      "grande": 121.0,
+      "suv": 105.33
+     }
+    },
+    {
+     "name": "Drive A Rent a Car",
+     "type": "Local",
+     "rating": 8.3,
+     "cats": {
+      "compacto": 119.33,
+      "intermedio": 119.33,
+      "suv": 160.0
+     }
+    },
+    {
+     "name": "United Rent A Car",
+     "type": "Local",
+     "rating": 4.7,
+     "cats": {
+      "economico": 124.0,
+      "compacto": 146.0,
+      "intermedio": 160.67,
+      "grande": 168.0,
+      "suv": 197.0,
+      "van": 492.67,
+      "premium": 492.0
+     }
+    },
+    {
+     "name": "Payless",
+     "type": "Grande",
+     "rating": null,
+     "cats": {
+      "economico": 144.67,
+      "compacto": 144.67,
+      "intermedio": 165.0,
+      "suv": 170.33
+     }
+    },
+    {
+     "name": "SIXT",
+     "type": "Grande",
+     "rating": 8.5,
+     "cats": {
+      "economico": 157.33,
+      "compacto": 147.0,
+      "intermedio": 148.33,
+      "grande": 157.33,
+      "suv": 152.33,
+      "suv_grande": 270.0,
+      "van": 291.33,
+      "premium": 168.33
+     }
+    },
+    {
+     "name": "Zoom Rent A Car",
+     "type": "Local",
+     "rating": 6.3,
+     "cats": {
+      "economico": 149.0,
+      "compacto": 149.0,
+      "intermedio": 152.67,
+      "grande": 200.33,
+      "suv": 200.0,
+      "suv_grande": 490.67,
+      "van": 490.67,
+      "premium": 329.0
+     }
+    },
+    {
+     "name": "Thrifty",
+     "type": "Grande",
+     "rating": 8.1,
+     "cats": {
+      "economico": 161.67,
+      "compacto": 161.67,
+      "intermedio": 184.33,
+      "grande": 181.33,
+      "suv": 166.33,
+      "suv_grande": 215.0,
+      "van": 208.0
+     }
+    },
+    {
+     "name": "Dollar",
+     "type": "Grande",
+     "rating": 8.2,
+     "cats": {
+      "economico": 161.67,
+      "compacto": 161.67,
+      "intermedio": 184.33,
+      "grande": 181.33,
+      "suv": 166.33,
+      "suv_grande": 215.0,
+      "van": 208.0
+     }
+    },
+    {
+     "name": "Hertz",
+     "type": "Grande",
+     "rating": 8.9,
+     "cats": {
+      "compacto": 171.33,
+      "grande": 196.0,
+      "suv": 176.33,
+      "suv_grande": 203.0,
+      "van": 207.33
+     }
+    },
+    {
+     "name": "Advantage",
+     "type": "Local",
+     "rating": 7.7,
+     "cats": {
+      "grande": 186.0,
+      "suv": 248.0,
+      "suv_grande": 396.0
+     }
+    },
+    {
+     "name": "National",
+     "type": "Grande",
+     "rating": 8.7,
+     "cats": {
+      "grande": 240.67,
+      "suv": 267.67,
+      "suv_grande": 284.33,
+      "premium": 348.0
+     }
+    },
+    {
+     "name": "RightCars",
+     "type": "Local",
+     "rating": 5.2,
+     "cats": {
+      "suv": 283.0,
+      "suv_grande": 414.0,
+      "van": 283.0
+     }
+    },
+    {
+     "name": "Economy Rent a Car",
+     "type": "Local",
+     "rating": null,
+     "cats": {
+      "van": 285.0
+     }
+    },
+    {
+     "name": "Drive365",
+     "type": "Local",
+     "rating": null,
+     "cats": {
+      "suv": 296.33
+     }
+    },
+    {
+     "name": "Drive Rental Cars",
+     "type": "Local",
+     "rating": null,
+     "cats": {
+      "suv": 380.67,
+      "premium": 456.67
+     }
     }
    ],
    "categoryMin": {
-    "compacto": 40.7,
-    "economico": 39.59,
-    "intermedio": 42.92,
-    "suv": 54.01
+    "economico": 20.67,
+    "compacto": 22.0,
+    "intermedio": 21.33,
+    "grande": 33.0,
+    "suv": 43.33,
+    "suv_grande": 71.33,
+    "van": 107.67,
+    "premium": 79.33
    },
    "categoryWho": {
-    "compacto": "GO Rent A Car",
-    "economico": "GO Rent A Car",
-    "intermedio": "GO Rent A Car",
-    "suv": "GO Rent A Car"
+    "economico": "NU Car",
+    "compacto": "NU Car",
+    "intermedio": "NU Car",
+    "grande": "Fox",
+    "suv": "Fox",
+    "suv_grande": "Fox",
+    "van": "AddCar",
+    "premium": "U-Save"
    },
-   "date": "2026-12-15",
-   "searchFrom": "2026-12-17",
-   "searchTo": "2026-12-25",
-   "source": "DiscoverCars (MIA)",
-   "summary": "Primera búsqueda. Las locales más baratas son HDC (desde $11), Blue Auto Trading ($18), NU Car ($19), Zezgo ($23) y Zoom ($26). Entre las locales con mejor rating están Drive A (8.3, desde $48) y Victory (7.9, desde $43). Los precios por categoría salen solo de las ofertas destacadas de la fuente, así que son orientativos."
+   "summary": "Primera búsqueda con fechas reales (retiro el 23-dic y devolución el 26-dic a las 10:00 en MIA). NU Car es la más barata en económico ($20,67/día), compacto ($22/día) e intermedio ($21,33/día). En SUV la más barata es Fox ($43,33/día). Las cadenas grandes cuestan entre 3 y 5 veces más en semana de Navidad. Loop no aparece en KAYAK."
   }
  ],
  "cfg": {
-  "loopPrices": {
-   "compacto": null,
-   "economico": null,
-   "intermedio": null,
-   "suv": null
-  }
+  "loopPrices": {}
  }
 }
