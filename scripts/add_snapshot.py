@@ -4,7 +4,7 @@ Uso:
   python3 scripts/add_snapshot.py FECHA RETIRO DEVOLUCION kayak_aeropuerto.txt "resumen" [--centro kayak_centro.txt] [--directo directo.json]
 
 - kayak_*.txt: el texto que devuelve scripts/kayak_extract.js (precios TOTALES del alquiler).
-- directo.json: {"Nombre": {"cats": {"economico": precio_por_dia, ...}, "note": "...", "centro": "..."}, ...}
+- directo.json: {"Nombre": {"cats": {"economico": precio_por_dia, ...}, "note": "...", "centro": "...", "incl": {"impuestos": true/false, "seguro": true/false, "peajes": true/false}}, ...}
   con los precios por día cotizados en la web propia de cada rentadora. "Loop Rent a Car" actualiza las tarifas de Loop.
 Las notas de rentadoras que hoy no se cotizaron en su web se copian de la búsqueda anterior, marcadas como "(dato anterior)".
 """
@@ -57,6 +57,8 @@ ag = leer_kayak(archivo)
 by = {a['name']: a for a in ag}
 directo = json.load(open(opt['--directo'], encoding='utf-8')) if '--directo' in opt else {}
 loop = directo.pop('Loop Rent a Car', None)
+if loop and loop.get('incl') is not None:
+    data.setdefault('cfg', {})['loopIncl'] = loop['incl']
 if loop and loop.get('cats'):
     data.setdefault('cfg', {})['loopPrices'] = loop['cats']
     if loop.get('note'):
@@ -67,7 +69,7 @@ for n, r in directo.items():
     a = by.get(n) or by.setdefault(n, {"name": n, "type": "Grande" if n in GRANDES else "Local", "rating": ratings.get(n), "cats": {}})
     if a not in ag:
         ag.append(a)
-    a['direct'] = {"cats": r.get('cats', {}), "note": r.get('note', ''), "centro": r.get('centro', '')}
+    a['direct'] = {"cats": r.get('cats', {}), "note": r.get('note', ''), "centro": r.get('centro', ''), "incl": r.get('incl', {})}
 # notas de rentadoras no cotizadas hoy en su web: se arrastran sin precio
 for o in anterior.get('agencies', []):
     if o.get('direct') and o['name'] not in directo and not o['name'].upper().startswith('HDC'):
@@ -75,7 +77,7 @@ for o in anterior.get('agencies', []):
         if a is None:
             a = {"name": o['name'], "type": o.get('type', 'Local'), "rating": o.get('rating'), "cats": {}}
             ag.append(a); by[a['name']] = a
-        a['direct'] = {"cats": {}, "note": "(dato anterior, hoy no se cotizó su web) " + o['direct'].get('note', ''), "centro": o['direct'].get('centro', '')}
+        a['direct'] = {"cats": {}, "note": "(dato anterior, hoy no se cotizó su web) " + o['direct'].get('note', ''), "centro": o['direct'].get('centro', ''), "incl": o['direct'].get('incl', {})}
 
 # valoraciones de Google: se arrastran de la búsqueda anterior (se actualizan a mano o con --google)
 gprev = {a['name']: a.get('google') for a in anterior.get('agencies', []) if a.get('google')}
@@ -88,7 +90,8 @@ snap = {"date": fecha, "search": {"location": "Aeropuerto de Miami (MIA)", "from
         "source": "KAYAK (búsqueda real con fechas)", "priceNote": f"Precio por día = precio total del alquiler de {dias} días ÷ {dias}.",
         "agencies": ag, "categoryMin": cmin, "categoryWho": cwho, "categoryMinDirect": dmin, "categoryWhoDirect": dwho,
         "directSearch": {"note": "Cotización en la web propia de cada rentadora con las mismas fechas. Cada web informa el precio a su manera (con o sin impuestos y seguros): mirá el comentario.", "count": len(directo)},
-        "summary": resumen}
+        "summary": resumen,
+        "estimate": anterior.get('estimate'), "kayakIncl": anterior.get('kayakIncl', {"impuestos": True})}
 if '--centro' in opt:
     c = leer_kayak(opt['--centro'])
     for a in c:

@@ -54,6 +54,7 @@ button,select{font:inherit}
   <div class="pills" id="pills" role="group" aria-label="Categoría de auto"></div>
   <div class="ctl">
     <span><span class="lbl">Retiro</span><span class="seg" id="tLoc"><button data-v="aeropuerto" aria-pressed="true">Aeropuerto</button><button data-v="centro" aria-pressed="false">Centro</button></span></span>
+    <span><span class="lbl">Mostrar</span><span class="seg" id="tFin"><button data-v="pub" aria-pressed="true">Precio publicado</button><button data-v="fin" aria-pressed="false">Final estimado</button></span></span>
     <span><span class="lbl">Precios de</span><span class="seg" id="tSrc"><button data-v="kayak" aria-pressed="true">KAYAK</button><button data-v="directo" aria-pressed="false">Web de cada rentadora</button></span></span>
     <nav class="nav"><a href="#ranking">Ranking</a><a href="#comparar">KAYAK vs web</a><a href="#google">Google</a><a href="#historial">Historial</a><a href="#mapa">Mapa completo</a></nav>
   </div>
@@ -157,14 +158,14 @@ button,select{font:inherit}
 .gr .tk{height:10px;background:var(--soft);border-radius:5px;position:relative}.gr .tk div{position:absolute;inset:0 auto 0 0;border-radius:5px;background:#e0a526}
 .gr .c{text-align:end;color:var(--mute);font-size:14px;white-space:nowrap}
 .gr.me{background:var(--blue2);border-radius:8px;padding-inline:8px;border:0}.gr.me .n{font-weight:700}
-.gr.ot .n{color:var(--mute)}
+.gr.ot .n{color:var(--ink)}
 .gtop{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
 @media(max-width:600px){.gr{grid-template-columns:minmax(0,1fr) 48px 120px}.gr .tk{display:none}}
 </style>
 <section id="google"><div class="wrap">
   <h2>Reputación en Google</h2>
   <p class="sub" id="gSub"></p>
-  <div class="gtop"><span class="seg" id="tG"><button data-v="seguidas" aria-pressed="true">Rentadoras que seguimos</button><button data-v="todas" aria-pressed="false">Sumar otras de la zona</button></span><span class="seg" id="tGs"><button data-v="rating" aria-pressed="true">Por valoración</button><button data-v="reviews" aria-pressed="false">Por cantidad de reseñas</button></span></div>
+  <div class="gtop"><span class="seg" id="tGs"><button data-v="rating" aria-pressed="true">Por valoración</button><button data-v="reviews" aria-pressed="false">Por cantidad de reseñas</button></span></div>
   <div class="gl" id="gl"></div>
 </div></section>
 
@@ -213,11 +214,14 @@ let gAll=false,gSort="rating",snaps=[],cfg={loopPrices:{}},cat="economico",filte
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
 const useD=()=>src==="directo"&&loc==="aeropuerto";
 const kp=(a,k)=>a?.cats?.[k]??null,dp=(a,k)=>a?.direct?.cats?.[k]??null;
-const price=(a,k)=>(useD()?dp(a,k):kp(a,k));
+let fin=false;
+const estP=(p,incl)=>{if(p==null)return null;const E=latest()?.estimate||{tax:.07,fees_day:3,cdw_day:20,tolls_day:9.99};incl=incl||{};return Math.round((p+(incl.impuestos?0:p*E.tax+E.fees_day)+(incl.seguro?0:E.cdw_day)+(incl.peajes?0:E.tolls_day))*100)/100};
+const inclOf=a=>useD()?(a?.direct?.incl||{}):(latest()?.kayakIncl||{impuestos:true});
+const price=(a,k)=>{const p=useD()?dp(a,k):kp(a,k);return fin?estP(p,inclOf(a)):p};
 const agsOf=s=>loc==="centro"?(s?.centro?.agencies||[]):(s?.agencies||[]);
-const minOf=s=>loc==="centro"?(s?.centro?.categoryMin||{}):useD()?(s?.categoryMinDirect||{}):(s?.categoryMin||{});
-const whoOf=s=>loc==="centro"?(s?.centro?.categoryWho||{}):useD()?(s?.categoryWhoDirect||{}):(s?.categoryWho||{});
-const lp=k=>{const v=+cfg.loopPrices?.[k];return v>0&&loc==="aeropuerto"?v:null};
+const mw=s=>{const m={},w={};for(const [k] of CATS){for(const a of agsOf(s)){const v=price(a,k);if(v!=null&&(m[k]==null||v<m[k])){m[k]=v;w[k]=a.name}}}return [m,w]};
+const minOf=s=>mw(s)[0],whoOf=s=>mw(s)[1];
+const lp=k=>{const v=+cfg.loopPrices?.[k];return v>0&&loc==="aeropuerto"?(fin?estP(v,cfg.loopIncl||{}):v):null};
 const gfmt=g=>g&&g.rating?`★ ${g.rating.toLocaleString('es-AR',{minimumFractionDigits:1})} · ${g.reviews.toLocaleString('es-AR')} reseñas`:'';
 const setPressed=(id,v)=>document.querySelectorAll("#"+id+" button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
 
@@ -226,22 +230,22 @@ function render(){
   const has=CATS.map(c=>c[0]).filter(k=>agsOf(s).some(a=>price(a,k)!=null));
   if(!has.includes(cat)&&has.length)cat=has[0];
   $("pills").innerHTML=CATS.filter(([k])=>has.includes(k)).map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===cat}">${l}</button>`).join("");
-  setPressed("tLoc",loc);setPressed("tSrc",loc==="centro"?"kayak":src);setPressed("tType",filter);
+  setPressed("tLoc",loc);setPressed("tFin",fin?"fin":"pub");setPressed("tSrc",loc==="centro"?"kayak":src);setPressed("tType",filter);
   document.querySelector('#tSrc [data-v=directo]').disabled=loc==="centro";
   const ag=agsOf(s).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat));
   const best=ag[0],me=lp(cat),sr=s.search||{};
   $("title").textContent=best?`${best.name} es la más barata en ${cl(cat)}: ${usd(price(best,cat))} por día`:`Sin ofertas en ${cl(cat)}`;
-  $("meta").textContent=`Búsqueda del ${fdate(s.date)} · retiro ${fdate(sr.from)}, devolución ${fdate(sr.to)} (${sr.days||3} días) · ${loc==="centro"?"centro de Miami":"aeropuerto de Miami"} · precios ${loc==="centro"||!useD()?"de KAYAK":"de la web de cada rentadora"}`;
+  $("meta").textContent=`Búsqueda del ${fdate(s.date)} · retiro ${fdate(sr.from)}, devolución ${fdate(sr.to)} (${sr.days||3} días) · ${loc==="centro"?"centro de Miami":"aeropuerto de Miami"} · precios ${loc==="centro"||!useD()?"de KAYAK":"de la web de cada rentadora"}${fin?" · precio final estimado":""}`;
   const L=ag.filter(a=>a.type==="Local"),B=ag.filter(a=>a.type==="Grande"),avg=x=>x.length?x.reduce((t,a)=>t+price(a,cat),0)/x.length:null;
   let loopK;
   if(me&&best){const d=me-price(best,cat);loopK=`<div class="kpi loop ${d<=0?"ok":""}"><small>Loop vs. el más barato</small><b class="num">${d>0?"+":""}${esc(usd(d))}</b><span>Tu tarifa: ${esc(usd(me))} por día${d>0?" · "+(d/price(best,cat)*100).toFixed(0)+"% más cara":""}${cfg.loopGoogle?`<br>Google: ${esc(gfmt(cfg.loopGoogle))}`:""}</span></div>`}
   else loopK=`<div class="kpi"><small>Loop</small><b>—</b><span>${loc==="centro"?"Loop no tiene sucursal en el centro":"Loop no publica esta categoría"}</span></div>`;
   $("kpis").innerHTML=`<div class="kpi"><small>Más barato</small><b class="num">${esc(usd(price(best,cat)))}</b><span>${esc(best?.name||"")}</span></div><div class="kpi"><small>Promedio locales</small><b class="num">${esc(usd(avg(L)))}</b><span>${L.length} rentadoras</span></div><div class="kpi"><small>Promedio cadenas grandes</small><b class="num">${esc(usd(avg(B)))}</b><span>${B.length} cadenas</span></div>`+loopK;
-  $("srcnote").textContent=loc==="centro"?(s.centro?.note||""):useD()?(s.directSearch?.note||""):"Precios de KAYAK. Las rentadoras que solo venden en su web (como Senda) aparecen al elegir 'Web de cada rentadora'.";
+  $("srcnote").textContent=(fin?"Precio final estimado: "+(s.estimate?.note||"").replace(/^Precio final estimado por día = /,'precio publicado + ')+" ":"")+(loc==="centro"?(s.centro?.note||""):useD()?(s.directSearch?.note||""):"Precios de KAYAK. Las rentadoras que solo venden en su web (como Senda) aparecen al elegir 'Web de cada rentadora'.");
   $("summary").hidden=!s.summary;$("summaryTxt").textContent=s.summary||"";
   $("mkTitle").textContent=`Ranking en ${cl(cat)}`;
   renderCats();renderBars(ag,best,me);renderVs();renderGoogle();renderMatrix();renderChanges();renderHist();
-  $("method").textContent=s.priceNote||"";
+  $("method").textContent=(s.priceNote||"")+" "+(s.estimate?.note||"");
 }
 
 function renderCats(){
@@ -268,12 +272,12 @@ function renderVs(){
   const s=latest(),k=cat;
   $("vsTitle").textContent=`KAYAK contra la web de cada rentadora · ${CN[k]}`;
   if(loc==="centro"){$("vsSub").textContent="En el centro solo relevamos KAYAK: ahí solo hay cadenas grandes.";$("vs").innerHTML="";return}
-  $("vsSub").textContent="Precio por día en el aeropuerto, con las mismas fechas. El comentario aclara qué incluye cada web o por qué no se pudo cotizar.";
+  $("vsSub").textContent="Precio por día en el aeropuerto, con las mismas fechas. 'Final estimado' le suma al precio de la web los impuestos, el seguro y los peajes que no incluye (ver fórmula al pie). El comentario aclara qué incluye cada web o por qué no se pudo cotizar.";
   const rows=(s.agencies||[]).filter(a=>a.direct).sort((a,b)=>(dp(a,k)??1e9)-(dp(b,k)??1e9));
-  const tr=a=>{const K=kp(a,k),D=dp(a,k);let diff="—";if(K!=null&&D!=null){const p=(D-K)/K*100;diff=`<span class="${p>0?"up":"down"}">${p>0?"+":""}${p.toFixed(0)}%</span>`}
-    return `<tr><td><b>${esc(a.name)}</b></td><td class="n num" data-l="KAYAK">${esc(usd(K))}</td><td class="n num" data-l="Su web">${esc(usd(D))}</td><td class="n num" data-l="Diferencia">${diff}</td><td class="n" data-l="Google" style="font-weight:500">${esc(gfmt(a.google)||'—')}</td><td class="cm">${esc([a.direct.note,a.direct.centro].filter(Boolean).join(" "))}</td></tr>`};
-  const me=lp(k);
-  $("vs").innerHTML=`<thead><tr><th>Rentadora</th><th style="text-align:end">KAYAK</th><th style="text-align:end">Su web</th><th style="text-align:end">Web vs KAYAK</th><th style="text-align:end">Google</th><th>Comentario</th></tr></thead><tbody>${me?`<tr class="me"><td><b>Loop (tu web)</b></td><td class="n" data-l="KAYAK">—</td><td class="n num" data-l="Su web">${esc(usd(me))}</td><td class="n" data-l="Diferencia">—</td><td class="n" data-l="Google" style="font-weight:500">${esc(gfmt(cfg.loopGoogle)||'—')}</td><td class="cm">${esc(cfg.loopNote||"")}</td></tr>`:""}${rows.map(tr).join("")}</tbody>`;
+  const tr=a=>{const K=kp(a,k),D=dp(a,k),F=estP(D,a.direct?.incl);let diff="—";if(K!=null&&D!=null){const p=(D-K)/K*100;diff=`<span class="${p>0?"up":"down"}">${p>0?"+":""}${p.toFixed(0)}%</span>`}
+    return `<tr><td><b>${esc(a.name)}</b></td><td class="n num" data-l="KAYAK">${esc(usd(K))}</td><td class="n num" data-l="Su web">${esc(usd(D))}</td><td class="n num" data-l="Diferencia">${diff}</td><td class="n num" data-l="Final estimado">${esc(usd(F))}</td><td class="n" data-l="Google" style="font-weight:500">${esc(gfmt(a.google)||'—')}</td><td class="cm">${esc([a.direct.note,a.direct.centro].filter(Boolean).join(" "))}</td></tr>`};
+  const me=+cfg.loopPrices?.[k]||null;
+  $("vs").innerHTML=`<thead><tr><th>Rentadora</th><th style="text-align:end">KAYAK</th><th style="text-align:end">Su web</th><th style="text-align:end">Web vs KAYAK</th><th style="text-align:end">Final estimado</th><th style="text-align:end">Google</th><th>Comentario</th></tr></thead><tbody>${me?`<tr class="me"><td><b>Loop (tu web)</b></td><td class="n" data-l="KAYAK">—</td><td class="n num" data-l="Su web">${esc(usd(me))}</td><td class="n" data-l="Diferencia">—</td><td class="n num" data-l="Final estimado">${esc(usd(estP(+cfg.loopPrices?.[k]||null,cfg.loopIncl||{})))}</td><td class="n" data-l="Google" style="font-weight:500">${esc(gfmt(cfg.loopGoogle)||'—')}</td><td class="cm">${esc(cfg.loopNote||"")}</td></tr>`:""}${rows.map(tr).join("")}</tbody>`;
 }
 
 function renderMatrix(){
@@ -290,12 +294,11 @@ function renderGoogle(){
   $("gSub").textContent=(loc==="centro"?"Fichas de Google de las sucursales del centro. ":"Fichas de Google de las sucursales de la zona del aeropuerto. Las que tienen menos de 20 reseñas van al final, porque su nota es poco confiable. ")+(G.note?G.note.replace(/^Valoración[^.]*\.\s*/,''):'');
   let L=agsOf(s).filter(a=>a.google?.rating).map(a=>({n:a.name,g:a.google,t:a.type}));
   if(loc==="aeropuerto"&&cfg.loopGoogle)L.push({n:"Loop Rent a Car",g:cfg.loopGoogle,t:"me"});
-  if(gAll&&loc==="aeropuerto")L=L.concat((G.others||[]).filter(o=>!/centro/i.test(o.name)).map(o=>({n:o.name,g:o,t:"ot"})));
-  if(gAll&&loc==="centro")L=L.concat((G.others||[]).filter(o=>/centro/i.test(o.name)).map(o=>({n:o.name.replace(/\s*\(centro\)/,''),g:o,t:"ot"})));
+  if(loc==="aeropuerto")L=L.concat((G.others||[]).filter(o=>!/centro/i.test(o.name)).map(o=>({n:o.name,g:o,t:"ot"})));
+  if(loc==="centro")L=L.concat((G.others||[]).filter(o=>/centro/i.test(o.name)).map(o=>({n:o.name.replace(/\s*\(centro\)/,''),g:o,t:"ot"})));
   const few=x=>x.g.reviews<20?1:0;L.sort((a,b)=>gSort==="rating"?(few(a)-few(b))||(b.g.rating-a.g.rating)||(b.g.reviews-a.g.reviews):(b.g.reviews-a.g.reviews));
-  $("gl").innerHTML=L.map(x=>`<div class="gr ${x.t==="me"?"me":x.t==="ot"?"ot":""}"><span class="n">${esc(x.n)}${x.g.address?`<small>${esc(x.g.address)}</small>`:""}</span><span class="r num ${x.g.rating<3.5?"lo":""}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</span><span class="tk"><div style="width:${x.g.rating/5*100}%"></div></span><span class="c num">${esc(x.g.reviews.toLocaleString('es-AR'))} ${x.g.reviews===1?'reseña':'reseñas'}${x.g.reviews<20?' · pocas':''}</span></div>`).join("")||`<p class="empty">Sin datos de Google.</p>`;
-  document.querySelectorAll("#tG button").forEach(b=>b.setAttribute("aria-pressed",(b.dataset.v==="todas")===gAll));
-  document.querySelectorAll("#tGs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===gSort));
+  $("gl").innerHTML=L.map(x=>`<div class="gr ${x.t==="me"?"me":x.t==="ot"?"ot":""}"><span class="n">${esc(x.n)}${x.g.address||x.t==="ot"?`<small>${esc(x.g.address||"")}${x.t==="ot"?" · sin precios relevados":""}</small>`:""}</span><span class="r num ${x.g.rating<3.5?"lo":""}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</span><span class="tk"><div style="width:${x.g.rating/5*100}%"></div></span><span class="c num">${esc(x.g.reviews.toLocaleString('es-AR'))} ${x.g.reviews===1?'reseña':'reseñas'}${x.g.reviews<20?' · pocas':''}</span></div>`).join("")||`<p class="empty">Sin datos de Google.</p>`;
+    document.querySelectorAll("#tGs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===gSort));
 }
 
 function renderChanges(){
@@ -336,8 +339,8 @@ $("pills").addEventListener("click",e=>{const b=e.target.closest("button[data-k]
 $("cats").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b){setCat(b.dataset.k);$("ranking").scrollIntoView({behavior:"smooth"})}});
 $("tLoc").addEventListener("click",e=>{const b=e.target.closest("button");if(b){loc=b.dataset.v;sortK=null;render()}});
 $("tSrc").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&!b.disabled){src=b.dataset.v;sortK=null;render()}});
+$("tFin").addEventListener("click",e=>{const b=e.target.closest("button");if(b){fin=b.dataset.v==="fin";render()}});
 $("tType").addEventListener("click",e=>{const b=e.target.closest("button");if(b){filter=b.dataset.v;render()}});
-$("tG").addEventListener("click",e=>{const b=e.target.closest("button");if(b){gAll=b.dataset.v==="todas";renderGoogle()}});
 $("tGs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){gSort=b.dataset.v;renderGoogle()}});
 $("moreBtn").addEventListener("click",()=>{showAll=!showAll;render()});
 $("mx").addEventListener("click",e=>{const th=e.target.closest("th[data-s]");if(!th)return;const k=th.dataset.s;sortDir=(sortK||cat)===k?-sortDir:1;sortK=k;renderMatrix()});

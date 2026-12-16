@@ -29,7 +29,12 @@
   "Hub Rent a Car": "hubrentacar.com",
   "Priceless": "pricelesscarrental.com",
   "RightCars": "right-cars.com",
-  "Blue Auto Trading": "blueautotrading.com"
+  "Blue Auto Trading": "blueautotrading.com",
+  "Rent Smart": "rentsmartrac.com",
+  "Super Nice Rent a Car": "supernicerentacar.com",
+  "Americars": "americarsrc.com",
+  "Clubs Car Rental": "clubsrentalcar.com",
+  "Happy Tours": "happytoursusa.com"
  },
  "cotizacion": {
   "Senda": {
@@ -109,6 +114,32 @@
   "Fox": {
    "note": "Mejor precio por día en su web. Sale más del doble que en KAYAK (ahí económico ~$30/día).",
    "centro": "Sin sede en el centro según KAYAK; en su web cotizado solo en el aeropuerto."
+  },
+  "Rent Smart": {
+   "note": "No muestra precios online: cotiza por formulario y pide email, así que no lo envié.",
+   "centro": "Sucursales: aeropuerto de Miami, Fort Lauderdale, Orlando y Houston."
+  },
+  "Super Nice Rent a Car": {
+   "note": "Precio por día publicado en su web; dicen que es el precio final, sin cargos ocultos ni depósito. El económico ($21,95) y la SUV estándar ($43,95) figuran sin disponibilidad para esas fechas.",
+   "centro": "Sin sede en el centro: aeropuerto de Miami (2607 NW 39th Ave), Fort Lauderdale y Orlando."
+  },
+  "Americars": {
+   "note": "Precio por día sin impuestos. Desglose real del compacto por 3 días: $198 + impuesto 7% ($13,86) + recargo ($6) + tasa de ubicación ($3) = $220,86. Seguro CDW $20/día y peajes $9,99/día aparte.",
+   "centro": "Sin sede en el centro: oficina en 4101 NW 28th St (zona aeropuerto).",
+   "url": "https://www.americarsrc.com/reservations?pick_up_location=1&pick_up_date=12%2F23%2F2026+10%3A00+AM&return_location=1&return_date=12%2F26%2F2026+10%3A00+AM&target_step=2"
+  },
+  "Clubs Car Rental": {
+   "note": "Precio por día de su web; en una sola categoría 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos. Marca esas fechas como temporada alta. Se puede buscar por enlace directo.",
+   "centro": "Sin sede en el centro: aeropuerto de Miami (2185 NW 34th Ave), Fort Lauderdale, Orlando y otras.",
+   "url": "https://www.clubsrentalcar.com/en/fleet?cat=midsize&pickup=mia&pick=2026-12-23T10%3A00&ret=2026-12-26T10%3A00&age=25"
+  },
+  "OC Car Rental": {
+   "note": "No encontré su web propia: el sitio ocrentcar.com que aparece en Google es de otra empresa (California). Pendiente.",
+   "centro": "Oficina en 3992 NW 27th St (zona aeropuerto)."
+  },
+  "Happy Tours": {
+   "note": "Es una agencia de viajes con oficina en el centro que revende alquileres de otras rentadoras (su buscador compara agencias). No tiene flota ni tarifas propias.",
+   "centro": "Oficina en el centro: 150 SE 2nd Ave."
   }
  },
  "excluidas": {

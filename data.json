@@ -31,7 +31,10 @@
       },
       "note": "Precio con impuestos y cargos incluidos (pago anticipado; pagando después sale 10-11% más). Se puede buscar por enlace directo.",
       "centro": "Sin sede en el centro: su web solo ofrece el aeropuerto de Miami (MIA).",
-      "url": "https://nucarrentals.com/search-results?PICKUP=MIA&DROPOFF=same&daterange=12%2F23%2F2026+-+12%2F26%2F2026&STARTTIME=10%3A00&ENDTIME=10%3A00"
+      "url": "https://nucarrentals.com/search-results?PICKUP=MIA&DROPOFF=same&daterange=12%2F23%2F2026+-+12%2F26%2F2026&STARTTIME=10%3A00&ENDTIME=10%3A00",
+      "incl": {
+       "impuestos": true
+      }
      },
      "google": {
       "rating": 1.5,
@@ -62,7 +65,8 @@
        "van": 1050
       },
       "note": "En su web propia sale unas 5 veces más caro que en KAYAK (ahí económico ~$25/día). Horario usado por la web: retiro 12:00 y devolución 11:00.",
-      "centro": "Sin sede en el centro: tiene aeropuerto (MIA) y Miami Beach."
+      "centro": "Sin sede en el centro: tiene aeropuerto (MIA) y Miami Beach.",
+      "incl": {}
      },
      "google": null
     },
@@ -107,7 +111,8 @@
        "premium": 190.87
       },
       "note": "Mejor precio por día en su web. Sale más del doble que en KAYAK (ahí económico ~$30/día).",
-      "centro": "Sin sede en el centro según KAYAK; en su web cotizado solo en el aeropuerto."
+      "centro": "Sin sede en el centro según KAYAK; en su web cotizado solo en el aeropuerto.",
+      "incl": {}
      },
      "google": {
       "rating": 2.9,
@@ -164,7 +169,8 @@
      "direct": {
       "cats": {},
       "note": "No tiene web propia con reservas: solo vende a través de KAYAK, Expedia y otros agregadores.",
-      "centro": ""
+      "centro": "",
+      "incl": {}
      },
      "google": null
     },
@@ -213,7 +219,10 @@
        "premium": 93
       },
       "note": "Total de 3 días ÷ 3. Incluye cobertura de daños, responsabilidad civil y robo. En su web sale más barato que en KAYAK.",
-      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto (MIA)."
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto (MIA).",
+      "incl": {
+       "seguro": true
+      }
      },
      "google": {
       "rating": 4.1,
@@ -277,7 +286,8 @@
       },
       "note": "Precio por día publicado en su web (no aclara si incluye impuestos). Se puede buscar por enlace directo.",
       "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto.",
-      "url": "https://www.capitalrentacar.com/fleet/?locationId=43&locationName=Miami+Airport&pickup=12%2F23%2F2026+10%3A00am&dropoff=12%2F26%2F2026+10%3A00am&age=25&days=3"
+      "url": "https://www.capitalrentacar.com/fleet/?locationId=43&locationName=Miami+Airport&pickup=12%2F23%2F2026+10%3A00am&dropoff=12%2F26%2F2026+10%3A00am&age=25&days=3",
+      "incl": {}
      },
      "google": {
       "rating": 3.3,
@@ -310,7 +320,8 @@
        "van": 249.99
       },
       "note": "En su web sale mucho más barato que en KAYAK (ahí económico ~$59/día). Varios modelos sin disponibilidad.",
-      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto (MIA)."
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto (MIA).",
+      "incl": {}
      },
      "google": null
     },
@@ -334,7 +345,8 @@
       },
       "note": "Total de 3 días ÷ 3 en rentcar.rent (su sistema de reservas). En su web publican el código ONE20 para un 20% de descuento. Se puede buscar por enlace directo.",
       "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach (2609 Collins Ave).",
-      "url": "https://rentcar.rent/search?dateFrom=23-12-2026&dateTo=26-12-2026&dropOffEndpoint=oneswitch&dropOffId=1&hourFrom=10%3A00&hourTo=10%3A00&ilimitedKm=true&onlyFullAvailability=false&pickUpEndpoint=oneswitch&pickUpId=1"
+      "url": "https://rentcar.rent/search?dateFrom=23-12-2026&dateTo=26-12-2026&dropOffEndpoint=oneswitch&dropOffId=1&hourFrom=10%3A00&hourTo=10%3A00&ilimitedKm=true&onlyFullAvailability=false&pickUpEndpoint=oneswitch&pickUpId=1",
+      "incl": {}
      },
      "google": {
       "rating": 4.3,
@@ -362,7 +374,8 @@
        "suv": 102.09
       },
       "note": "Total de 3 días ÷ 3, convertido a dólares en su propia web (cobran en euros). En su web sale más caro que en KAYAK (ahí ~$64/día).",
-      "centro": "Su buscador muestra 'Miami, FL' como ciudad, además del aeropuerto. Pendiente de revisar."
+      "centro": "Su buscador muestra 'Miami, FL' como ciudad, además del aeropuerto. Pendiente de revisar.",
+      "incl": {}
      },
      "google": null
     },
@@ -388,7 +401,8 @@
       },
       "note": "Precio de lista por día. Pagando online hay un descuento: el económico queda en $223 por 3 días (~$74/día). Franquicia por daños de $1000 y depósito de $500. Se puede buscar por enlace directo.",
       "centro": "Sin sede en el centro: tiene aeropuerto (MIA) y Miami Beach.",
-      "url": "https://streetrentacar.com/es/buscar?dateFrom=12-23-2026&dateTo=12-26-2026&hourFrom=10%3A00&hourTo=10%3A00&dropOffPlaceId=803&pickUpPlaceId=803&pickUpPlaceName=Miami+Airport+%28MIA%29&dropOffPlaceName=Miami+Airport+%28MIA%29&pickUpEndpoint=&pickUpPlaceIATACode=MIA&dropOffPlaceIATACode=MIA&dropOffEndpoint=&unlimitedKm=false"
+      "url": "https://streetrentacar.com/es/buscar?dateFrom=12-23-2026&dateTo=12-26-2026&hourFrom=10%3A00&hourTo=10%3A00&dropOffPlaceId=803&pickUpPlaceId=803&pickUpPlaceName=Miami+Airport+%28MIA%29&dropOffPlaceName=Miami+Airport+%28MIA%29&pickUpEndpoint=&pickUpPlaceIATACode=MIA&dropOffPlaceIATACode=MIA&dropOffEndpoint=&unlimitedKm=false",
+      "incl": {}
      },
      "google": null
     },
@@ -421,7 +435,8 @@
      "direct": {
       "cats": {},
       "note": "En su web, las 9 categorías de Miami Airport figuran 'Not Available' para esas fechas, aunque en KAYAK aparecía desde ~$66/día. Es una cadena mexicana.",
-      "centro": "Sin sede en el centro: tiene Miami Airport y Miami Executive Airport."
+      "centro": "Sin sede en el centro: tiene Miami Airport y Miami Executive Airport.",
+      "incl": {}
      },
      "google": null
     },
@@ -548,7 +563,8 @@
        "van": 216
       },
       "note": "Total de 3 días ÷ 3 con la cobertura básica (franquicia de $1000). Hay opciones con más seguro que salen más caras.",
-      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto.",
+      "incl": {}
      },
      "google": {
       "rating": 3.8,
@@ -569,7 +585,8 @@
      "direct": {
       "cats": {},
       "note": "Es una cadena italiana. En su web, las 15 categorías de Miami figuran 'no disponible para reserva online' en esas fechas: piden consultar.",
-      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto.",
+      "incl": {}
      },
      "google": null
     },
@@ -602,7 +619,8 @@
      "direct": {
       "cats": {},
       "note": "Su web no deja cotizar 3 días en esas fechas: pide un alquiler mínimo de 4 días (también lo rechazó con 4) y deriva a WhatsApp.",
-      "centro": "Ofrece 'Miami y alrededores' con entrega en hotel, puerto y estación Brightline (centro)."
+      "centro": "Ofrece 'Miami y alrededores' con entrega en hotel, puerto y estación Brightline (centro).",
+      "incl": {}
      },
      "google": {
       "rating": 4.8,
@@ -771,7 +789,8 @@
        "van": 300
       },
       "note": "Total de 3 días ÷ 3 con la cobertura básica. En su web sale mucho más caro que en KAYAK (ahí, desde ~$283 por 3 días en SUV). Usa la misma plataforma que Zezgo.",
-      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto.",
+      "incl": {}
      },
      "google": null
     },
@@ -816,7 +835,10 @@
        "premium": 103.5
       },
       "note": "Económico, intermedio, SUV intermedio y vans de 7-8 pasajeros sin disponibilidad para esas fechas. Seguro a todo riesgo incluido según su web.",
-      "centro": "Sin oficina en el centro; ofrece entrega a domicilio (no cotizada)."
+      "centro": "Sin oficina en el centro; ofrece entrega a domicilio (no cotizada).",
+      "incl": {
+       "seguro": true
+      }
      },
      "google": {
       "rating": 4.8,
@@ -832,7 +854,8 @@
      "direct": {
       "cats": {},
       "note": "En su web dice 'No Rates Found': no tiene tarifas para esas fechas en el aeropuerto. Comparte dirección en Miami Beach con Stride (2609 Collins Ave).",
-      "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach."
+      "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach.",
+      "incl": {}
      },
      "google": null
     },
@@ -852,9 +875,116 @@
        "van": 3187.51
       },
       "note": "Total de 3 días ÷ 3 (pago anticipado). Son precios muy altos para Navidad: un compacto sale $1.377 por 3 días. Puede que estén bloqueando esas fechas con tarifas altas.",
-      "centro": "Tiene la sucursal 'Miami Local', pero está en la misma dirección que la del aeropuerto (4120 NW 28th St) y es algo más cara. No tiene sede en el centro."
+      "centro": "Tiene la sucursal 'Miami Local', pero está en la misma dirección que la del aeropuerto (4120 NW 28th St) y es algo más cara. No tiene sede en el centro.",
+      "incl": {}
      },
      "google": null
+    },
+    {
+     "name": "Rent Smart",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "No muestra precios online: cotiza por formulario y pide email, así que no lo envié.",
+      "centro": "Sucursales: aeropuerto de Miami, Fort Lauderdale, Orlando y Houston.",
+      "incl": {}
+     },
+     "google": {
+      "rating": 4.9,
+      "reviews": 3322,
+      "address": "3930 NW 27th St"
+     }
+    },
+    {
+     "name": "Super Nice Rent a Car",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 26.95,
+       "van": 46.95
+      },
+      "note": "Precio por día publicado en su web; dicen que es el precio final, sin cargos ocultos ni depósito. El económico ($21,95) y la SUV estándar ($43,95) figuran sin disponibilidad para esas fechas.",
+      "centro": "Sin sede en el centro: aeropuerto de Miami (2607 NW 39th Ave), Fort Lauderdale y Orlando.",
+      "incl": {
+       "impuestos": true
+      }
+     },
+     "google": {
+      "rating": 4.6,
+      "reviews": 1494,
+      "address": "2607 NW 39th Ave"
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 66,
+       "intermedio": 66,
+       "grande": 84.5,
+       "suv": 100,
+       "suv_grande": 150,
+       "van": 525,
+       "premium": 300
+      },
+      "note": "Precio por día sin impuestos. Desglose real del compacto por 3 días: $198 + impuesto 7% ($13,86) + recargo ($6) + tasa de ubicación ($3) = $220,86. Seguro CDW $20/día y peajes $9,99/día aparte.",
+      "centro": "Sin sede en el centro: oficina en 4101 NW 28th St (zona aeropuerto).",
+      "incl": {}
+     },
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 80,
+       "intermedio": 80,
+       "grande": 80,
+       "suv": 100,
+       "van": 200
+      },
+      "note": "Precio por día de su web; en una sola categoría 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos. Marca esas fechas como temporada alta. Se puede buscar por enlace directo.",
+      "centro": "Sin sede en el centro: aeropuerto de Miami (2185 NW 34th Ave), Fort Lauderdale, Orlando y otras.",
+      "incl": {
+       "impuestos": true
+      }
+     },
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     }
+    },
+    {
+     "name": "OC Car Rental",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "No encontré su web propia: el sitio ocrentcar.com que aparece en Google es de otra empresa (California). Pendiente.",
+      "centro": "Oficina en 3992 NW 27th St (zona aeropuerto).",
+      "incl": {}
+     },
+     "google": {
+      "rating": 4.5,
+      "reviews": 918,
+      "address": "3992 NW 27th St"
+     }
     }
    ],
    "categoryMin": {
@@ -1042,6 +1172,16 @@
      "van": "Hertz",
      "premium": "Hertz"
     }
+   },
+   "estimate": {
+    "tax": 0.07,
+    "fees_day": 3.0,
+    "cdw_day": 20.0,
+    "tolls_day": 9.99,
+    "note": "Precio final estimado por día = precio publicado + impuesto de ventas de Miami-Dade (7%) + recargos (~$3/día: recargo de Florida $2 y tasa de ubicación) + seguro contra daños CDW (~$20/día) + peajes SunPass (~$9,99/día). Si la rentadora ya incluye impuestos o seguro, no se suman. En KAYAK el total ya incluye impuestos y tasas, así que solo se suman seguro y peajes. Valores de referencia tomados del desglose real de Americars (17-dic-2026)."
+   },
+   "kayakIncl": {
+    "impuestos": true
    }
   }
  ],
@@ -1059,42 +1199,13 @@
    "rating": 5.0,
    "reviews": 1390,
    "address": "3976 NW 28th St"
-  }
+  },
+  "loopIncl": {}
  },
  "google": {
   "date": "2026-12-16",
   "note": "Valoración y cantidad de reseñas de la ficha de Google Maps de la sucursal de Miami de cada rentadora (aeropuerto o centro), consultadas el 16-dic-2026. Las que figuran sin dato no tienen ficha propia en Miami o no se pudo identificar cuál es.",
   "others": [
-   {
-    "name": "Rent Smart Car Rental Miami",
-    "rating": 4.9,
-    "reviews": 3322,
-    "address": "3930 NW 27th St"
-   },
-   {
-    "name": "Super Nice Rent a Car",
-    "rating": 4.6,
-    "reviews": 1494,
-    "address": "2607 NW 39th Ave"
-   },
-   {
-    "name": "Americars Auto Rental Miami",
-    "rating": 4.3,
-    "reviews": 1440,
-    "address": "4101 NW 28th St"
-   },
-   {
-    "name": "Clubs Car Rental",
-    "rating": 3.9,
-    "reviews": 1340,
-    "address": "2185 NW 34th Ave"
-   },
-   {
-    "name": "OC Car Rental",
-    "rating": 4.5,
-    "reviews": 918,
-    "address": "3992 NW 27th St"
-   },
    {
     "name": "Boutique Rent a Car",
     "rating": 4.0,
@@ -1114,7 +1225,7 @@
     "address": "3961 NW 26th St"
    },
    {
-    "name": "Happy Tours - Car Rental (centro)",
+    "name": "Happy Tours (agencia de viajes, centro)",
     "rating": 4.8,
     "reviews": 716,
     "address": "150 SE 2nd Ave"
