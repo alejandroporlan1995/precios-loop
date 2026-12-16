@@ -29,6 +29,7 @@ button,select{font:inherit}
 .top .wrap{padding-block:28px 30px}
 .eyebrow{font-size:14px;opacity:.85;margin:0 0 8px}
 .top h1{font-size:clamp(30px,4.4vw,46px);max-width:24ch}
+@media(max-width:600px){.top .wrap{padding-block:20px 22px}.top h1{font-size:25px;line-height:1.15}.top .meta{font-size:13px}.eyebrow{font-size:12px}section{padding:30px 0}h2{font-size:22px}.sub{font-size:14px}}
 .top .meta{margin:12px 0 0;opacity:.9;font-size:15px}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgb(0 0 0/.04)}
 .bar .wrap{display:flex;flex-direction:column;gap:10px;padding-block:12px}
@@ -43,7 +44,7 @@ button,select{font:inherit}
 .lbl{font-size:13px;color:var(--mute);margin-right:6px}
 .nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
 .nav a{color:var(--mute);text-decoration:none}.nav a:hover{color:var(--blue)}
-@media(max-width:700px){.nav{display:none}.bar .wrap{gap:8px;padding-block:10px}.ctl{gap:8px}.lbl{display:none}.seg button{padding:0 10px}}
+@media(max-width:700px){.nav{display:none}.bar .wrap{gap:8px;padding-block:8px}.ctl{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}.ctl::-webkit-scrollbar{display:none}.ctl>span{flex:none}.lbl{display:none}.seg button{padding:0 10px;min-height:34px;font-size:13px;white-space:nowrap}.pills button{min-height:36px;padding:0 13px;font-size:14px}}
 </style>
 <header class="top"><div class="wrap">
   <p class="eyebrow">Loop Rent a Car · Precios de la competencia en Miami</p>
@@ -89,6 +90,7 @@ button,select{font:inherit}
 .cat .p{font-size:30px;font-weight:700;line-height:1.1}
 .cat .p small{font-size:14px;font-weight:400;color:var(--mute)}
 .cat .who{font-size:14px}
+@media(max-width:600px){.cats{grid-template-columns:1fr 1fr;gap:10px}.cat{padding:12px;gap:4px}.cat[aria-pressed=true]{padding:11px}.cat h3{font-size:13px}.cat .p{font-size:22px}.cat .p small{font-size:12px}.cat .who{font-size:13px}.tag{font-size:11px;padding:2px 8px;white-space:normal}}
 .tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:600}
 .tag.bad{background:var(--red2);color:var(--red)}.tag.good{background:var(--blue2);color:var(--blue)}.tag.mid{background:var(--soft);color:var(--mute)}
 </style>
@@ -110,6 +112,7 @@ button,select{font:inherit}
 .row.top1 .fill{background:var(--red)}
 .row.me .n{font-weight:700}.row.me .fill{background:var(--ink)}
 .row .v{text-align:end;font-weight:600}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.row .n{grid-column:1;grid-row:1}.row .v{grid-column:2;grid-row:1}.row .track{grid-column:1/-1;grid-row:2;height:8px}.bars{gap:12px}.legend{gap:10px;font-size:12px}}
 .more{margin-top:14px;min-height:42px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:500}
 .legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin:0 0 16px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
@@ -132,12 +135,14 @@ button,select{font:inherit}
 .vs tr.me td{background:var(--soft)}
 .vs .cm{font-size:14px;color:var(--mute);line-height:1.5;max-width:52ch}
 .up{color:var(--red)}.down{color:var(--green)}
-@media(max-width:700px){.vs thead{display:none}.vs tr{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;padding:12px 0;border-bottom:1px solid var(--line)}.vs td{border:0;padding:2px 0}.vs td:first-child,.vs td.cm{grid-column:1/-1}.vs td.n{text-align:start}.vs td.n::before{content:attr(data-l);display:block;font-size:12px;color:var(--mute);font-weight:400}}
+@media(max-width:700px){.vs thead{display:none}.vs tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 10px;padding:12px 0;border-bottom:1px solid var(--line)}.vs td{border:0;padding:2px 0}.vs td:first-child,.vs td.cm,.vs td.gg{grid-column:1/-1}.vs td.n{text-align:start;font-size:14px}.vs td.n::before{content:attr(data-l);display:block;font-size:11px;color:var(--mute);font-weight:400}.vs td.gg::before{display:inline;margin-right:6px}.vs td.gg{font-size:13px}}
+.cmd summary{cursor:pointer;color:var(--blue);font-size:13px;list-style:none}.cmd summary::-webkit-details-marker{display:none}.cmd[open] summary{display:none}.cmd p{margin:0}
 </style>
 <section id="comparar" style="background:var(--soft)"><div class="wrap">
   <h2 id="vsTitle">KAYAK contra la web de cada rentadora</h2>
   <p class="sub" id="vsSub"></p>
   <div style="background:var(--bg);border-radius:14px;padding:6px 12px;overflow-x:auto"><table class="vs" id="vs"></table></div>
+  <button class="more" id="vsMore" hidden>Ver todas</button>
 </div></section>
 
 <style>
@@ -160,13 +165,14 @@ button,select{font:inherit}
 .gr.me{background:var(--blue2);border-radius:8px;padding-inline:8px;border:0}.gr.me .n{font-weight:700}
 .gr.ot .n{color:var(--ink)}
 .gtop{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
-@media(max-width:600px){.gr{grid-template-columns:minmax(0,1fr) 48px 120px}.gr .tk{display:none}}
+@media(max-width:600px){.gr{grid-template-columns:minmax(0,1fr) 46px 104px;gap:8px}.gr .tk{display:none}.gr .c{font-size:13px}.gtop .seg button{font-size:13px}}
 </style>
 <section id="google"><div class="wrap">
   <h2>Reputación en Google</h2>
   <p class="sub" id="gSub"></p>
   <div class="gtop"><span class="seg" id="tGs"><button data-v="rating" aria-pressed="true">Por valoración</button><button data-v="reviews" aria-pressed="false">Por cantidad de reseñas</button></span></div>
   <div class="gl" id="gl"></div>
+  <button class="more" id="gMore" hidden>Ver todas</button>
 </div></section>
 
 <section id="historial"><div class="wrap">
@@ -192,10 +198,12 @@ details.full[open] summary::after{content:"Ocultar"}
 .mx th.sel{color:var(--blue)}
 footer{padding:28px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer p{margin:0 0 8px;max-width:90ch}
+@media(max-width:600px){.mobhint{display:block!important}.mx{font-size:13px}.kpi small,.kpi span{font-size:12px}.summary{font-size:15px;padding:14px}.chg div{font-size:14px}}
 </style>
 <section id="mapa" style="padding-top:0"><div class="wrap">
   <details class="full"><summary>Mapa completo de precios</summary>
     <p class="sub">Todas las rentadoras y todas las categorías. En rojo, el más barato de cada columna; el tono azul marca qué tan barato es. Tocá un encabezado para ordenar.</p>
+    <p class="sub mobhint" style="display:none">Deslizá la tabla hacia los costados para ver todas las categorías.</p>
     <div class="scroll"><table class="mx" id="mx"></table></div>
   </details>
 </div></section>
@@ -210,7 +218,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const usd=n=>n==null||isNaN(n)?"—":(n<0?"-":"")+"$"+Math.abs(n).toLocaleString("es-AR",{minimumFractionDigits:Math.abs(n)%1?2:0,maximumFractionDigits:2});
 const fdate=d=>{if(!d)return"";const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("es-AR",{day:"numeric",month:"long"})};
-let gAll=false,gSort="rating",snaps=[],cfg={loopPrices:{}},cat="economico",filter="all",sortK=null,sortDir=1,loc="aeropuerto",src="kayak",showAll=false;
+let gMore=false,vsAll=false,gAll=false,gSort="rating",snaps=[],cfg={loopPrices:{}},cat="economico",filter="all",sortK=null,sortDir=1,loc="aeropuerto",src="kayak",showAll=false;
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
 const useD=()=>src==="directo"&&loc==="aeropuerto";
 const kp=(a,k)=>a?.cats?.[k]??null,dp=(a,k)=>a?.direct?.cats?.[k]??null;
@@ -273,11 +281,12 @@ function renderVs(){
   $("vsTitle").textContent=`KAYAK contra la web de cada rentadora · ${CN[k]}`;
   if(loc==="centro"){$("vsSub").textContent="En el centro solo relevamos KAYAK: ahí solo hay cadenas grandes.";$("vs").innerHTML="";return}
   $("vsSub").textContent="Precio por día en el aeropuerto, con las mismas fechas. 'Final estimado' le suma al precio de la web los impuestos, el seguro y los peajes que no incluye (ver fórmula al pie). El comentario aclara qué incluye cada web o por qué no se pudo cotizar.";
-  const rows=(s.agencies||[]).filter(a=>a.direct).sort((a,b)=>(dp(a,k)??1e9)-(dp(b,k)??1e9));
+  const wide=matchMedia('(min-width:701px)').matches;let rows=(s.agencies||[]).filter(a=>a.direct).sort((a,b)=>(dp(a,k)??1e9)-(dp(b,k)??1e9));
   const tr=a=>{const K=kp(a,k),D=dp(a,k),F=estP(D,a.direct?.incl);let diff="—";if(K!=null&&D!=null){const p=(D-K)/K*100;diff=`<span class="${p>0?"up":"down"}">${p>0?"+":""}${p.toFixed(0)}%</span>`}
-    return `<tr><td><b>${esc(a.name)}</b></td><td class="n num" data-l="KAYAK">${esc(usd(K))}</td><td class="n num" data-l="Su web">${esc(usd(D))}</td><td class="n num" data-l="Diferencia">${diff}</td><td class="n num" data-l="Final estimado">${esc(usd(F))}</td><td class="n" data-l="Google" style="font-weight:500">${esc(gfmt(a.google)||'—')}</td><td class="cm">${esc([a.direct.note,a.direct.centro].filter(Boolean).join(" "))}</td></tr>`};
+    return `<tr><td><b>${esc(a.name)}</b></td><td class="n num" data-l="KAYAK">${esc(usd(K))}</td><td class="n num" data-l="Su web">${esc(usd(D))}</td><td class="n num" data-l="Diferencia">${diff}</td><td class="n num" data-l="Final estimado">${esc(usd(F))}</td><td class="n gg" data-l="Google" style="font-weight:500">${esc(gfmt(a.google)||'—')}</td><td class="cm"><details class="cmd" ${wide?"open":""}><summary>Ver comentario</summary><p>${esc([a.direct.note,a.direct.centro].filter(Boolean).join(" "))}</p></details></td></tr>`};
   const me=+cfg.loopPrices?.[k]||null;
-  $("vs").innerHTML=`<thead><tr><th>Rentadora</th><th style="text-align:end">KAYAK</th><th style="text-align:end">Su web</th><th style="text-align:end">Web vs KAYAK</th><th style="text-align:end">Final estimado</th><th style="text-align:end">Google</th><th>Comentario</th></tr></thead><tbody>${me?`<tr class="me"><td><b>Loop (tu web)</b></td><td class="n" data-l="KAYAK">—</td><td class="n num" data-l="Su web">${esc(usd(me))}</td><td class="n" data-l="Diferencia">—</td><td class="n num" data-l="Final estimado">${esc(usd(estP(+cfg.loopPrices?.[k]||null,cfg.loopIncl||{})))}</td><td class="n" data-l="Google" style="font-weight:500">${esc(gfmt(cfg.loopGoogle)||'—')}</td><td class="cm">${esc(cfg.loopNote||"")}</td></tr>`:""}${rows.map(tr).join("")}</tbody>`;
+  $("vs").innerHTML=`<thead><tr><th>Rentadora</th><th style="text-align:end">KAYAK</th><th style="text-align:end">Su web</th><th style="text-align:end">Web vs KAYAK</th><th style="text-align:end">Final estimado</th><th style="text-align:end">Google</th><th>Comentario</th></tr></thead><tbody>${me?`<tr class="me"><td><b>Loop (tu web)</b></td><td class="n" data-l="KAYAK">—</td><td class="n num" data-l="Su web">${esc(usd(me))}</td><td class="n" data-l="Diferencia">—</td><td class="n num" data-l="Final estimado">${esc(usd(estP(+cfg.loopPrices?.[k]||null,cfg.loopIncl||{})))}</td><td class="n gg" data-l="Google" style="font-weight:500">${esc(gfmt(cfg.loopGoogle)||'—')}</td><td class="cm"><details class="cmd" ${wide?"open":""}><summary>Ver comentario</summary><p>${esc(cfg.loopNote||"")}</p></details></td></tr>`:""}${(vsAll||wide?rows:rows.slice(0,8)).map(tr).join("")}</tbody>`;
+  $("vsMore").hidden=wide||rows.length<=8;$("vsMore").textContent=vsAll?"Ver menos":`Ver las ${rows.length}`;
 }
 
 function renderMatrix(){
@@ -297,7 +306,8 @@ function renderGoogle(){
   if(loc==="aeropuerto")L=L.concat((G.others||[]).filter(o=>!/centro/i.test(o.name)).map(o=>({n:o.name,g:o,t:"ot"})));
   if(loc==="centro")L=L.concat((G.others||[]).filter(o=>/centro/i.test(o.name)).map(o=>({n:o.name.replace(/\s*\(centro\)/,''),g:o,t:"ot"})));
   const few=x=>x.g.reviews<20?1:0;L.sort((a,b)=>gSort==="rating"?(few(a)-few(b))||(b.g.rating-a.g.rating)||(b.g.reviews-a.g.reviews):(b.g.reviews-a.g.reviews));
-  $("gl").innerHTML=L.map(x=>`<div class="gr ${x.t==="me"?"me":x.t==="ot"?"ot":""}"><span class="n">${esc(x.n)}${x.g.address||x.t==="ot"?`<small>${esc(x.g.address||"")}${x.t==="ot"?" · sin precios relevados":""}</small>`:""}</span><span class="r num ${x.g.rating<3.5?"lo":""}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</span><span class="tk"><div style="width:${x.g.rating/5*100}%"></div></span><span class="c num">${esc(x.g.reviews.toLocaleString('es-AR'))} ${x.g.reviews===1?'reseña':'reseñas'}${x.g.reviews<20?' · pocas':''}</span></div>`).join("")||`<p class="empty">Sin datos de Google.</p>`;
+  const gShow=gMore?L:L.slice(0,15);$("gMore").hidden=L.length<=15;$("gMore").textContent=gMore?"Ver menos":`Ver las ${L.length}`;
+  $("gl").innerHTML=gShow.map(x=>`<div class="gr ${x.t==="me"?"me":x.t==="ot"?"ot":""}"><span class="n">${esc(x.n)}${x.g.address||x.t==="ot"?`<small>${esc(x.g.address||"")}${x.t==="ot"?" · sin precios relevados":""}</small>`:""}</span><span class="r num ${x.g.rating<3.5?"lo":""}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</span><span class="tk"><div style="width:${x.g.rating/5*100}%"></div></span><span class="c num">${esc(x.g.reviews.toLocaleString('es-AR'))} ${x.g.reviews===1?'reseña':'reseñas'}${x.g.reviews<20?' · pocas':''}</span></div>`).join("")||`<p class="empty">Sin datos de Google.</p>`;
     document.querySelectorAll("#tGs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===gSort));
 }
 
@@ -342,9 +352,12 @@ $("tSrc").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&
 $("tFin").addEventListener("click",e=>{const b=e.target.closest("button");if(b){fin=b.dataset.v==="fin";render()}});
 $("tType").addEventListener("click",e=>{const b=e.target.closest("button");if(b){filter=b.dataset.v;render()}});
 $("tGs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){gSort=b.dataset.v;renderGoogle()}});
+$("gMore").addEventListener("click",()=>{gMore=!gMore;renderGoogle()});
+$("vsMore").addEventListener("click",()=>{vsAll=!vsAll;renderVs()});
 $("moreBtn").addEventListener("click",()=>{showAll=!showAll;render()});
 $("mx").addEventListener("click",e=>{const th=e.target.closest("th[data-s]");if(!th)return;const k=th.dataset.s;sortDir=(sortK||cat)===k?-sortDir:1;sortK=k;renderMatrix()});
 $("hsel").addEventListener("change",drawHist);$("hcat").addEventListener("change",drawHist);
+matchMedia('(min-width:701px)').addEventListener('change',()=>snaps.length&&renderVs());
 const hro=new ResizeObserver(drawHist);hro.observe($("hsvg"));
 fetch("data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(D=>{
   snaps=(D.snaps||[]).filter(d=>d&&d.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(D.cfg||{})};window.__D=D;render()
