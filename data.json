@@ -21,6 +21,17 @@
       "compacto": 22.0,
       "intermedio": 21.33,
       "suv": 47.33
+     },
+     "direct": {
+      "cats": {
+       "economico": 21.6,
+       "compacto": 21.87,
+       "intermedio": 22.14,
+       "suv": 49.5
+      },
+      "note": "Precio con impuestos y cargos incluidos (pago anticipado; pagando después sale 10-11% más). Se puede buscar por enlace directo.",
+      "centro": "Sin sede en el centro: su web solo ofrece el aeropuerto de Miami (MIA).",
+      "url": "https://nucarrentals.com/search-results?PICKUP=MIA&DROPOFF=same&daterange=12%2F23%2F2026+-+12%2F26%2F2026&STARTTIME=10%3A00&ENDTIME=10%3A00"
      }
     },
     {
@@ -34,6 +45,19 @@
       "grande": 34.33,
       "suv": 53.0,
       "van": 483.67
+     },
+     "direct": {
+      "cats": {
+       "economico": 120,
+       "compacto": 120,
+       "intermedio": 120,
+       "grande": 135,
+       "suv": 159.5,
+       "suv_grande": 360,
+       "van": 1050
+      },
+      "note": "En su web propia sale unas 5 veces más caro que en KAYAK (ahí económico ~$25/día). Horario usado por la web: retiro 12:00 y devolución 11:00.",
+      "centro": "Sin sede en el centro: tiene aeropuerto (MIA) y Miami Beach."
      }
     },
     {
@@ -60,6 +84,19 @@
       "grande": 33.0,
       "suv": 43.33,
       "suv_grande": 71.33
+     },
+     "direct": {
+      "cats": {
+       "economico": 67.2,
+       "compacto": 69.44,
+       "intermedio": 71.68,
+       "grande": 76.16,
+       "suv": 89.6,
+       "suv_grande": 159.06,
+       "premium": 190.87
+      },
+      "note": "Mejor precio por día en su web. Sale más del doble que en KAYAK (ahí económico ~$30/día).",
+      "centro": "Sin sede en el centro según KAYAK; en su web cotizado solo en el aeropuerto."
      }
     },
     {
@@ -101,6 +138,11 @@
       "suv": 91.67,
       "suv_grande": 257.67,
       "premium": 96.67
+     },
+     "direct": {
+      "cats": {},
+      "note": "No tiene web propia con reservas: solo vende a través de KAYAK, Expedia y otros agregadores.",
+      "centro": ""
      }
     },
     {
@@ -130,6 +172,20 @@
       "suv_grande": 322.67,
       "van": 107.67,
       "premium": 161.33
+     },
+     "direct": {
+      "cats": {
+       "economico": 33,
+       "compacto": 33,
+       "intermedio": 41,
+       "grande": 48,
+       "suv": 63,
+       "suv_grande": 153,
+       "van": 103,
+       "premium": 93
+      },
+      "note": "Total de 3 días ÷ 3. Incluye cobertura de daños, responsabilidad civil y robo. En su web sale más barato que en KAYAK.",
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto (MIA)."
      }
     },
     {
@@ -168,6 +224,21 @@
       "suv": 61.33,
       "suv_grande": 435.0,
       "van": 187.67
+     },
+     "direct": {
+      "cats": {
+       "economico": 50.5,
+       "compacto": 50.5,
+       "intermedio": 70.5,
+       "grande": 110.5,
+       "suv": 140.5,
+       "suv_grande": 260.5,
+       "van": 160.5,
+       "premium": 250.5
+      },
+      "note": "Precio por día publicado en su web (no aclara si incluye impuestos). Se puede buscar por enlace directo.",
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto.",
+      "url": "https://www.capitalrentacar.com/fleet/?locationId=43&locationName=Miami+Airport&pickup=12%2F23%2F2026+10%3A00am&dropoff=12%2F26%2F2026+10%3A00am&age=25&days=3"
      }
     },
     {
@@ -183,6 +254,19 @@
       "suv_grande": 500.0,
       "van": 500.0,
       "premium": 642.33
+     },
+     "direct": {
+      "cats": {
+       "economico": 23.74,
+       "compacto": 23.74,
+       "intermedio": 25.0,
+       "grande": 32.47,
+       "suv": 99.99,
+       "suv_grande": 249.99,
+       "van": 249.99
+      },
+      "note": "En su web sale mucho más barato que en KAYAK (ahí económico ~$59/día). Varios modelos sin disponibilidad.",
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto (MIA)."
      }
     },
     {
@@ -195,6 +279,17 @@
       "intermedio": 62.33,
       "grande": 123.33,
       "suv": 187.33
+     },
+     "direct": {
+      "cats": {
+       "compacto": 69.44,
+       "intermedio": 69.44,
+       "grande": 144.34,
+       "suv": 219.24
+      },
+      "note": "Total de 3 días ÷ 3 en rentcar.rent (su sistema de reservas). En su web publican el código ONE20 para un 20% de descuento. Se puede buscar por enlace directo.",
+      "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach (2609 Collins Ave).",
+      "url": "https://rentcar.rent/search?dateFrom=23-12-2026&dateTo=26-12-2026&dropOffEndpoint=oneswitch&dropOffId=1&hourFrom=10%3A00&hourTo=10%3A00&ilimitedKm=true&onlyFullAvailability=false&pickUpEndpoint=oneswitch&pickUpId=1"
      }
     },
     {
@@ -207,6 +302,17 @@
       "intermedio": 69.33,
       "grande": 73.67,
       "suv": 81.33
+     },
+     "direct": {
+      "cats": {
+       "economico": 73.24,
+       "compacto": 79.34,
+       "intermedio": 84.15,
+       "grande": 93.58,
+       "suv": 102.09
+      },
+      "note": "Total de 3 días ÷ 3, convertido a dólares en su propia web (cobran en euros). En su web sale más caro que en KAYAK (ahí ~$64/día).",
+      "centro": "Su buscador muestra 'Miami, FL' como ciudad, además del aeropuerto. Pendiente de revisar."
      }
     },
     {
@@ -219,6 +325,19 @@
       "intermedio": 64.33,
       "grande": 128.33,
       "suv": 194.33
+     },
+     "direct": {
+      "cats": {
+       "economico": 89,
+       "compacto": 89,
+       "intermedio": 89,
+       "grande": 169,
+       "suv": 246,
+       "suv_grande": 256.33
+      },
+      "note": "Precio de lista por día. Pagando online hay un descuento: el económico queda en $223 por 3 días (~$74/día). Franquicia por daños de $1000 y depósito de $500. Se puede buscar por enlace directo.",
+      "centro": "Sin sede en el centro: tiene aeropuerto (MIA) y Miami Beach.",
+      "url": "https://streetrentacar.com/es/buscar?dateFrom=12-23-2026&dateTo=12-26-2026&hourFrom=10%3A00&hourTo=10%3A00&dropOffPlaceId=803&pickUpPlaceId=803&pickUpPlaceName=Miami+Airport+%28MIA%29&dropOffPlaceName=Miami+Airport+%28MIA%29&pickUpEndpoint=&pickUpPlaceIATACode=MIA&dropOffPlaceIATACode=MIA&dropOffEndpoint=&unlimitedKm=false"
      }
     },
     {
@@ -245,6 +364,11 @@
       "intermedio": 66.33,
       "grande": 66.33,
       "suv": 100.0
+     },
+     "direct": {
+      "cats": {},
+      "note": "En su web, las 9 categorías de Miami Airport figuran 'Not Available' para esas fechas, aunque en KAYAK aparecía desde ~$66/día. Es una cadena mexicana.",
+      "centro": "Sin sede en el centro: tiene Miami Airport y Miami Executive Airport."
      }
     },
     {
@@ -339,6 +463,19 @@
       "suv": 301.33,
       "suv_grande": 301.33,
       "van": 173.33
+     },
+     "direct": {
+      "cats": {
+       "economico": 115.2,
+       "compacto": 115.2,
+       "intermedio": 129.6,
+       "grande": 504,
+       "suv": 504,
+       "suv_grande": 360,
+       "van": 216
+      },
+      "note": "Total de 3 días ÷ 3 con la cobertura básica (franquicia de $1000). Hay opciones con más seguro que salen más caras.",
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
      }
     },
     {
@@ -350,6 +487,11 @@
       "compacto": 97.0,
       "intermedio": 102.0,
       "grande": 109.33
+     },
+     "direct": {
+      "cats": {},
+      "note": "Es una cadena italiana. En su web, las 15 categorías de Miami figuran 'no disponible para reserva online' en esas fechas: piden consultar.",
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
      }
     },
     {
@@ -372,6 +514,11 @@
       "compacto": 119.33,
       "intermedio": 119.33,
       "suv": 160.0
+     },
+     "direct": {
+      "cats": {},
+      "note": "Su web no deja cotizar 3 días en esas fechas: pide un alquiler mínimo de 4 días (también lo rechazó con 4) y deriva a WhatsApp.",
+      "centro": "Ofrece 'Miami y alrededores' con entrega en hotel, puerto y estación Brightline (centro)."
      }
     },
     {
@@ -498,6 +645,19 @@
       "suv": 283.0,
       "suv_grande": 414.0,
       "van": 283.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 240,
+       "compacto": 240,
+       "intermedio": 420,
+       "grande": 420,
+       "suv": 300,
+       "suv_grande": 420,
+       "van": 300
+      },
+      "note": "Total de 3 días ÷ 3 con la cobertura básica. En su web sale mucho más caro que en KAYAK (ahí, desde ~$283 por 3 días en SUV). Usa la misma plataforma que Zezgo.",
+      "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
      }
     },
     {
@@ -524,6 +684,71 @@
       "suv": 380.67,
       "premium": 456.67
      }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "suv": 39.49,
+       "suv_grande": 50.0,
+       "van": 36.0,
+       "premium": 103.5
+      },
+      "note": "Económico, intermedio, SUV intermedio y vans de 7-8 pasajeros sin disponibilidad para esas fechas. Seguro a todo riesgo incluido según su web.",
+      "centro": "Sin oficina en el centro; ofrece entrega a domicilio (no cotizada)."
+     }
+    },
+    {
+     "name": "HDC Rent a Car",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 7,
+       "compacto": 7,
+       "intermedio": 8,
+       "grande": 10,
+       "suv": 13,
+       "suv_grande": 300,
+       "van": 300
+      },
+      "note": "Tarifa base sin impuestos ni seguros, que seguramente se cobran aparte en el mostrador. Así es como se ven tan baratos en los comparadores.",
+      "centro": "Sin sede en el centro: su oficina de Miami está en 4019 NW 28th St, en la zona del aeropuerto."
+     }
+    },
+    {
+     "name": "Hub Rent a Car",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "En su web dice 'No Rates Found': no tiene tarifas para esas fechas en el aeropuerto. Comparte dirección en Miami Beach con Stride (2609 Collins Ave).",
+      "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach."
+     }
+    },
+    {
+     "name": "Priceless",
+     "type": "Local",
+     "rating": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 459.01,
+       "compacto": 459.01,
+       "intermedio": 459.01,
+       "grande": 686.39,
+       "suv": 913.76,
+       "suv_grande": 2732.76,
+       "van": 3187.51
+      },
+      "note": "Total de 3 días ÷ 3 (pago anticipado). Son precios muy altos para Navidad: un compacto sale $1.377 por 3 días. Puede que estén bloqueando esas fechas con tarifas altas.",
+      "centro": "Tiene la sucursal 'Miami Local', pero está en la misma dirección que la del aeropuerto (4120 NW 28th St) y es algo más cara. No tiene sede en el centro."
+     }
     }
    ],
    "categoryMin": {
@@ -546,10 +771,148 @@
     "van": "AddCar",
     "premium": "U-Save"
    },
-   "summary": "Primera búsqueda con fechas reales (retiro el 23-dic y devolución el 26-dic a las 10:00 en MIA). NU Car es la más barata en económico ($20,67/día), compacto ($22/día) e intermedio ($21,33/día). En SUV la más barata es Fox ($43,33/día). Las cadenas grandes cuestan entre 3 y 5 veces más en semana de Navidad. Loop no aparece en KAYAK."
+   "summary": "Búsqueda con retiro el 23-dic y devolución el 26-dic. En KAYAK, NU Car es la más barata en económico ($20,67/día), compacto e intermedio, y Fox en SUV ($43,33). En las webs propias, HDC publica la tarifa base más baja ($7/día, sin impuestos ni seguros) y NU Car la más baja con impuestos incluidos ($21,60/día). Varias rentadoras cobran en su web mucho más que en KAYAK (Fox, Mex, Zezgo, RightCars), y otras mucho menos (Carwiz, AddCar). En el centro de Miami solo hay cadenas grandes; la más barata es Hertz, con económico a $98,67/día.",
+   "categoryMinDirect": {
+    "economico": 7,
+    "compacto": 7,
+    "intermedio": 8,
+    "grande": 10,
+    "suv": 13,
+    "suv_grande": 50.0,
+    "van": 36.0,
+    "premium": 93
+   },
+   "categoryWhoDirect": {
+    "economico": "HDC Rent a Car",
+    "compacto": "HDC Rent a Car",
+    "intermedio": "HDC Rent a Car",
+    "grande": "HDC Rent a Car",
+    "suv": "HDC Rent a Car",
+    "suv_grande": "Senda",
+    "van": "Senda",
+    "premium": "AddCar"
+   },
+   "directSearch": {
+    "note": "Cotización hecha en la web propia de cada rentadora con las mismas fechas (retiro 23-dic, devolución 26-dic, 10:00, aeropuerto de Miami). Cada web informa el precio a su manera: con o sin impuestos y seguros. Mirá el comentario de cada una.",
+    "count": 19
+   },
+   "centro": {
+    "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
+    "note": "KAYAK, sucursales fuera del aeropuerto a menos de 2 millas del centro de Miami (Downtown/Brickell). 129 ofertas, todas de cadenas grandes: ninguna rentadora local tiene sucursal en el centro.",
+    "agencies": [
+     {
+      "name": "Hertz",
+      "type": "Grande",
+      "cats": {
+       "economico": 98.67,
+       "compacto": 107.33,
+       "intermedio": 108.0,
+       "grande": 121.0,
+       "suv": 113.0,
+       "suv_grande": 136.67,
+       "van": 150.33,
+       "premium": 110.67
+      }
+     },
+     {
+      "name": "Thrifty",
+      "type": "Grande",
+      "cats": {
+       "economico": 99.0,
+       "compacto": 108.0,
+       "intermedio": 108.0,
+       "grande": 121.0,
+       "suv": 124.67,
+       "van": 150.33
+      }
+     },
+     {
+      "name": "Dollar",
+      "type": "Grande",
+      "cats": {
+       "economico": 99.0,
+       "compacto": 108.0,
+       "intermedio": 108.0,
+       "grande": 121.0,
+       "suv": 124.67,
+       "suv_grande": 211.33,
+       "van": 150.33,
+       "premium": 202.33
+      }
+     },
+     {
+      "name": "Enterprise",
+      "type": "Grande",
+      "cats": {
+       "economico": 126.0,
+       "compacto": 122.67,
+       "intermedio": 124.0,
+       "grande": 131.67,
+       "suv": 145.33,
+       "suv_grande": 285.67,
+       "van": 163.33,
+       "premium": 164.33
+      }
+     },
+     {
+      "name": "SIXT",
+      "type": "Grande",
+      "cats": {
+       "compacto": 137.0,
+       "intermedio": 138.0,
+       "grande": 146.0,
+       "suv": 188.33,
+       "van": 402.33,
+       "premium": 222.33
+      }
+     },
+     {
+      "name": "Budget",
+      "type": "Grande",
+      "cats": {
+       "suv": 142.67
+      }
+     },
+     {
+      "name": "Avis",
+      "type": "Grande",
+      "cats": {
+       "suv": 142.67
+      }
+     }
+    ],
+    "categoryMin": {
+     "economico": 98.67,
+     "compacto": 107.33,
+     "intermedio": 108.0,
+     "grande": 121.0,
+     "suv": 113.0,
+     "suv_grande": 136.67,
+     "van": 150.33,
+     "premium": 110.67
+    },
+    "categoryWho": {
+     "economico": "Hertz",
+     "compacto": "Hertz",
+     "intermedio": "Hertz",
+     "grande": "Hertz",
+     "suv": "Hertz",
+     "suv_grande": "Hertz",
+     "van": "Hertz",
+     "premium": "Hertz"
+    }
+   }
   }
  ],
  "cfg": {
-  "loopPrices": {}
+  "loopPrices": {
+   "intermedio": 36.5,
+   "grande": 42.11,
+   "suv": 48.84,
+   "suv_grande": 77.15,
+   "van": 113.19,
+   "premium": 115.01
+  },
+  "loopNote": "Tarifas publicadas en looprentacar.com para las mismas fechas, sin impuestos ni seguros. Solo la Minivan se puede reservar online: el resto dice 'Contáctenos'."
  }
 }

@@ -1,0 +1,119 @@
+{
+ "nota": "Sitios propios de cada rentadora y cómo se cotizó el 16-dic-2026. Los enlaces con 'url' aceptan las fechas en la dirección: cambiar 23-12-2026/26-12-2026 por las fechas nuevas.",
+ "sitios": {
+  "Loop Rent a Car": "looprentacar.com",
+  "Senda": "sendarent.com",
+  "NU Car": "nucarrentals.com",
+  "Mex Rent A Car": "mexrentacar.com",
+  "NextCar": "nextcarrental.com",
+  "Fox": "foxrentacar.com",
+  "Green Motion": "greenmotion.com",
+  "U-Save": "usave.com",
+  "AddCar": "addcarrental.com",
+  "Easirent": "us.easirent.com",
+  "Ace": "acerentacar.com",
+  "Capital Rent A Car": "capitalrentacar.com",
+  "Carwiz": "carwiz.rent",
+  "Stride": "miami.striderentacar.com",
+  "Autounion": "autounionrentacar.com",
+  "Street Rent a Car": "streetrentacar.com",
+  "America Car Rental": "america-carrental.com",
+  "Surprice": "surpricemobility.com",
+  "Rent-A-Wreck": "rentawreck.com",
+  "Zezgo": "zezgo.com",
+  "Ecovia": "ecoviarent.com",
+  "Drive A Rent a Car": "drivearentacar.com",
+  "United Rent A Car": "united-rent-a-car.com",
+  "Zoom Rent A Car": "zoomrentals.com",
+  "Victory": "victoryrentalcar.com",
+  "HDC Rent a Car": "hdcrentacar.com",
+  "Hub Rent a Car": "hubrentacar.com",
+  "Priceless": "pricelesscarrental.com",
+  "RightCars": "right-cars.com",
+  "Blue Auto Trading": "blueautotrading.com"
+ },
+ "cotizacion": {
+  "Senda": {
+   "note": "Económico, intermedio, SUV intermedio y vans de 7-8 pasajeros sin disponibilidad para esas fechas. Seguro a todo riesgo incluido según su web.",
+   "centro": "Sin oficina en el centro; ofrece entrega a domicilio (no cotizada)."
+  },
+  "Loop Rent a Car": {
+   "note": "Tarifas de looprentacar.com sin impuestos ni seguros. Solo la Minivan se puede reservar online; las demás categorías dicen 'Contáctenos'. El 'Economy Sedan' es un Toyota Corolla, así que lo cuento como intermedio."
+  },
+  "NU Car": {
+   "note": "Precio con impuestos y cargos incluidos (pago anticipado; pagando después sale 10-11% más). Se puede buscar por enlace directo.",
+   "url": "https://nucarrentals.com/search-results?PICKUP=MIA&DROPOFF=same&daterange=12%2F23%2F2026+-+12%2F26%2F2026&STARTTIME=10%3A00&ENDTIME=10%3A00",
+   "centro": "Sin sede en el centro: su web solo ofrece el aeropuerto de Miami (MIA)."
+  },
+  "Mex Rent A Car": {
+   "note": "En su web propia sale unas 5 veces más caro que en KAYAK (ahí económico ~$25/día). Horario usado por la web: retiro 12:00 y devolución 11:00.",
+   "centro": "Sin sede en el centro: tiene aeropuerto (MIA) y Miami Beach."
+  },
+  "AddCar": {
+   "note": "Total de 3 días ÷ 3. Incluye cobertura de daños, responsabilidad civil y robo. En su web sale más barato que en KAYAK.",
+   "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto (MIA)."
+  },
+  "Capital Rent A Car": {
+   "note": "Precio por día publicado en su web (no aclara si incluye impuestos). Se puede buscar por enlace directo.",
+   "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto.",
+   "url": "https://www.capitalrentacar.com/fleet/?locationId=43&locationName=Miami+Airport&pickup=12%2F23%2F2026+10%3A00am&dropoff=12%2F26%2F2026+10%3A00am&age=25&days=3"
+  },
+  "Global Rent A Car": {
+   "note": "No tiene web propia con reservas: solo vende a través de KAYAK, Expedia y otros agregadores."
+  },
+  "Carwiz": {
+   "note": "En su web sale mucho más barato que en KAYAK (ahí económico ~$59/día). Varios modelos sin disponibilidad.",
+   "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto (MIA)."
+  },
+  "Stride": {
+   "note": "Total de 3 días ÷ 3 en rentcar.rent (su sistema de reservas). En su web publican el código ONE20 para un 20% de descuento. Se puede buscar por enlace directo.",
+   "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach (2609 Collins Ave).",
+   "url": "https://rentcar.rent/search?dateFrom=23-12-2026&dateTo=26-12-2026&dropOffEndpoint=oneswitch&dropOffId=1&hourFrom=10%3A00&hourTo=10%3A00&ilimitedKm=true&onlyFullAvailability=false&pickUpEndpoint=oneswitch&pickUpId=1"
+  },
+  "Autounion": {
+   "note": "Total de 3 días ÷ 3, convertido a dólares en su propia web (cobran en euros). En su web sale más caro que en KAYAK (ahí ~$64/día).",
+   "centro": "Su buscador muestra 'Miami, FL' como ciudad, además del aeropuerto. Pendiente de revisar."
+  },
+  "Street Rent a Car": {
+   "note": "Precio de lista por día. Pagando online hay un descuento: el económico queda en $223 por 3 días (~$74/día). Franquicia por daños de $1000 y depósito de $500. Se puede buscar por enlace directo.",
+   "centro": "Sin sede en el centro: tiene aeropuerto (MIA) y Miami Beach.",
+   "url": "https://streetrentacar.com/es/buscar?dateFrom=12-23-2026&dateTo=12-26-2026&hourFrom=10%3A00&hourTo=10%3A00&dropOffPlaceId=803&pickUpPlaceId=803&pickUpPlaceName=Miami+Airport+%28MIA%29&dropOffPlaceName=Miami+Airport+%28MIA%29&pickUpEndpoint=&pickUpPlaceIATACode=MIA&dropOffPlaceIATACode=MIA&dropOffEndpoint=&unlimitedKm=false"
+  },
+  "America Car Rental": {
+   "note": "En su web, las 9 categorías de Miami Airport figuran 'Not Available' para esas fechas, aunque en KAYAK aparecía desde ~$66/día. Es una cadena mexicana.",
+   "centro": "Sin sede en el centro: tiene Miami Airport y Miami Executive Airport."
+  },
+  "Zezgo": {
+   "note": "Total de 3 días ÷ 3 con la cobertura básica (franquicia de $1000). Hay opciones con más seguro que salen más caras.",
+   "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
+  },
+  "Ecovia": {
+   "note": "Es una cadena italiana. En su web, las 15 categorías de Miami figuran 'no disponible para reserva online' en esas fechas: piden consultar.",
+   "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
+  },
+  "Drive A Rent a Car": {
+   "note": "Su web no deja cotizar 3 días en esas fechas: pide un alquiler mínimo de 4 días (también lo rechazó con 4) y deriva a WhatsApp.",
+   "centro": "Ofrece 'Miami y alrededores' con entrega en hotel, puerto y estación Brightline (centro)."
+  },
+  "HDC Rent a Car": {
+   "note": "Tarifa base sin impuestos ni seguros, que seguramente se cobran aparte en el mostrador. Así es como se ven tan baratos en los comparadores.",
+   "centro": "Sin sede en el centro: su oficina de Miami está en 4019 NW 28th St, en la zona del aeropuerto."
+  },
+  "Hub Rent a Car": {
+   "note": "En su web dice 'No Rates Found': no tiene tarifas para esas fechas en el aeropuerto. Comparte dirección en Miami Beach con Stride (2609 Collins Ave).",
+   "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach."
+  },
+  "Priceless": {
+   "note": "Total de 3 días ÷ 3 (pago anticipado). Son precios muy altos para Navidad: un compacto sale $1.377 por 3 días. Puede que estén bloqueando esas fechas con tarifas altas.",
+   "centro": "Tiene la sucursal 'Miami Local', pero está en la misma dirección que la del aeropuerto (4120 NW 28th St) y es algo más cara. No tiene sede en el centro."
+  },
+  "RightCars": {
+   "note": "Total de 3 días ÷ 3 con la cobertura básica. En su web sale mucho más caro que en KAYAK (ahí, desde ~$283 por 3 días en SUV). Usa la misma plataforma que Zezgo.",
+   "centro": "Sin sede en el centro: en Miami solo tiene el aeropuerto."
+  },
+  "Fox": {
+   "note": "Mejor precio por día en su web. Sale más del doble que en KAYAK (ahí económico ~$30/día).",
+   "centro": "Sin sede en el centro según KAYAK; en su web cotizado solo en el aeropuerto."
+  }
+ }
+}

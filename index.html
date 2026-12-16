@@ -41,6 +41,13 @@ select{min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(-
 .pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
 .pills button{flex:none;border-radius:99px}
 .pills button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.ctl{display:flex;gap:16px 24px;flex-wrap:wrap;margin-top:8px}
+.tog{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.tog span{font-size:13px;color:var(--mute);margin-right:2px}
+.tog button{min-height:36px;padding:0 12px;font-size:14px;border-radius:8px}
+.tog button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tog button:disabled{opacity:.45;cursor:not-allowed}
+.srcnote{font-size:14px;color:var(--mute);margin:10px 0 0;max-width:90ch}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:24px}
 .kpi{background:var(--bg);padding:18px}
 .kpi b{display:block;font-size:clamp(28px,3.6vw,40px);line-height:1.05;font-weight:700}
@@ -49,12 +56,13 @@ select{min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(-
 </style>
 <header class="top"><div class="wrap">
   <div class="brand">Loop Rent a Car · Precios de la competencia</div>
-  <nav><a href="#mercado">Mercado</a><a href="#mapa">Mapa de precios</a><a href="#categorias">Categorías</a><a href="#cambios">Cambios</a><a href="#historial">Historial</a></nav>
+  <nav><a href="#mercado">Mercado</a><a href="#mapa">Mapa de precios</a><a href="#categorias">Categorías</a><a href="#comparar">KAYAK vs web</a><a href="#cambios">Cambios</a><a href="#historial">Historial</a></nav>
 </div></header>
-<div class="catbar"><div class="wrap"><div class="pills" id="pills" role="group" aria-label="Categoría de auto"></div></div></div>
+<div class="catbar"><div class="wrap"><div class="pills" id="pills" role="group" aria-label="Categoría de auto"></div><div class="ctl"><div class="tog" id="tLoc" role="group" aria-label="Lugar de retiro"><span>Retiro</span><button data-v="aeropuerto" aria-pressed="true">Aeropuerto</button><button data-v="centro" aria-pressed="false">Centro</button></div><div class="tog" id="tSrc" role="group" aria-label="Fuente de precios"><span>Precios</span><button data-v="kayak" aria-pressed="true">KAYAK</button><button data-v="directo" aria-pressed="false">Web de cada rentadora</button></div></div></div></div>
 <div class="wrap hero">
   <h1 id="title">Cargando los precios de hoy…</h1>
   <p class="meta" id="meta"></p>
+  <p class="srcnote" id="srcnote"></p>
   <div class="kpis" id="kpis"></div>
 </div>
 
@@ -75,7 +83,7 @@ select{min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(-
 </style>
 <section id="mercado"><div class="wrap">
   <h2 id="mkTitle">Precio por día de cada competidor</h2>
-  <p class="sub">El auto más barato que ofrece cada agencia en esta categoría, en dólares por día. Las barras se cortan en el triple del más barato, para que se lean las diferencias.</p>
+  <p class="sub">El auto más barato que ofrece cada agencia en esta categoría, en dólares por día. Las barras más largas están cortadas para que se lean las diferencias entre las baratas.</p>
   <div class="seg" role="group" aria-label="Filtrar agencias">
     <button data-f="all" aria-pressed="true">Todas</button><button data-f="Local" aria-pressed="false">Locales</button><button data-f="Grande" aria-pressed="false">Cadenas grandes</button>
   </div>
@@ -121,6 +129,21 @@ select{min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(-
 .up{color:var(--red);font-weight:600}.down{color:var(--blue);font-weight:600}
 .note{background:var(--soft);border-radius:12px;padding:16px 18px;margin-bottom:16px;white-space:pre-wrap}
 </style>
+<style>
+.vs{width:100%;border-collapse:collapse;font-size:15px}
+.vs th,.vs td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}
+.vs th{color:var(--mute);font-size:14px;font-weight:600}
+.vs td.n{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vs td.cm{color:var(--mute);font-size:14px;min-width:260px}
+.vs .up{color:var(--red);font-weight:600}.vs .down{color:var(--blue);font-weight:600}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start!important;min-width:0!important}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<section id="comparar"><div class="wrap">
+  <h2 id="vsTitle">KAYAK contra la web de cada rentadora</h2>
+  <p class="sub" id="vsSub"></p>
+  <div class="scroll"><table class="vs stack" id="vs"></table></div>
+</div></section>
+
 <section id="cambios"><div class="wrap">
   <h2>Qué cambió desde la última búsqueda</h2>
   <p class="sub" id="chgSub"></p>
@@ -142,7 +165,7 @@ footer p{margin:0 0 8px;max-width:90ch}
   <svg id="hsvg" role="img" aria-label="Evolución del precio"></svg>
 </div></section>
 
-<footer><div class="wrap"><p id="method"></p><p>Los precios cambian según las fechas, así que todas las búsquedas usan la misma regla: retiro dentro de 7 días a las 10:00 en el aeropuerto de Miami, por 3 días.</p></div></footer>
+<footer><div class="wrap"><p id="method"></p><p>Los precios cambian según las fechas, así que todas las búsquedas usan la misma regla: retiro dentro de 7 días a las 10:00, por 3 días. "Aeropuerto" son las sucursales de MIA y alrededores; "Centro" son las que están a menos de 2 millas del centro de Miami (Downtown/Brickell).</p></div></footer>
 
 <script>
 {
@@ -152,13 +175,18 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const usd=n=>n==null||n===""||isNaN(n)?"—":(n<0?"-":"")+"$"+Math.abs(n).toLocaleString("es-AR",{minimumFractionDigits:Math.abs(n)%1?2:0,maximumFractionDigits:2});
 const fdate=d=>{if(!d)return"";const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("es-AR",{day:"numeric",month:"short"})};
-let snaps=[],cfg={loopPrices:{}},cat="economico",filter="all",sortK=null,sortDir=1;
+let snaps=[],cfg={loopPrices:{}},cat="economico",filter="all",sortK=null,sortDir=1,loc="aeropuerto",src="kayak";
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
-const price=(a,k)=>a?.cats?.[k]??null;
+const useDirect=()=>src==="directo"&&loc==="aeropuerto";
+const price=(a,k)=>(useDirect()?a?.direct?.cats?.[k]:a?.cats?.[k])??null;
+const kp=(a,k)=>a?.cats?.[k]??null,dp=(a,k)=>a?.direct?.cats?.[k]??null;
+const agsOf=s=>loc==="centro"?(s?.centro?.agencies||[]):(s?.agencies||[]);
+const minOf=s=>loc==="centro"?(s?.centro?.categoryMin||{}):useDirect()?(s?.categoryMinDirect||{}):(s?.categoryMin||{});
+const whoOf=s=>loc==="centro"?(s?.centro?.categoryWho||{}):useDirect()?(s?.categoryWhoDirect||{}):(s?.categoryWho||{});
 const lp=k=>{const v=+cfg.loopPrices?.[k];return v>0?v:null};
 
 function renderPills(){
-  const s=latest(),has=new Set(CATS.map(c=>c[0]).filter(k=>(s?.agencies||[]).some(a=>price(a,k)!=null)));
+  const s=latest(),has=new Set(CATS.map(c=>c[0]).filter(k=>agsOf(s).some(a=>price(a,k)!=null)));if(!has.has(cat)&&has.size)cat=[...has][0];
   $("pills").innerHTML=CATS.filter(([k])=>has.has(k)).map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===cat}">${l}</button>`).join("");
 }
 
@@ -166,38 +194,41 @@ function render(){
   const s=latest();
   if(!s){$("title").textContent="Todavía no hay búsquedas guardadas";return}
   renderPills();
-  const ag=(s.agencies||[]).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat));
+  const ag=agsOf(s).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat));
   const best=ag[0],L=ag.filter(a=>a.type==="Local"),B=ag.filter(a=>a.type==="Grande");
   const avg=x=>x.length?x.reduce((t,a)=>t+price(a,cat),0)/x.length:null;
   $("title").textContent=best?`${best.name} es la más barata en ${cl(cat)}: ${usd(price(best,cat))} por día`:`Sin ofertas en ${CN[cat]}`;
   const sr=s.search||{};
-  $("meta").textContent=`Búsqueda del ${fdate(s.date)}: ${sr.location||"MIA"}, retiro el ${fdate(sr.from)} y devolución el ${fdate(sr.to)} (${sr.days||"?"} días) · ${(s.agencies||[]).length} agencias · Fuente: ${s.source||"—"}`;
+  $("meta").textContent=`Búsqueda del ${fdate(s.date)}: ${sr.location||"MIA"}, retiro el ${fdate(sr.from)} y devolución el ${fdate(sr.to)} (${sr.days||"?"} días) · ${agsOf(s).length} agencias · ${loc==="centro"?"Centro de Miami":"Aeropuerto (MIA)"}`;
+  $("srcnote").textContent=loc==="centro"?(s.centro?.source||"")+". "+(s.centro?.note||""):useDirect()?(s.directSearch?.note||""):"Fuente: "+(s.source||"KAYAK")+". Las rentadoras que solo venden por su web no aparecen acá: cambiá a 'Web de cada rentadora'.";
+  document.querySelectorAll('#tSrc button').forEach(b=>{b.disabled=loc==="centro"&&b.dataset.v==="directo";b.setAttribute('aria-pressed',(loc==="centro"?"kayak":src)===b.dataset.v)});
+  document.querySelectorAll('#tLoc button').forEach(b=>b.setAttribute('aria-pressed',loc===b.dataset.v));
   const me=lp(cat);
   const k=[[usd(price(best,cat)),`Más barato · ${best?.name||""}`],[usd(avg(L)),`Promedio de ${L.length} agencias locales`],[usd(avg(B)),`Promedio de ${B.length} cadenas grandes`],
-    me&&best?[(me-price(best,cat)>0?"+":"")+usd(me-price(best,cat)),`Loop (${usd(me)}) vs. el más barato`,true]:["—","Tarifa de Loop sin cargar"]];
+    me&&best?[(me-price(best,cat)>0?"+":"")+usd(me-price(best,cat)),`Loop (${usd(me)}) vs. el más barato`,true]:["—","Loop no publica esta categoría"]];
   $("kpis").innerHTML=k.map(x=>`<div class="kpi"><b class="${x[2]?"acc":""}">${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("");
   $("mkTitle").textContent=`Precio por día en ${cl(cat)}`;
-  renderBars(ag,best,me);renderMatrix();renderCats();renderChanges();renderHist();
+  renderBars(ag,best,me);renderMatrix();renderCats();renderVs();renderChanges();renderHist();
   $("method").textContent=s.priceNote||"";
 }
 
 function renderBars(ag,best,me){
-  const list=ag.filter(a=>filter==="all"||a.type===filter),MAX=Math.max((price(best,cat)||1)*3,me||0),pct=v=>Math.min(v,MAX)/MAX*100;
+  const list=ag.filter(a=>filter==="all"||a.type===filter),vs=ag.map(a=>price(a,cat)),med=vs[Math.floor(vs.length/2)]||1,MAX=Math.max(Math.min(vs[vs.length-1]||1,Math.max((vs[0]||1)*3,med*2)),me||0),pct=v=>Math.min(v,MAX)/MAX*100;
   $("lgLoop").hidden=!me;
   $("bars").innerHTML=list.map(a=>{const v=price(a,cat);return `<div class="row ${a.type==="Grande"?"big":""} ${a===best?"top1":""}"><span class="n" title="${esc(a.name)}">${esc(a.name)}</span><div class="track"><div class="fill" style="width:${pct(v)}%"></div>${me?`<div class="loopline" style="left:${pct(me)}%"></div>`:""}</div><span class="v">${esc(usd(v))}</span></div>`}).join("")||`<p class="empty">No hay agencias en este filtro.</p>`;
 }
 
 function renderMatrix(){
-  const s=latest(),cs=CATS.filter(([k])=>(s.agencies||[]).some(a=>price(a,k)!=null));
-  const mins=Object.fromEntries(cs.map(([k])=>{const v=(s.agencies||[]).map(a=>price(a,k)).filter(x=>x!=null);return [k,[Math.min(...v),Math.max(...v)]]}));
+  const s=latest(),A=agsOf(s),cs=CATS.filter(([k])=>A.some(a=>price(a,k)!=null));
+  const mins=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,[Math.min(...v),Math.max(...v)]]}));
   const sk=sortK||cat;
-  const rows=[...(s.agencies||[])].sort((a,b)=>sk==="name"?a.name.localeCompare(b.name)*sortDir:((price(a,sk)??1e9)-(price(b,sk)??1e9))*sortDir);
-  const loopRow=cs.some(([k])=>lp(k))?`<tr><td><b>Loop (tus tarifas)</b></td>${cs.map(([k])=>`<td class="${k===cat?"sel":""}"><b>${esc(usd(lp(k)))}</b></td>`).join("")}</tr>`:"";
+  const rows=[...A].filter(a=>cs.some(([k])=>price(a,k)!=null)).sort((a,b)=>sk==="name"?a.name.localeCompare(b.name)*sortDir:((price(a,sk)??1e9)-(price(b,sk)??1e9))*sortDir);
+  const loopRow=cs.some(([k])=>lp(k))?`<tr><td><b>Loop (tu web)</b></td>${cs.map(([k])=>`<td class="${k===cat?"sel":""}"><b>${esc(usd(lp(k)))}</b></td>`).join("")}</tr>`:"";
   $("mx").innerHTML=`<thead><tr><th data-s="name">Agencia</th>${cs.map(([k,l])=>`<th data-s="${k}" class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${loopRow}${rows.map(a=>`<tr><td>${esc(a.name)}<span class="tag">${a.type==="Grande"?"grande":"local"}${a.rating?" · "+esc(Number(a.rating).toFixed(1)):""}</span></td>${cs.map(([k])=>{const v=price(a,k);if(v==null)return `<td class="${k===cat?"sel":""}" style="color:var(--mute)">·</td>`;const[mn,mx]=mins[k],t=mx>mn?1-(Math.log(v)-Math.log(mn))/(Math.log(mx)-Math.log(mn)):1;return `<td class="c ${v===mn?"best":""} ${k===cat?"sel":""}" style="background:color-mix(in srgb,var(--blue) ${Math.round(t*28)}%,transparent)">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")}</tbody>`;
 }
 
 function renderCats(){
-  const s=latest(),cm=s.categoryMin||{},cw=s.categoryWho||{};
+  const s=latest(),cm=minOf(s),cw=whoOf(s);
   const any=CATS.some(([k])=>lp(k));
   $("catSub").textContent=any?"Comparado con tus tarifas. Tocá una categoría para ver todo el tablero en esa categoría.":"Tocá una categoría para ver todo el tablero en esa categoría. Cuando cargues las tarifas de Loop, acá vas a ver si estás por encima o por debajo del mercado.";
   $("cats").innerHTML=CATS.filter(([k])=>cm[k]!=null).map(([k,l])=>{const c=cm[k],me=lp(k);let v="";
@@ -205,32 +236,45 @@ function renderCats(){
     return `<button class="cat" data-k="${k}" aria-pressed="${k===cat}"><h3>${l}</h3><div class="big">${esc(usd(c))}<span style="font-size:15px;font-weight:400"> /día</span></div><div class="who">${esc(cw[k]||"")}</div>${v?`<p class="verdict">${v}</p>`:""}</button>`}).join("");
 }
 
+function renderVs(){
+  const s=latest(),k=cat;
+  $("vsTitle").textContent=`KAYAK contra la web de cada rentadora: ${cl(k)}`;
+  if(loc==="centro"){$("vsSub").textContent="En el centro solo relevamos KAYAK: ninguna rentadora local tiene sucursal ahí, y las cadenas grandes cobran lo mismo en su web.";$("vs").innerHTML="";return}
+  $("vsSub").textContent="Precio por día en aeropuerto, con las mismas fechas. La columna de comentarios explica qué incluye cada web, o por qué no se pudo cotizar.";
+  const rows=(s.agencies||[]).filter(a=>a.direct||kp(a,k)!=null).sort((a,b)=>(dp(a,k)??kp(a,k)??1e9)-(dp(b,k)??kp(b,k)??1e9));
+  const tr=a=>{const K=kp(a,k),D=dp(a,k);let diff="";if(K!=null&&D!=null){const p=(D-K)/K*100;diff=`<span class="${p>0?"up":"down"}">${p>0?"+":""}${p.toFixed(0)}%</span>`}
+    const note=a.direct?[a.direct.note,a.direct.centro].filter(Boolean).join(" "):"Sin cotizar en su web (precio solo de KAYAK).";
+    return `<tr><td><b>${esc(a.name)}</b></td><td class="n">${esc(usd(K))}</td><td class="n">${esc(usd(D))}</td><td class="n">${diff}</td><td class="cm">${esc(note)}</td></tr>`};
+  const me=lp(k);
+  $("vs").innerHTML=`<thead><tr><th>Rentadora</th><th>KAYAK</th><th>Su web</th><th>Diferencia</th><th>Comentario</th></tr></thead><tbody>${me?`<tr><td><b>Loop (tu web)</b></td><td class="n">—</td><td class="n"><b>${esc(usd(me))}</b></td><td class="n"></td><td class="cm">${esc(cfg.loopNote||"")}</td></tr>`:""}${rows.map(tr).join("")}</tbody>`;
+}
+
 function renderChanges(){
   const s=latest(),p=prev();
   $("summary").hidden=!s.summary;$("summary").textContent=s.summary||"";
   if(!p){$("chgSub").textContent="Hay una sola búsqueda guardada. Desde la próxima vas a ver acá las subas, bajas y agencias nuevas en "+cl(cat)+".";$("chg").innerHTML="";return}
   $("chgSub").textContent=`${CN[cat]}: comparación entre la búsqueda del ${fdate(p.date)} y la del ${fdate(s.date)}. Se muestran los cambios de más del 5%.`;
-  const pm=new Map((p.agencies||[]).map(a=>[a.name,a])),out=[];
-  for(const a of s.agencies||[]){const v=price(a,cat);if(v==null)continue;const o=price(pm.get(a.name),cat);
+  const pm=new Map(agsOf(p).map(a=>[a.name,a])),out=[];
+  for(const a of agsOf(s)){const v=price(a,cat);if(v==null)continue;const o=price(pm.get(a.name),cat);
     if(o==null){out.push([a.name,`Nueva en esta categoría: ${usd(v)}`,"",1e6]);continue}
     const d=v-o;if(Math.abs(d)/o>0.05)out.push([a.name,`${usd(o)} → ${usd(v)} (${d>0?"+":""}${(d/o*100).toFixed(0)}%)`,d>0?"up":"down",Math.abs(d)])}
-  for(const o of p.agencies||[])if(price(o,cat)!=null&&price((s.agencies||[]).find(a=>a.name===o.name),cat)==null)out.push([o.name,"Ya no ofrece esta categoría","",0]);
+  for(const o of agsOf(p))if(price(o,cat)!=null&&price(agsOf(s).find(a=>a.name===o.name),cat)==null)out.push([o.name,"Ya no ofrece esta categoría","",0]);
   out.sort((a,b)=>b[3]-a[3]);
   $("chg").innerHTML=out.length?out.map(x=>`<div><span>${esc(x[0])}</span><span class="${x[2]}">${x[2]==="up"?"Subió ":x[2]==="down"?"Bajó ":""}${esc(x[1])}</span></div>`).join(""):`<p class="empty">Sin cambios importantes en esta categoría.</p>`;
 }
 
 function renderHist(){
   const hs=$("hsel"),hc=$("hcat");
-  const names=[...new Set(snaps.flatMap(s=>(s.agencies||[]).map(a=>a.name)))].sort((a,b)=>a.localeCompare(b));
+  const names=[...new Set(snaps.flatMap(s=>agsOf(s).map(a=>a.name)))].sort((a,b)=>a.localeCompare(b));
   const cur=hs.value;hs.innerHTML=names.map(n=>`<option>${esc(n)}</option>`).join("");
-  const bestNow=(latest().agencies||[]).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat))[0]?.name;
+  const bestNow=agsOf(latest()).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat))[0]?.name;
   hs.value=names.includes(cur)?cur:(bestNow||names[0]);
   hc.innerHTML=CATS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");hc.value=cat;drawHist();
 }
 
 function drawHist(){
   const svg=$("hsvg"),W=svg.clientWidth||600,H=280,pad={l:56,r:16,t:16,b:34},name=$("hsel").value,k=$("hcat").value;
-  const pts=snaps.map(s=>{const a=(s.agencies||[]).find(x=>x.name===name);const v=price(a,k);return v!=null?{d:s.date,v,m:s.categoryMin?.[k]}:null}).filter(Boolean);
+  const pts=snaps.map(s=>{const a=agsOf(s).find(x=>x.name===name);const v=price(a,k);return v!=null?{d:s.date,v,m:minOf(s)[k]}:null}).filter(Boolean);
   if(!pts.length){svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=`<text x="${pad.l}" y="40" fill="currentColor" opacity=".6" font-size="15">${esc(name)} no tiene precios en esta categoría.</text>`;return}
   const me=lp(k),vals=pts.flatMap(p=>[p.v,p.m||0]).concat(me?[me]:[]),mx=Math.max(...vals)*1.15||1;
   const x=i=>pts.length===1?(pad.l+W-pad.r)/2:pad.l+i*(W-pad.l-pad.r)/(pts.length-1),y=v=>H-pad.b-(v/mx)*(H-pad.t-pad.b);
@@ -249,6 +293,8 @@ $("pills").addEventListener("click",e=>{const b=e.target.closest("button[data-k]
 $("cats").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b){setCat(b.dataset.k);$("mercado").scrollIntoView({behavior:"smooth"})}});
 $("mx").addEventListener("click",e=>{const th=e.target.closest("th[data-s]");if(!th)return;const k=th.dataset.s;sortDir=(sortK||cat)===k?-sortDir:1;sortK=k;renderMatrix()});
 document.querySelectorAll(".seg button").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()}));
+document.querySelectorAll("#tLoc button").forEach(b=>b.addEventListener("click",()=>{loc=b.dataset.v;sortK=null;render()}));
+document.querySelectorAll("#tSrc button").forEach(b=>b.addEventListener("click",()=>{if(b.disabled)return;src=b.dataset.v;sortK=null;render()}));
 $("hsel").addEventListener("change",drawHist);$("hcat").addEventListener("change",drawHist);
 const hro=new ResizeObserver(drawHist);hro.observe($("hsvg"));
 
