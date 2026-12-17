@@ -1200,7 +1200,22 @@
    "reviews": 1390,
    "address": "3976 NW 28th St"
   },
-  "loopIncl": {}
+  "loopIncl": {},
+  "calendarPlan": {
+   "year": 2027,
+   "slots": [
+    [
+     5,
+     6
+    ],
+    [
+     18,
+     19
+    ]
+   ],
+   "time": "10:00",
+   "note": "Se busca cada quincena: retiro el 5 y devolución el 6, y retiro el 18 y devolución el 19, a las 10:00 (alquiler de 1 día)."
+  }
  },
  "google": {
   "date": "2026-12-16",
@@ -1363,5 +1378,6 @@
     "address": "3921 NW 26th St"
    }
   ]
- }
+ },
+ "calendar": []
 }
