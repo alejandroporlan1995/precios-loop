@@ -78,6 +78,8 @@ button,select{font:inherit}
 .kpi.loop{background:var(--red2);border-color:transparent}
 .kpi.loop b{color:var(--red)}
 .kpi.loop.ok{background:var(--blue2)}.kpi.loop.ok b{color:var(--blue)}
+.kpi.lo b{color:var(--green)}.kpi.hi b{color:var(--red)}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
 .srcnote{font-size:14px;color:var(--mute);margin:16px 0 0;max-width:85ch}
 .summary{margin-top:18px;padding:16px 18px;border-left:4px solid var(--blue);background:var(--soft);border-radius:0 12px 12px 0;max-width:85ch}
 .summary b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:4px}
@@ -97,6 +99,7 @@ button,select{font:inherit}
 .cat .p{font-size:30px;font-weight:700;line-height:1.1}
 .cat .p small{font-size:14px;font-weight:400;color:var(--mute)}
 .cat .who{font-size:14px}
+.cat .hiw{font-size:13px;color:var(--mute)}.cat .hiw b{color:var(--red)}
 @media(max-width:600px){.cats{grid-template-columns:1fr 1fr;gap:10px}.cat{padding:12px;gap:4px}.cat[aria-pressed=true]{padding:11px}.cat h3{font-size:13px}.cat .p{font-size:22px}.cat .p small{font-size:12px}.cat .who{font-size:13px}.tag{font-size:11px;padding:2px 8px;white-space:normal}}
 .tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:600}
 .tag.bad{background:var(--red2);color:var(--red)}.tag.good{background:var(--blue2);color:var(--blue)}.tag.mid{background:var(--soft);color:var(--mute)}
@@ -164,7 +167,7 @@ button,select{font:inherit}
 .mt thead th:first-child{background:var(--soft)}
 .mt tbody tr{cursor:pointer}.mt tbody tr:hover td{background:var(--soft)}
 .mt tbody tr.sel td{background:var(--blue2)}.mt tbody tr.sel td:first-child{box-shadow:inset 3px 0 var(--blue)}
-.mt td b{font-size:16px}.mt td small{display:block;color:var(--mute);font-size:12px}
+.mt td b{font-size:16px}.mt td b.lo{color:var(--green)}.mt td b.hi{color:var(--red)}.mt td small{display:block;color:var(--mute);font-size:12px}
 .mt td .up{color:var(--red);font-weight:600}.mt td .down{color:var(--green);font-weight:600}
 .mt tr:last-child td{border-bottom:0}
 @media(max-width:600px){.mt{font-size:14px;min-width:0}.mt th,.mt td{padding:8px}.mt td b{font-size:15px}}
@@ -199,7 +202,9 @@ button,select{font:inherit}
 .track{position:relative;height:14px;background:var(--soft);border-radius:7px}
 .fill{position:absolute;inset:0 auto 0 0;border-radius:7px;background:var(--blue)}
 .row.big .fill{background:light-dark(#9aa4b5,#56607a)}
-.row.top1 .fill{background:var(--red)}
+.row.top1 .fill{background:var(--green)}.row.last .fill{background:var(--red)}
+.bt{font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-right:6px;vertical-align:1px}
+.bt.lo{background:light-dark(#dff3e6,#15301f);color:var(--green)}.bt.hi{background:var(--red2);color:var(--red)}
 .row.me .n{font-weight:700}.row.me .fill{background:var(--ink)}
 .row .v{text-align:end;font-weight:600}
 @media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.row .n{grid-column:1;grid-row:1}.row .v{grid-column:2;grid-row:1}.row .track{grid-column:1/-1;grid-row:2;height:8px}.bars{gap:12px}.legend{gap:10px;font-size:12px}}
@@ -210,9 +215,9 @@ button,select{font:inherit}
 </style>
 <section id="ranking"><div class="wrap">
   <h2 id="mkTitle">Ranking</h2>
-  <p class="sub">El auto más barato de cada rentadora en esta categoría, en dólares por día. Si cargaste tus tarifas, Loop aparece en negrita dentro del ranking.</p>
+  <p class="sub">El auto más barato de cada rentadora en esta categoría, en dólares por día. Loop cuenta como una rentadora más (en negrita), con la tarifa de su web. Siempre se muestran la más barata y la más cara.</p>
   <div class="filt"><span class="seg" id="tType"><button data-v="all" aria-pressed="true">Todas</button><button data-v="Local" aria-pressed="false">Locales</button><button data-v="Grande" aria-pressed="false">Cadenas grandes</button></span></div>
-  <div class="legend"><span><i style="background:var(--red)"></i>La más barata</span><span><i style="background:var(--blue)"></i>Local</span><span><i style="background:light-dark(#9aa4b5,#56607a)"></i>Cadena grande</span><span><i style="background:var(--ink)"></i>Loop</span></div>
+  <div class="legend"><span><i style="background:var(--green)"></i>La más barata</span><span><i style="background:var(--red)"></i>La más cara</span><span><i style="background:var(--blue)"></i>Local</span><span><i style="background:light-dark(#9aa4b5,#56607a)"></i>Cadena grande</span><span><i style="background:var(--ink)"></i>Loop</span></div>
   <div class="bars" id="bars"></div>
   <button class="more" id="moreBtn" hidden>Ver todas</button>
 </div></section>
@@ -284,7 +289,8 @@ details.full[open] summary::after{content:"Ocultar"}
 .mx th,.mx td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap}
 .mx th{color:var(--mute);font-weight:600;cursor:pointer;position:sticky;top:0;background:var(--bg)}
 .mx th:first-child,.mx td:first-child{text-align:start;position:sticky;left:0;background:var(--bg);z-index:1}
-.mx td.best{color:var(--red);font-weight:700}
+.mx td.best{color:var(--green);font-weight:700}.mx td.worst{color:var(--red);font-weight:700}
+.mx tr.me td{background:var(--blue2)!important}
 .mx th.sel{color:var(--blue)}
 footer{padding:28px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 footer p{margin:0 0 8px;max-width:90ch}
@@ -315,8 +321,15 @@ const kp=(a,k)=>a?.cats?.[k]??null,dp=(a,k)=>a?.direct?.cats?.[k]??null;
 let fin=false;
 const estP=(p,incl)=>{if(p==null)return null;const E=latest()?.estimate||{tax:.07,fees_day:3,cdw_day:20,tolls_day:9.99};incl=incl||{};return Math.round((p+(incl.impuestos?0:p*E.tax+E.fees_day)+(incl.seguro?0:E.cdw_day)+(incl.peajes?0:E.tolls_day))*100)/100};
 const inclOf=a=>useD()?(a?.direct?.incl||{}):(latest()?.kayakIncl||{impuestos:true});
-const price=(a,k)=>{const p=useD()?dp(a,k):kp(a,k);return fin?estP(p,inclOf(a)):p};
-const agsOf=s=>loc==="centro"?(s?.centro?.agencies||[]):(s?.agencies||[]);
+const price=(a,k)=>{if(!a)return null;const p=a.me?(a.cats?.[k]??null):(useD()?dp(a,k):kp(a,k));return fin?estP(p,a.me?a.incl:inclOf(a)):p};
+const mxOf=(A,k)=>{let m=null,w=null;for(const a of A){const v=price(a,k);if(v!=null&&(m==null||v>=m)){m=v;w=a.name}}return [m,w]};
+const rankOf=(A,k)=>{const L=A.filter(a=>price(a,k)!=null).sort((a,b)=>price(a,k)-price(b,k));const i=L.findIndex(isMe);return i<0?null:[i+1,L.length]};
+const LOOPN="Loop (tu web)";
+const loopAg=s=>{if(loc!=="aeropuerto"||!s)return null;const L=s.loop?.cats?s.loop:(s===latest()?{cats:cfg.loopPrices||{},incl:cfg.loopIncl||{}}:null);if(!L)return null;
+  const cats=Object.fromEntries(Object.entries(L.cats||{}).filter(([,v])=>+v>0).map(([k,v])=>[k,+v]));if(!Object.keys(cats).length)return null;
+  return {name:LOOPN,type:"Local",me:true,cats,incl:L.incl||{},google:cfg.loopGoogle}};
+const agsOf=s=>{const b=loc==="centro"?(s?.centro?.agencies||[]):(s?.agencies||[]),l=loopAg(s);return l?[...b,l]:b};
+const isMe=a=>!!a?.me;
 const mw=s=>{const m={},w={};for(const [k] of CATS){for(const a of agsOf(s)){const v=price(a,k);if(v!=null&&(m[k]==null||v<m[k])){m[k]=v;w[k]=a.name}}}return [m,w]};
 const minOf=s=>mw(s)[0],whoOf=s=>mw(s)[1];
 const lp=k=>{const v=+cfg.loopPrices?.[k];return v>0&&loc==="aeropuerto"?(fin?estP(v,cfg.loopIncl||{}):v):null};
@@ -335,10 +348,10 @@ function render(){
   $("title").textContent=best?`${best.name} es la más barata en ${cl(cat)}: ${usd(price(best,cat))} por día`:`Sin ofertas en ${cl(cat)}`;
   $("meta").textContent=`Búsqueda del ${fdate(s.date)} · retiro ${fdate(sr.from)}, devolución ${fdate(sr.to)} (${sr.days||3} días) · ${loc==="centro"?"centro de Miami":"aeropuerto de Miami"} · precios ${loc==="centro"||!useD()?"de KAYAK":"de la web de cada rentadora"}${fin?" · precio final estimado":""}`;
   const L=ag.filter(a=>a.type==="Local"),B=ag.filter(a=>a.type==="Grande"),avg=x=>x.length?x.reduce((t,a)=>t+price(a,cat),0)/x.length:null;
-  let loopK;
-  if(me&&best){const d=me-price(best,cat);loopK=`<div class="kpi loop ${d<=0?"ok":""}"><small>Loop vs. el más barato</small><b class="num">${d>0?"+":""}${esc(usd(d))}</b><span>Tu tarifa: ${esc(usd(me))} por día${d>0?" · "+(d/price(best,cat)*100).toFixed(0)+"% más cara":""}${cfg.loopGoogle?`<br>Google: ${esc(gfmt(cfg.loopGoogle))}`:""}</span></div>`}
+  const worst=ag[ag.length-1],rk=rankOf(ag,cat);let loopK;
+  if(me&&best){const d=me-price(best,cat);loopK=`<div class="kpi loop ${d<=0?"ok":""}"><small>Loop: puesto ${rk?rk[0]:"—"} de ${rk?rk[1]:ag.length}</small><b class="num">${esc(usd(me))}</b><span>${d<=0?"Es la más barata de todas":`${esc(usd(d))} más que el más barato (+${(d/price(best,cat)*100).toFixed(0)}%)`}${isMe(worst)?" · es la más cara":""}${cfg.loopGoogle?`<br>Google: ${esc(gfmt(cfg.loopGoogle))}`:""}</span></div>`}
   else loopK=`<div class="kpi"><small>Loop</small><b>—</b><span>${loc==="centro"?"Loop no tiene sucursal en el centro":"Loop no publica esta categoría"}</span></div>`;
-  $("kpis").innerHTML=`<div class="kpi"><small>Más barato</small><b class="num">${esc(usd(price(best,cat)))}</b><span>${esc(best?.name||"")}</span></div><div class="kpi"><small>Promedio locales</small><b class="num">${esc(usd(avg(L)))}</b><span>${L.length} rentadoras</span></div><div class="kpi"><small>Promedio cadenas grandes</small><b class="num">${esc(usd(avg(B)))}</b><span>${B.length} cadenas</span></div>`+loopK;
+  $("kpis").innerHTML=`<div class="kpi lo"><small>Más barato</small><b class="num">${esc(usd(price(best,cat)))}</b><span>${esc(best?.name||"")}</span></div><div class="kpi hi"><small>Más caro</small><b class="num">${esc(usd(price(worst,cat)))}</b><span>${esc(worst?.name||"")}</span></div><div class="kpi"><small>Promedio locales</small><b class="num">${esc(usd(avg(L)))}</b><span>${L.length} rentadoras${L.some(isMe)?", con Loop":""}</span></div><div class="kpi"><small>Promedio cadenas grandes</small><b class="num">${esc(usd(avg(B)))}</b><span>${B.length} cadenas</span></div>`+loopK;
   $("srcnote").textContent=(fin?"Precio final estimado: "+(s.estimate?.note||"").replace(/^Precio final estimado por día = /,'precio publicado + ')+" ":"")+(loc==="centro"?(s.centro?.note||""):useD()?(s.directSearch?.note||""):"Precios de KAYAK. Las rentadoras que solo venden en su web (como Senda) aparecen al elegir 'Web de cada rentadora'.");
   $("summary").hidden=!s.summary;$("summaryTxt").textContent=s.summary||"";
   $("mkTitle").textContent=`Ranking en ${cl(cat)}`;
@@ -348,21 +361,22 @@ function render(){
 
 function renderCats(){
   const s=latest(),cm=minOf(s),cw=whoOf(s);
-  $("catSub").textContent=lp("intermedio")?"Tocá una categoría para ver su ranking. La etiqueta compara con la tarifa que publica Loop en su web.":"Tocá una categoría para ver su ranking.";
-  $("cats").innerHTML=CATS.filter(([k])=>cm[k]!=null).map(([k,l])=>{const c=cm[k],me=lp(k);let t="";
-    if(me){const d=me-c,p=d/c*100;t=d>0?`<span class="tag bad">Loop +${esc(usd(d))} (${p.toFixed(0)}% más)</span>`:`<span class="tag good">Loop ${esc(usd(-d))} más barato</span>`}
+  $("catSub").textContent=lp("intermedio")?"Tocá una categoría para ver su ranking. Loop cuenta como una rentadora más: la etiqueta muestra su tarifa y en qué puesto queda.":"Tocá una categoría para ver su ranking.";
+  const A=agsOf(s);
+  $("cats").innerHTML=CATS.filter(([k])=>cm[k]!=null).map(([k,l])=>{const c=cm[k],me=lp(k),[hv,hw]=mxOf(A,k),rk=rankOf(A,k);let t="";
+    if(me){const d=me-c,p=d/c*100;t=d<=0?`<span class="tag good">Loop es la más barata</span>`:`<span class="tag bad">Loop ${esc(usd(me))} · puesto ${rk[0]} de ${rk[1]} · +${p.toFixed(0)}%</span>`}
     else t=`<span class="tag mid">${loc==="centro"?"Loop no opera en el centro":"Loop no publica esta categoría"}</span>`;
-    return `<button class="cat" data-k="${k}" aria-pressed="${k===cat}"><h3>${l}</h3><div class="p num">${esc(usd(c))}<small> /día</small></div><div class="who">${esc(cw[k]||"")}</div>${t}</button>`}).join("");
+    return `<button class="cat" data-k="${k}" aria-pressed="${k===cat}"><h3>${l}</h3><div class="p num">${esc(usd(c))}<small> /día</small></div><div class="who">Más barato: ${esc(cw[k]||"")}</div><div class="hiw">Más caro: <b class="num">${esc(usd(hv))}</b> ${esc(hw||"")}</div>${t}</button>`}).join("");
 }
 
 function renderBars(ag,best,me){
-  let list=ag.filter(a=>filter==="all"||a.type===filter).map(a=>({n:a.name,t:a.type,v:price(a,cat),best:a===best,g:a.google}));
-  if(me&&filter!=="Grande")list.push({n:"Loop",t:"me",v:me,g:cfg.loopGoogle});
-  list.sort((a,b)=>a.v-b.v);
+  let list=ag.filter(a=>filter==="all"||a.type===filter).map(a=>({n:a.name,t:a.me?"me":a.type,v:price(a,cat),g:a.google}));
+  list.sort((a,b)=>a.v-b.v);if(list.length){list[0].best=true;if(list.length>1)list[list.length-1].worst=true}
   const total=list.length,shown=showAll?list:list.slice(0,12);
   if(me&&!showAll&&!shown.some(x=>x.t==="me"))shown.push(list.find(x=>x.t==="me"));
   const vs=list.map(x=>x.v),med=vs[Math.floor(vs.length/2)]||1,MAX=Math.min(vs[vs.length-1]||1,Math.max((vs[0]||1)*3,med*2)),pct=v=>Math.max(2,Math.min(v,MAX)/MAX*100);
-  $("bars").innerHTML=shown.map(x=>`<div class="row ${x.t==="Grande"?"big":""} ${x.best?"top1":""} ${x.t==="me"?"me":""}"><span class="n" title="${esc(x.n)}">${esc(x.n)}${x.g?.rating?`<i class="g ${x.g.rating<3.5?'lo':''}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</i>`:""}</span><div class="track"><div class="fill" style="width:${pct(x.v)}%"></div></div><span class="v num">${esc(usd(x.v))}</span></div>`).join("")||`<p class="empty">No hay rentadoras en este filtro.</p>`;
+  if(!showAll&&list.length>12&&!shown.includes(list[list.length-1]))shown.push(list[list.length-1]);
+  $("bars").innerHTML=shown.map(x=>`<div class="row ${x.t==="Grande"?"big":""} ${x.best?"top1":""} ${x.worst?"last":""} ${x.t==="me"?"me":""}"><span class="n" title="${esc(x.n)}">${x.best?'<em class="bt lo">más barata</em>':x.worst?'<em class="bt hi">más cara</em>':""}${esc(x.n)}${x.g?.rating?`<i class="g ${x.g.rating<3.5?'lo':''}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</i>`:""}</span><div class="track"><div class="fill" style="width:${pct(x.v)}%"></div></div><span class="v num">${esc(usd(x.v))}</span></div>`).join("")||`<p class="empty">No hay rentadoras en este filtro.</p>`;
   $("moreBtn").hidden=total<=12;$("moreBtn").textContent=showAll?"Ver menos":`Ver las ${total}`;
 }
 
@@ -383,15 +397,14 @@ function renderMatrix(){
   const s=latest(),A=agsOf(s),cs=CATS.filter(([k])=>A.some(a=>price(a,k)!=null));
   const mm=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,[Math.min(...v),Math.max(...v)]]}));
   const sk=sortK||cat,rows=A.filter(a=>cs.some(([k])=>price(a,k)!=null)).sort((a,b)=>sk==="name"?a.name.localeCompare(b.name)*sortDir:((price(a,sk)??1e9)-(price(b,sk)??1e9))*sortDir);
-  const cell=(v,k)=>{if(v==null)return `<td style="color:var(--mute)">·</td>`;const[mn,mx]=mm[k],t=mx>mn?1-(Math.log(v)-Math.log(mn))/(Math.log(mx)-Math.log(mn)):1;return `<td class="num ${v===mn?"best":""}" style="background:color-mix(in srgb,var(--blue) ${Math.round(t*24)}%,transparent)">${esc(usd(v))}</td>`};
-  const loopRow=cs.some(([k])=>lp(k))?`<tr><td><b>Loop (tu web)</b></td>${cs.map(([k])=>`<td class="num"><b>${esc(usd(lp(k)))}</b></td>`).join("")}</tr>`:"";
-  $("mx").innerHTML=`<thead><tr><th data-s="name">Rentadora</th>${cs.map(([k,l])=>`<th data-s="${k}" class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${loopRow}${rows.map(a=>`<tr><td>${esc(a.name)}</td>${cs.map(([k])=>cell(price(a,k),k)).join("")}</tr>`).join("")}</tbody>`;
+  const cell=(v,k)=>{if(v==null)return `<td style="color:var(--mute)">·</td>`;const[mn,mx]=mm[k],t=mx>mn?1-(Math.log(v)-Math.log(mn))/(Math.log(mx)-Math.log(mn)):1;return `<td class="num ${v===mn?"best":v===mx&&mx>mn?"worst":""}" style="background:color-mix(in srgb,var(--blue) ${Math.round(t*24)}%,transparent)">${esc(usd(v))}</td>`};
+  $("mx").innerHTML=`<thead><tr><th data-s="name">Rentadora</th>${cs.map(([k,l])=>`<th data-s="${k}" class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${rows.map(a=>`<tr class="${a.me?"me":""}"><td>${a.me?"<b>"+esc(a.name)+"</b>":esc(a.name)}</td>${cs.map(([k])=>cell(price(a,k),k)).join("")}</tr>`).join("")}</tbody>`;
 }
 
 function renderGoogle(){
   const s=latest(),G=snaps.length?(window.__D?.google||{}):{};
   $("gSub").textContent=(loc==="centro"?"Fichas de Google de las sucursales del centro. ":"Fichas de Google de las sucursales de la zona del aeropuerto. Las que tienen menos de 20 reseñas van al final, porque su nota es poco confiable. ")+(G.note?G.note.replace(/^Valoración[^.]*\.\s*/,''):'');
-  let L=agsOf(s).filter(a=>a.google?.rating).map(a=>({n:a.name,g:a.google,t:a.type}));
+  let L=agsOf(s).filter(a=>!a.me&&a.google?.rating).map(a=>({n:a.name,g:a.google,t:a.type}));
   if(loc==="aeropuerto"&&cfg.loopGoogle)L.push({n:"Loop Rent a Car",g:cfg.loopGoogle,t:"me"});
   if(loc==="aeropuerto")L=L.concat((G.others||[]).filter(o=>!/centro/i.test(o.name)).map(o=>({n:o.name,g:o,t:"ot"})));
   if(loc==="centro")L=L.concat((G.others||[]).filter(o=>/centro/i.test(o.name)).map(o=>({n:o.name.replace(/\s*\(centro\)/,''),g:o,t:"ot"})));
@@ -407,7 +420,7 @@ function renderChanges(){
   $("chgSub").textContent=`${CN[cat]}: cambios de más del 5% entre el ${fdate(p.date)} y el ${fdate(s.date)}.`;
   const pm=new Map(agsOf(p).map(a=>[a.name,a])),out=[];
   for(const a of agsOf(s)){const v=price(a,cat);if(v==null)continue;const o=price(pm.get(a.name),cat);
-    if(o==null){out.push([a.name,`Nueva: ${usd(v)}`,"",1e6]);continue}
+    if(o==null){if(!a.me)out.push([a.name,`Nueva: ${usd(v)}`,"",1e6]);continue}
     const d=v-o;if(Math.abs(d)/o>.05)out.push([a.name,`${usd(o)} → ${usd(v)} (${d>0?"+":""}${(d/o*100).toFixed(0)}%)`,d>0?"up":"down",Math.abs(d)])}
   out.sort((a,b)=>b[3]-a[3]);
   $("chg").innerHTML=out.length?out.map(x=>`<div><span>${esc(x[0])}</span><span class="${x[2]} num">${x[2]==="up"?"Subió ":x[2]==="down"?"Bajó ":""}${esc(x[1])}</span></div>`).join(""):`<p class="empty">Sin cambios importantes en esta categoría.</p>`;
@@ -495,13 +508,15 @@ function renderMonthTab(one){
   const es=cal.filter(inView);if(!es.length){el.innerHTML="";return}
   const ks=CATS.filter(([k])=>es.some(e=>eMin(e,k)[0]!=null||eLoop(e,k)));
   const hasLoop=es.some(e=>CATS.some(([k])=>eLoop(e,k)));
-  const head=`<thead><tr><th rowspan="${hasLoop?2:1}">Categoría</th>${es.map(e=>`<th class="q" ${hasLoop?'colspan="2"':""} style="text-align:center">Retiro ${esc(fshort(e.search.from))} → ${esc(fshort(e.search.to))}</th>`).join("")}</tr>${hasLoop?`<tr>${es.map(()=>`<th class="q">Más barato</th><th>Loop</th>`).join("")}</tr>`:""}</thead>`;
+  const head=`<thead><tr><th rowspan="2">Categoría</th>${es.map(e=>`<th class="q" colspan="${hasLoop?3:2}" style="text-align:center">Retiro ${esc(fshort(e.search.from))} → ${esc(fshort(e.search.to))}</th>`).join("")}</tr><tr>${es.map(()=>`<th class="q">Más barato</th><th>Más caro</th>${hasLoop?"<th>Loop</th>":""}`).join("")}</tr></thead>`;
   const body=ks.map(([k,l])=>`<tr data-k="${k}" class="${k===cat?"sel":""}"><td><b>${l}</b></td>${es.map(e=>{const[v,w]=eMin(e,k),me=eLoop(e,k);
-    const c1=v!=null?`<td class="q num"><b>${esc(usd(v))}</b><small>${esc(w)}</small></td>`:`<td class="q" style="color:var(--mute)">sin ofertas</td>`;
-    if(!hasLoop)return c1;
-    const c2=me?`<td class="num"><b>${esc(usd(me))}</b>${v!=null?`<small class="${me>v?"up":"down"}">${me>v?"+"+((me-v)/v*100).toFixed(0)+"% vs. el más barato":"la más barata"}</small>`:""}</td>`:`<td style="color:var(--mute)">—</td>`;
-    return c1+c2}).join("")}</tr>`).join("");
-  el.innerHTML=`<h4>Precio de cada categoría en el mes</h4><p class="s2">Precio por día del más barato en cada quincena${hasLoop?" y la tarifa de Loop en su web":""}. Tocá una categoría para ver su ranking abajo.</p><div class="mtw"><table class="mt">${head}<tbody>${body}</tbody></table></div>`;
+    const A=agsOf(e),[hv,hw]=mxOf(A,k),rk=rankOf(A,k);
+    const c1=v!=null?`<td class="q num"><b class="lo">${esc(usd(v))}</b><small>${esc(w)}</small></td>`:`<td class="q" style="color:var(--mute)">sin ofertas</td>`;
+    const c0=hv!=null&&hv!==v?`<td class="num"><b class="hi">${esc(usd(hv))}</b><small>${esc(hw)}</small></td>`:`<td style="color:var(--mute)">—</td>`;
+    if(!hasLoop)return c1+c0;
+    const c2=me?`<td class="num"><b>${esc(usd(me))}</b>${rk?`<small class="${rk[0]===1?"down":rk[0]===rk[1]?"up":""}">${rk[0]===1?"la más barata":rk[0]===rk[1]?"la más cara":"puesto "+rk[0]+" de "+rk[1]}${rk[0]>1&&v?" · +"+((me-v)/v*100).toFixed(0)+"%":""}</small>`:""}</td>`:`<td style="color:var(--mute)">—</td>`;
+    return c1+c0+c2}).join("")}</tr>`).join("");
+  el.innerHTML=`<h4>Precio de cada categoría en el mes</h4><p class="s2">Precio por día del más barato y del más caro en cada quincena${hasLoop?", y la tarifa de Loop con su puesto entre todas (Loop cuenta como una rentadora más)":""}. Tocá una categoría para ver su ranking abajo.</p><div class="mtw"><table class="mt">${head}<tbody>${body}</tbody></table></div>`;
 }
 function drawCal(){
   const svg=$("csvg"),W=svg.clientWidth||600,H=260,P={l:56,r:16,t:20,b:34};
@@ -520,19 +535,20 @@ function mxAll(e){
   const A=agsOf(e).filter(a=>CATS.some(([k])=>price(a,k)!=null)),cs=CATS.filter(([k])=>A.some(a=>price(a,k)!=null)||eLoop(e,k));
   if(!A.length)return "";
   const mn=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,v.length?Math.min(...v):null]}));
+  const mxv=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,v.length>1?Math.max(...v):null]}));
   const rows=A.sort((a,b)=>((price(a,cat)??1e9)-(price(b,cat)??1e9))||a.name.localeCompare(b.name));
-  const loopRow=cs.some(([k])=>eLoop(e,k))?`<tr><td><b>Loop (tu web)</b></td>${cs.map(([k])=>{const v=eLoop(e,k);return v?`<td class="num"><b>${esc(usd(v))}</b></td>`:`<td style="color:var(--mute)">·</td>`}).join("")}</tr>`:"";
-  return `<h4 class="mxh">Todas las rentadoras en todas las categorías</h4><p class="s2">Precio por día. En rojo, el más barato de cada categoría. Ordenado por ${esc(cl(cat))}.</p><div class="scroll"><table class="mx"><thead><tr><th>Rentadora</th>${cs.map(([k,l])=>`<th class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${loopRow}${rows.map(a=>`<tr><td>${esc(a.name)}${a.direct&&useD()&&a.direct.note?"":""}</td>${cs.map(([k])=>{const v=price(a,k);return v==null?`<td style="color:var(--mute)">·</td>`:`<td class="num ${v===mn[k]?"best":""}">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return `<h4 class="mxh">Todas las rentadoras en todas las categorías</h4><p class="s2">Precio por día. En verde el más barato y en rojo el más caro de cada categoría. Loop está marcada en celeste. Ordenado por ${esc(cl(cat))}.</p><div class="scroll"><table class="mx"><thead><tr><th>Rentadora</th>${cs.map(([k,l])=>`<th class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${rows.map(a=>`<tr class="${a.me?"me":""}"><td>${a.me?"<b>"+esc(a.name)+"</b>":esc(a.name)}</td>${cs.map(([k])=>{const v=price(a,k);return v==null?`<td style="color:var(--mute)">·</td>`:`<td class="num ${v===mn[k]?"best":v===mxv[k]?"worst":""}">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 function renderCalDet(){
   const el=$("cdet"),e=cal[calSel];if(e==null||!inView(e)){el.hidden=true;return}
   el.hidden=false;const sr=e.search,yr=pd(sr.from).getFullYear();
-  const cards=CATS.map(([k,l])=>{const[v,w]=eMin(e,k);if(v==null)return"";const me=eLoop(e,k);let t="";if(me){const d=me-v;t=d>0?`<span class="tag bad">Loop ${esc(usd(me))} · +${(d/v*100).toFixed(0)}%</span>`:`<span class="tag good">Loop ${esc(usd(me))} · más barato</span>`}
-    return `<div class="cat" ${k===cat?'aria-pressed="true"':""}><h3>${l}</h3><div class="p num">${esc(usd(v))}<small> /día</small></div><div class="who">${esc(w)}</div>${t}</div>`}).join("");
-  const ag=agsOf(e).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat)).slice(0,10);
-  const me=eLoop(e,cat),list=ag.map((a,i)=>({n:a.name,t:a.type,v:price(a,cat),best:i===0}));if(me)list.push({n:"Loop",t:"me",v:me});list.sort((a,b)=>a.v-b.v);
-  const MAX=Math.max(...list.map(x=>x.v),1);
-  const bars=list.map(x=>`<div class="row ${x.t==="Grande"?"big":""} ${x.best?"top1":""} ${x.t==="me"?"me":""}"><span class="n">${esc(x.n)}</span><div class="track"><div class="fill" style="width:${Math.max(2,x.v/MAX*100)}%"></div></div><span class="v num">${esc(usd(x.v))}</span></div>`).join("");
+  const EA=agsOf(e);
+  const cards=CATS.map(([k,l])=>{const[v,w]=eMin(e,k);if(v==null)return"";const me=eLoop(e,k),[hv,hw]=mxOf(EA,k),rk=rankOf(EA,k);let t="";if(me&&rk){const d=me-v;t=d>0?`<span class="tag bad">Loop ${esc(usd(me))} · puesto ${rk[0]} de ${rk[1]} · +${(d/v*100).toFixed(0)}%</span>`:`<span class="tag good">Loop es la más barata</span>`}
+    return `<div class="cat" ${k===cat?'aria-pressed="true"':""}><h3>${l}</h3><div class="p num">${esc(usd(v))}<small> /día</small></div><div class="who">Más barato: ${esc(w)}</div>${hv!=null&&hv!==v?`<div class="hiw">Más caro: <b class="num">${esc(usd(hv))}</b> ${esc(hw)}</div>`:""}${t}</div>`}).join("");
+  const all=EA.filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat)).map((a,i,arr)=>({n:a.name,t:a.me?"me":a.type,v:price(a,cat),best:i===0,worst:arr.length>1&&i===arr.length-1}));
+  const list=all.filter((x,i)=>i<10||x.t==="me"||x.worst);
+  const vs2=list.map(x=>x.v),med2=vs2[Math.floor(vs2.length/2)]||1,MAX=Math.min(Math.max(...vs2,1),Math.max((vs2[0]||1)*3,med2*2));
+  const bars=list.map(x=>`<div class="row ${x.t==="Grande"?"big":""} ${x.best?"top1":""} ${x.worst?"last":""} ${x.t==="me"?"me":""}"><span class="n">${x.best?'<em class="bt lo">más barata</em>':x.worst?'<em class="bt hi">más cara</em>':""}${esc(x.n)}${all.length>10&&x===list[10]?"":""}</span><div class="track"><div class="fill" style="width:${Math.max(2,Math.min(x.v,MAX)/MAX*100)}%"></div></div><span class="v num">${esc(usd(x.v))}</span></div>`).join("");
   const nowV=eMin(e,cat)[0];
   const hs=(e.history||[]).map(h=>{const v=hMin(h,cat);return v==null?"":`<div><span>Buscado el ${esc(fdate(h.date))}</span><span class="num">${esc(usd(v))} ${esc(h.categoryWho?.[cat]&&!useD()?"("+h.categoryWho[cat]+")":"")}${nowV!=null?` → hoy ${esc(usd(nowV))} <span class="${nowV>v?"up":"down"}">(${nowV>v?"+":""}${((nowV-v)/v*100).toFixed(0)}%)</span>`:""}</span></div>`}).join("");
   el.innerHTML=`<h3>Retiro ${esc(fdate(sr.from))} ${yr}, devolución ${esc(fdate(sr.to))}</h3><p class="meta2">${sr.days} día${sr.days>1?"s":""} · 10:00 · buscado el ${esc(fdate(e.date))} · ${esc(e.source||"KAYAK")}${e.kind==="diaria"?" · búsqueda diaria (hoy + 7 días)":""}</p>
