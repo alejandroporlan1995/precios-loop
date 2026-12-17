@@ -3168,7 +3168,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -3372,6 +3372,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -3399,6 +3412,21 @@
       "intermedio": 46.0,
       "grande": 50.0,
       "suv": 54.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -3453,6 +3481,82 @@
      "cats": {
       "intermedio": 54.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 70.0,
+       "intermedio": 70.0,
+       "suv": 85.0,
+       "van": 135.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -3475,9 +3579,39 @@
     "van": "Europcar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 135.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 25.3,
+     "grande": 25.75,
+     "suv": 42.11,
+     "van": 104.92,
+     "suv_grande": 58.94,
+     "premium": 81.37
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV, Convertible.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -3630,7 +3764,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -3944,6 +4078,128 @@
      "cats": {
       "suv": 65.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -3966,9 +4222,39 @@
     "van": "Fox",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 75.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 21.08,
+     "grande": 25.75,
+     "suv": 35.09,
+     "suv_grande": 58.94,
+     "van": 87.43,
+     "premium": 81.37
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Convertible.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -4119,7 +4405,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -4322,6 +4608,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -4352,6 +4651,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -4534,6 +4848,82 @@
      "cats": {
       "economico": 107.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 50.0,
+       "intermedio": 50.0,
+       "suv": 60.0,
+       "van": 90.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -4556,9 +4946,39 @@
     "van": "Fox",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 90.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 21.08,
+     "grande": 25.75,
+     "suv": 35.09,
+     "suv_grande": 49.12,
+     "van": 87.43,
+     "premium": 67.81
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -4725,7 +5145,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -4930,6 +5350,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -4960,6 +5393,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -5127,6 +5575,82 @@
      "cats": {
       "suv_grande": 142.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 50.0,
+       "intermedio": 50.0,
+       "suv": 60.0,
+       "van": 90.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -5149,9 +5673,39 @@
     "van": "Fox",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 90.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 21.08,
+     "grande": 25.75,
+     "suv": 35.09,
+     "van": 87.43,
+     "premium": 67.81,
+     "suv_grande": 58.94
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -5291,7 +5845,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -5504,6 +6058,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -5534,6 +6101,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -5662,6 +6244,82 @@
      "cats": {
       "suv": 96.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 60.0,
+       "intermedio": 60.0,
+       "suv": 75.0,
+       "van": 110.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -5684,9 +6342,39 @@
     "van": "Fox",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 110.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "van": 35.09,
+     "premium": 49.12,
+     "suv_grande": 39.77
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -5837,7 +6525,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -6005,6 +6693,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -6046,6 +6747,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -6123,6 +6839,82 @@
       "suv_grande": 90.0,
       "van": 85.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 60.0,
+       "intermedio": 60.0,
+       "suv": 75.0,
+       "van": 110.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -6145,9 +6937,39 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 110.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -6307,7 +7129,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -6526,6 +7348,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -6556,6 +7391,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -6737,6 +7587,82 @@
       "suv_grande": 142.0,
       "van": 124.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -6759,9 +7685,39 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 75.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 12.67,
+     "grande": 17.71,
+     "suv": 22.77,
+     "suv_grande": 37.9,
+     "van": 37.9,
+     "premium": 53.05
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -6901,7 +7857,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -7111,6 +8067,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -7139,6 +8108,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -7224,6 +8208,82 @@
      "cats": {
       "van": 73.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -7246,9 +8306,39 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 75.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -7389,7 +8479,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -7565,6 +8655,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -7608,6 +8711,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -7722,6 +8840,82 @@
      "cats": {
       "van": 82.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -7744,9 +8938,39 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 75.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -7897,7 +9121,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -8218,6 +9442,128 @@
      "cats": {
       "premium": 84.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -8240,9 +9586,39 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 75.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -8396,7 +9772,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -8551,6 +9927,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -8598,6 +9987,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -8733,6 +10137,82 @@
       "suv": 80.0,
       "van": 80.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 35.0,
+       "intermedio": 35.0,
+       "suv": 40.0,
+       "van": 60.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -8755,9 +10235,39 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 60.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -8895,7 +10405,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -9037,6 +10547,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -9084,6 +10607,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -9247,6 +10785,74 @@
      "cats": {
       "suv_grande": 91.0
      }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -9269,9 +10875,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -9403,7 +11035,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -9546,6 +11178,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -9593,6 +11238,21 @@
       "grande": 50.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -9743,6 +11403,74 @@
      "cats": {
       "suv": 89.0
      }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -9765,9 +11493,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 21.08,
+     "grande": 25.75,
+     "suv": 35.09,
+     "suv_grande": 49.12,
+     "van": 87.43,
+     "premium": 67.81
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -9907,7 +11661,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -10050,6 +11804,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -10248,6 +12015,74 @@
       "suv": 89.0,
       "premium": 90.0
      }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -10270,9 +12105,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 21.08,
+     "grande": 25.75,
+     "suv": 35.09,
+     "suv_grande": 49.12,
+     "van": 87.43,
+     "premium": 67.81
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -10412,7 +12273,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -10728,6 +12589,98 @@
       "van": 92.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -10750,9 +12703,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 21.08,
+     "grande": 25.75,
+     "suv": 35.08,
+     "suv_grande": 49.12,
+     "van": 87.44,
+     "premium": 67.81
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -10890,7 +12869,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -11019,6 +12998,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -11234,6 +13226,74 @@
       "van": 92.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -11256,9 +13316,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -11387,7 +13473,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -11515,6 +13601,19 @@
       "intermedio": 44.0,
       "grande": 48.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -11728,6 +13827,74 @@
       "suv_grande": 91.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -11750,9 +13917,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -11852,7 +14045,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -12167,6 +14360,98 @@
       "suv_grande": 91.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -12189,9 +14474,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -12321,7 +14632,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -12636,6 +14947,98 @@
       "van": 92.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -12658,9 +15061,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -12790,7 +15219,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -13105,6 +15534,98 @@
       "van": 92.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -13127,9 +15648,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -13259,7 +15806,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -13582,6 +16129,98 @@
      "cats": {
       "premium": 110.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -13604,9 +16243,35 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -13734,7 +16399,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -14000,6 +16665,120 @@
      "cats": {
       "van": 504.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -14022,9 +16801,35 @@
     "van": "Fox",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -14135,7 +16940,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -14394,6 +17199,120 @@
       "van": 217.0,
       "premium": 232.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -14416,9 +17335,35 @@
     "van": "FlexWays",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "Solo KAYAK. Se descartaron ofertas de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -14517,14 +17462,155 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
-   "agencies": [],
+   "agencies": [
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Todos los autos figuran 'Not available for your dates': todavía no abrió reservas para esta fecha.",
+      "centro": "",
+      "incl": {}
+     }
+    }
+   ],
    "categoryMin": {},
    "categoryWho": {},
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
-   "summary": "KAYAK todavía no muestra autos para esta fecha (0 resultados en aeropuerto y centro): queda a un año exacto y las rentadoras aún no abrieron reservas.",
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK todavía no muestra autos para esta fecha (0 resultados): queda a un año exacto. Sí hay tarifas en las webs de Loop y Stride.",
    "history": []
   }
  ]
