@@ -14,11 +14,12 @@ Cada vez que el dueño pide una búsqueda se hacen dos cosas.
 
 - KAYAK aeropuerto: `https://www.kayak.com/cars/MIA/RETIRO-10h/DEVOLUCION-10h?sort=price_a`, esperar "Results ready"
   y ejecutar `scripts/kayak_extract.js`. Guardar la salida en un archivo (por ejemplo `k-2027-01-05.txt`).
-- KAYAK centro (opcional): misma URL que la búsqueda diaria del centro, con las fechas de la quincena.
-- Webs propias (opcional en las quincenas, porque son muchas fechas): como mínimo Loop Rent a Car
-  (iframe de hqrentals), para poder comparar Loop. El formato de `directo.json` es el mismo de `add_snapshot.py`.
-- HDC Rent a Car está excluida. Nunca reservar, pagar, crear cuentas ni cargar datos personales. Si aparece un
-  captcha, no resolverlo y anotarlo.
+- KAYAK centro: misma URL que la búsqueda diaria del centro, con las fechas de la quincena.
+- Webs propias: **todas**, igual que en la búsqueda diaria: las de `scripts/sitios.json`, Loop Rent a Car (iframe
+  de hqrentals) y Super Nice. El formato de `directo.json` es el mismo de `add_snapshot.py`.
+- HDC Rent a Car está excluida. Nunca reservar, pagar, crear cuentas ni cargar datos personales.
+- **Captcha:** en estas búsquedas el dueño está presente. Si aparece un captcha, frenar, pedirle que lo resuelva
+  y seguir después con esa misma rentadora. Nunca resolverlo uno mismo.
 
 ## Guardar
 
