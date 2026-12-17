@@ -151,6 +151,23 @@ button,select{font:inherit}
 .mnav button{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:500}
 .mnav button:disabled{opacity:.35;cursor:default}
 .months.one{grid-template-columns:1fr}
+#mtab h4,.cdet h4.mxh{font:600 17px Inter,sans-serif;margin:26px 0 4px}
+#mtab p.s2,.cdet p.s2{color:var(--mute);font-size:14px;margin:0 0 12px}
+.mtw{border:1px solid var(--line);border-radius:14px;overflow-x:auto;background:var(--bg)}
+.mt{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+.mt th,.mt td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap;vertical-align:top}
+.mt thead th{color:var(--mute);font-weight:600;font-size:13px;background:var(--soft)}
+.mt thead tr:first-child th{color:var(--ink);font-size:14px}
+.mt th.q{border-left:1px solid var(--line)}
+.mt td.q{border-left:1px solid var(--line)}
+.mt th:first-child,.mt td:first-child{text-align:start;position:sticky;left:0;background:var(--bg);z-index:1}
+.mt thead th:first-child{background:var(--soft)}
+.mt tbody tr{cursor:pointer}.mt tbody tr:hover td{background:var(--soft)}
+.mt tbody tr.sel td{background:var(--blue2)}.mt tbody tr.sel td:first-child{box-shadow:inset 3px 0 var(--blue)}
+.mt td b{font-size:16px}.mt td small{display:block;color:var(--mute);font-size:12px}
+.mt td .up{color:var(--red);font-weight:600}.mt td .down{color:var(--green);font-weight:600}
+.mt tr:last-child td{border-bottom:0}
+@media(max-width:600px){.mt{font-size:14px;min-width:0}.mt th,.mt td{padding:8px}.mt td b{font-size:15px}}
 .mo.one{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:10px 24px;align-items:start;padding:16px}
 .mo.one h3{display:none}
 .mo.one .mini{font-size:14px;margin:0}
@@ -167,6 +184,7 @@ button,select{font:inherit}
   <div class="caltop">
     <div class="calleg"><span><i style="background:light-dark(#dff3e6,#15301f)"></i>Más barato del año</span><span><i style="background:var(--blue2)"></i>Intermedio</span><span><i style="background:var(--red2)"></i>Más caro del año</span><span><i style="outline:1px dashed var(--mute);outline-offset:-2px"></i>Fecha a buscar</span></div></div>
   <div class="months" id="months"></div>
+  <div id="mtab"></div>
   <div class="cdet" id="cdet" hidden></div>
   <h4 style="font:600 16px Inter,sans-serif;margin:30px 0 0" id="cchartT">Cómo cambia el precio a lo largo del año</h4>
   <svg id="csvg" role="img" aria-label="Precio más barato por fecha de retiro"></svg>
@@ -470,7 +488,20 @@ function renderCal(){
         return `<button class="slot ${lvl(v)}" data-i="${i}" aria-pressed="${calSel===i}"><span class="d">${esc(fshort(e.search.from))} → ${esc(fshort(e.search.to))}</span><span class="w">${esc(w||"sin ofertas")}</span><span class="p num">${esc(usd(v))}</span>${t}</button>`})()})),
       ...plan.map(([f,t])=>({f,html:`<div class="slot empty"><span class="d">${esc(fshort(f))} → ${esc(fshort(t))}</span><span class="w">Sin buscar todavía</span><span></span></div>`}))].sort((a,b)=>a.f.localeCompare(b.f));
     return `<div class="mo${one?" one":""}"><h3>${MES[m]}<small>${calYear}</small></h3><div class="mini" aria-hidden="true">${grid}</div><div class="slots">${items.map(x=>x.html).join("")||'<p class="empty" style="font-size:14px;margin:0">Sin búsquedas.</p>'}</div></div>`}).join("");
-  drawCal();renderCalDet();
+  renderMonthTab(one);drawCal();renderCalDet();
+}
+function renderMonthTab(one){
+  const el=$("mtab");if(!one){el.innerHTML="";return}
+  const es=cal.filter(inView);if(!es.length){el.innerHTML="";return}
+  const ks=CATS.filter(([k])=>es.some(e=>eMin(e,k)[0]!=null||eLoop(e,k)));
+  const hasLoop=es.some(e=>CATS.some(([k])=>eLoop(e,k)));
+  const head=`<thead><tr><th rowspan="${hasLoop?2:1}">Categoría</th>${es.map(e=>`<th class="q" ${hasLoop?'colspan="2"':""} style="text-align:center">Retiro ${esc(fshort(e.search.from))} → ${esc(fshort(e.search.to))}</th>`).join("")}</tr>${hasLoop?`<tr>${es.map(()=>`<th class="q">Más barato</th><th>Loop</th>`).join("")}</tr>`:""}</thead>`;
+  const body=ks.map(([k,l])=>`<tr data-k="${k}" class="${k===cat?"sel":""}"><td><b>${l}</b></td>${es.map(e=>{const[v,w]=eMin(e,k),me=eLoop(e,k);
+    const c1=v!=null?`<td class="q num"><b>${esc(usd(v))}</b><small>${esc(w)}</small></td>`:`<td class="q" style="color:var(--mute)">sin ofertas</td>`;
+    if(!hasLoop)return c1;
+    const c2=me?`<td class="num"><b>${esc(usd(me))}</b>${v!=null?`<small class="${me>v?"up":"down"}">${me>v?"+"+((me-v)/v*100).toFixed(0)+"% vs. el más barato":"la más barata"}</small>`:""}</td>`:`<td style="color:var(--mute)">—</td>`;
+    return c1+c2}).join("")}</tr>`).join("");
+  el.innerHTML=`<h4>Precio de cada categoría en el mes</h4><p class="s2">Precio por día del más barato en cada quincena${hasLoop?" y la tarifa de Loop en su web":""}. Tocá una categoría para ver su ranking abajo.</p><div class="mtw"><table class="mt">${head}<tbody>${body}</tbody></table></div>`;
 }
 function drawCal(){
   const svg=$("csvg"),W=svg.clientWidth||600,H=260,P={l:56,r:16,t:20,b:34};
@@ -484,6 +515,14 @@ function drawCal(){
   const line=(f,st)=>{const q=pts.map((p,i)=>[i,f(p)]).filter(z=>z[1]!=null);return q.length>1?`<path d="${q.map(([i,v],j)=>`${j?"L":"M"}${x(i)},${y(v)}`).join("")}" fill="none" ${st}/>`:""};
   const loopPts=pts.map((p,i)=>p.me?`<circle cx="${x(i)}" cy="${y(p.me)}" r="4" fill="var(--ink)"><title>Loop ${esc(fshort(p.d))}: ${esc(usd(p.me))}</title></circle>`:"").join("");
   svg.innerHTML=g+line(p=>p.me,'stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"')+loopPts+line(p=>p.v,'stroke="var(--blue)" stroke-width="2.5"')+pts.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.v)}" r="5" fill="var(--blue)"><title>${esc(fshort(p.d))}: ${esc(usd(p.v))} (${esc(p.w)})</title></circle>`).join("")+lab+(pts.some(p=>p.me)?`<text x="${W-P.r}" y="14" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">— azul: más barato · puntos negros: Loop</text>`:"");
+}
+function mxAll(e){
+  const A=agsOf(e).filter(a=>CATS.some(([k])=>price(a,k)!=null)),cs=CATS.filter(([k])=>A.some(a=>price(a,k)!=null)||eLoop(e,k));
+  if(!A.length)return "";
+  const mn=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,v.length?Math.min(...v):null]}));
+  const rows=A.sort((a,b)=>((price(a,cat)??1e9)-(price(b,cat)??1e9))||a.name.localeCompare(b.name));
+  const loopRow=cs.some(([k])=>eLoop(e,k))?`<tr><td><b>Loop (tu web)</b></td>${cs.map(([k])=>{const v=eLoop(e,k);return v?`<td class="num"><b>${esc(usd(v))}</b></td>`:`<td style="color:var(--mute)">·</td>`}).join("")}</tr>`:"";
+  return `<h4 class="mxh">Todas las rentadoras en todas las categorías</h4><p class="s2">Precio por día. En rojo, el más barato de cada categoría. Ordenado por ${esc(cl(cat))}.</p><div class="scroll"><table class="mx"><thead><tr><th>Rentadora</th>${cs.map(([k,l])=>`<th class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${loopRow}${rows.map(a=>`<tr><td>${esc(a.name)}${a.direct&&useD()&&a.direct.note?"":""}</td>${cs.map(([k])=>{const v=price(a,k);return v==null?`<td style="color:var(--mute)">·</td>`:`<td class="num ${v===mn[k]?"best":""}">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
 }
 function renderCalDet(){
   const el=$("cdet"),e=cal[calSel];if(e==null||!inView(e)){el.hidden=true;return}
@@ -500,8 +539,10 @@ function renderCalDet(){
   ${e.summary?`<div class="summary" style="margin:0 0 18px"><b>Resumen</b><span>${esc(e.summary)}</span></div>`:""}
   <div class="cats">${cards||'<p class="empty">Sin precios para esta vista.</p>'}</div>
   <h4>Ranking en ${esc(cl(cat))}</h4><div class="bars">${bars||'<p class="empty">Sin ofertas en esta categoría.</p>'}</div>
+  ${mxAll(e)}
   <h4>Cómo fue cambiando esta fecha</h4><div class="hl">${hs||'<p class="empty" style="margin:0">Es la primera vez que se busca esta fecha. Cuando la vuelvas a pedir, acá vas a ver si subió o bajó.</p>'}</div>`;
 }
+$("mtab").addEventListener("click",e=>{const r=e.target.closest("tr[data-k]");if(r&&r.dataset.k!==cat){cat=r.dataset.k;sortK=null;showAll=false;render()}});
 $("tMonth").addEventListener("click",e=>{const b=e.target.closest("button");if(b){calMonth=b.dataset.v;calSel=null;renderCal();b.scrollIntoView({block:"nearest",inline:"center"})}});
 $("mnav").addEventListener("click",e=>{const b=e.target.closest("button[data-d]");if(!b||b.disabled)return;const k=monthKeys(),i=k.indexOf(calMonth)+ +b.dataset.d;if(k[i]){calMonth=k[i];calSel=null;renderCal();document.querySelector('#tMonth [aria-pressed=true]')?.scrollIntoView({block:"nearest",inline:"center"})}});
 $("months").addEventListener("click",e=>{const b=e.target.closest("button.slot");if(!b)return;const i=+b.dataset.i;calSel=calMonth!=="all"?i:(calSel===i?null:i);renderCal();if(calSel!=null)$("cdet").scrollIntoView({behavior:"smooth",block:"nearest"})});
