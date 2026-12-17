@@ -202,7 +202,9 @@ button,select{font:inherit}
 .track{position:relative;height:14px;background:var(--soft);border-radius:7px}
 .fill{position:absolute;inset:0 auto 0 0;border-radius:7px;background:var(--blue)}
 .row.big .fill{background:light-dark(#9aa4b5,#56607a)}
-.row.top1 .fill{background:var(--green)}.row.last .fill{background:var(--red)}
+.row.top1 .fill{background:var(--green)}
+.row.nolp .nl{font-size:13px;color:var(--mute);line-height:1.3}
+@media(max-width:600px){.row.nolp .nl{grid-column:1/-1;grid-row:2}}.row.last .fill{background:var(--red)}
 .bt{font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-right:6px;vertical-align:1px}
 .bt.lo{background:light-dark(#dff3e6,#15301f);color:var(--green)}.bt.hi{background:var(--red2);color:var(--red)}
 .row.me .n{font-weight:700}.row.me .fill{background:var(--ink)}
@@ -330,6 +332,8 @@ const loopAg=s=>{if(loc!=="aeropuerto"||!s)return null;const L=s.loop?.cats?s.lo
   return {name:LOOPN,type:"Local",me:true,cats,incl:L.incl||{},google:cfg.loopGoogle}};
 const agsOf=s=>{const b=loc==="centro"?(s?.centro?.agencies||[]):(s?.agencies||[]),l=loopAg(s);return l?[...b,l]:b};
 const isMe=a=>!!a?.me;
+const noLoopRow=(k,s)=>{const L=loopAg(s);const alt=L?CATS.filter(([c])=>L.cats[c]!=null&&c!==k)[0]:null;
+  return `<div class="row me nolp"><span class="n">${LOOPN}</span><div class="nl">${L?`No ofrece ${esc(cl(k))} en su web${alt?`; su auto más chico es ${esc(cl(alt[0]))} a ${esc(usd(price(L,alt[0])))} por día`:""}.`:"Sin tarifas de Loop cargadas para esta fecha."}</div><span class="v">—</span></div>`};
 const mw=s=>{const m={},w={};for(const [k] of CATS){for(const a of agsOf(s)){const v=price(a,k);if(v!=null&&(m[k]==null||v<m[k])){m[k]=v;w[k]=a.name}}}return [m,w]};
 const minOf=s=>mw(s)[0],whoOf=s=>mw(s)[1];
 const lp=k=>{const v=+cfg.loopPrices?.[k];return v>0&&loc==="aeropuerto"?(fin?estP(v,cfg.loopIncl||{}):v):null};
@@ -373,10 +377,11 @@ function renderBars(ag,best,me){
   let list=ag.filter(a=>filter==="all"||a.type===filter).map(a=>({n:a.name,t:a.me?"me":a.type,v:price(a,cat),g:a.google}));
   list.sort((a,b)=>a.v-b.v);if(list.length){list[0].best=true;if(list.length>1)list[list.length-1].worst=true}
   const total=list.length,shown=showAll?list:list.slice(0,12);
-  if(me&&!showAll&&!shown.some(x=>x.t==="me"))shown.push(list.find(x=>x.t==="me"));
+  const lr=list.find(x=>x.t==="me");if(lr&&!showAll&&!shown.includes(lr))shown.push(lr);
   const vs=list.map(x=>x.v),med=vs[Math.floor(vs.length/2)]||1,MAX=Math.min(vs[vs.length-1]||1,Math.max((vs[0]||1)*3,med*2)),pct=v=>Math.max(2,Math.min(v,MAX)/MAX*100);
   if(!showAll&&list.length>12&&!shown.includes(list[list.length-1]))shown.push(list[list.length-1]);
   $("bars").innerHTML=shown.map(x=>`<div class="row ${x.t==="Grande"?"big":""} ${x.best?"top1":""} ${x.worst?"last":""} ${x.t==="me"?"me":""}"><span class="n" title="${esc(x.n)}">${x.best?'<em class="bt lo">más barata</em>':x.worst?'<em class="bt hi">más cara</em>':""}${esc(x.n)}${x.g?.rating?`<i class="g ${x.g.rating<3.5?'lo':''}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</i>`:""}</span><div class="track"><div class="fill" style="width:${pct(x.v)}%"></div></div><span class="v num">${esc(usd(x.v))}</span></div>`).join("")||`<p class="empty">No hay rentadoras en este filtro.</p>`;
+  if(loc==="aeropuerto"&&filter!=="Grande"&&!lr)$("bars").innerHTML+=noLoopRow(cat,latest());
   $("moreBtn").hidden=total<=12;$("moreBtn").textContent=showAll?"Ver menos":`Ver las ${total}`;
 }
 
@@ -554,7 +559,7 @@ function renderCalDet(){
   el.innerHTML=`<h3>Retiro ${esc(fdate(sr.from))} ${yr}, devolución ${esc(fdate(sr.to))}</h3><p class="meta2">${sr.days} día${sr.days>1?"s":""} · 10:00 · buscado el ${esc(fdate(e.date))} · ${esc(e.source||"KAYAK")}${e.kind==="diaria"?" · búsqueda diaria (hoy + 7 días)":""}</p>
   ${e.summary?`<div class="summary" style="margin:0 0 18px"><b>Resumen</b><span>${esc(e.summary)}</span></div>`:""}
   <div class="cats">${cards||'<p class="empty">Sin precios para esta vista.</p>'}</div>
-  <h4>Ranking en ${esc(cl(cat))}</h4><div class="bars">${bars||'<p class="empty">Sin ofertas en esta categoría.</p>'}</div>
+  <h4>Ranking en ${esc(cl(cat))}</h4><div class="bars">${bars||'<p class="empty">Sin ofertas en esta categoría.</p>'}${loc==="aeropuerto"&&!list.some(x=>x.t==="me")?noLoopRow(cat,e):""}</div>
   ${mxAll(e)}
   <h4>Cómo fue cambiando esta fecha</h4><div class="hl">${hs||'<p class="empty" style="margin:0">Es la primera vez que se busca esta fecha. Cuando la vuelvas a pedir, acá vas a ver si subió o bajó.</p>'}</div>`;
 }
