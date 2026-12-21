@@ -4641,7 +4641,7 @@
    "history": []
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-01-05",
@@ -4662,8 +4662,16 @@
       "address": "4111 NW 27th St"
      },
      "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
+      "premium": 58.0
+     }
+    },
+    {
+     "name": "Mex Rent A Car",
+     "type": "Local",
+     "rating": 5.5,
+     "google": null,
+     "cats": {
+      "van": 48.0
      }
     },
     {
@@ -4678,35 +4686,14 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "grande": 15.0,
-      "van": 48.0
-     }
-    },
-    {
      "name": "Routes",
      "type": "Local",
      "rating": 5.6,
      "google": null,
      "cats": {
-      "grande": 18.0,
+      "economico": 15.0,
+      "intermedio": 15.0,
       "suv": 18.0
-     }
-    },
-    {
-     "name": "Easirent",
-     "type": "Local",
-     "rating": 5.6,
-     "google": null,
-     "cats": {
-      "economico": 23.0,
-      "compacto": 19.0,
-      "grande": 28.0,
-      "suv": 21.0
      }
     },
     {
@@ -4728,6 +4715,19 @@
      }
     },
     {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 24.0,
+      "compacto": 24.0,
+      "intermedio": 19.0,
+      "grande": 30.0,
+      "suv": 21.0
+     }
+    },
+    {
      "name": "Europcar",
      "type": "Grande",
      "rating": 6.0,
@@ -4738,8 +4738,8 @@
       "intermedio": 23.0,
       "grande": 24.0,
       "suv": 25.0,
-      "suv_grande": 38.0,
-      "van": 41.0
+      "suv_grande": 35.0,
+      "van": 40.0
      }
     },
     {
@@ -4757,8 +4757,19 @@
       "intermedio": 22.0,
       "grande": 24.0,
       "suv": 24.0,
-      "suv_grande": 36.0,
+      "suv_grande": 34.0,
       "van": 48.0
+     }
+    },
+    {
+     "name": "Easirent",
+     "type": "Local",
+     "rating": 5.6,
+     "google": null,
+     "cats": {
+      "economico": 23.0,
+      "grande": 28.0,
+      "suv": 23.0
      }
     },
     {
@@ -4767,8 +4778,8 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 33.0,
-      "compacto": 37.0,
+      "economico": 32.0,
+      "compacto": 36.0,
       "intermedio": 41.0
      }
     },
@@ -4791,10 +4802,10 @@
      "rating": 8.1,
      "google": null,
      "cats": {
-      "economico": 51.0,
+      "economico": 50.0,
       "compacto": 40.0,
-      "intermedio": 51.0,
-      "grande": 51.0,
+      "intermedio": 50.0,
+      "grande": 50.0,
       "suv": 42.0,
       "suv_grande": 52.0,
       "van": 53.0
@@ -4810,10 +4821,8 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "economico": 47.0,
+      "economico": 48.0,
       "compacto": 45.0,
-      "intermedio": 47.0,
-      "grande": 53.0,
       "suv": 40.0,
       "suv_grande": 52.0,
       "van": 53.0
@@ -4829,10 +4838,10 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "economico": 51.0,
+      "economico": 50.0,
       "compacto": 47.0,
-      "intermedio": 51.0,
-      "grande": 51.0,
+      "intermedio": 50.0,
+      "grande": 50.0,
       "suv": 42.0,
       "suv_grande": 52.0,
       "van": 53.0
@@ -4848,10 +4857,10 @@
       "address": ""
      },
      "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
       "suv": 52.0
      },
      "direct": {
@@ -4869,29 +4878,15 @@
      }
     },
     {
-     "name": "Zezgo",
-     "type": "Local",
-     "rating": 6.3,
-     "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
-     },
-     "cats": {
-      "economico": 52.0,
-      "compacto": 45.0
-     }
-    },
-    {
      "name": "Street Rent a Car",
      "type": "Local",
      "rating": 7.1,
      "google": null,
      "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
       "suv": 54.0
      },
      "direct": {
@@ -4908,6 +4903,20 @@
       "incl": {
        "seguro": true
       }
+     }
+    },
+    {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "economico": 52.0,
+      "compacto": 45.0
      }
     },
     {
@@ -4931,23 +4940,12 @@
       "address": "Rental Car Center, 3900 NW 25th St"
      },
      "cats": {
-      "economico": 51.0,
-      "compacto": 51.0,
+      "economico": 52.0,
+      "compacto": 52.0,
       "intermedio": 51.0,
-      "grande": 52.0,
-      "suv": 50.0,
-      "van": 54.0
-     }
-    },
-    {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "economico": 54.0,
-      "compacto": 54.0,
-      "intermedio": 54.0
+      "grande": 51.0,
+      "suv": 52.0,
+      "van": 52.0
      }
     },
     {
@@ -4960,32 +4958,18 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "intermedio": 54.0
+      "intermedio": 52.0
      }
     },
     {
-     "name": "Clubs Car Rental",
-     "type": "Local",
+     "name": "Payless",
+     "type": "Grande",
      "rating": null,
-     "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 70.0,
-       "intermedio": 70.0,
-       "suv": 85.0,
-       "van": 135.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+     "google": null,
+     "cats": {
+      "economico": 54.0,
+      "compacto": 54.0,
+      "intermedio": 54.0
      }
     },
     {
@@ -5017,7 +5001,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -5038,23 +5022,48 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 70.0,
+       "intermedio": 70.0,
+       "suv": 85.0,
+       "van": 135.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
-    "economico": 19.0,
+    "economico": 15.0,
     "compacto": 19.0,
-    "intermedio": 19.0,
-    "grande": 15.0,
+    "intermedio": 15.0,
+    "grande": 22.0,
     "suv": 15.0,
-    "suv_grande": 36.0,
-    "van": 41.0,
-    "premium": 57.0
+    "suv_grande": 34.0,
+    "van": 40.0,
+    "premium": 58.0
    },
    "categoryWho": {
-    "economico": "NextCar",
-    "compacto": "Easirent",
-    "intermedio": "NextCar",
-    "grande": "Mex Rent A Car",
+    "economico": "Routes",
+    "compacto": "NextCar",
+    "intermedio": "Routes",
+    "grande": "NextCar",
     "suv": "Economy Rent a Car",
     "suv_grande": "Fox",
     "van": "Europcar",
@@ -5092,10 +5101,48 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV, Convertible.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
+     {
+      "name": "SIXT",
+      "type": "Grande",
+      "rating": 8.5,
+      "google": {
+       "rating": 4.3,
+       "reviews": 12842,
+       "address": "Rental Car Center, 3900 NW 25th St"
+      },
+      "cats": {
+       "compacto": 48.0,
+       "intermedio": 49.0,
+       "grande": 49.0,
+       "suv": 51.0,
+       "suv_grande": 82.0,
+       "van": 54.0,
+       "premium": 73.0
+      }
+     },
+     {
+      "name": "Enterprise",
+      "type": "Grande",
+      "rating": 8.8,
+      "google": {
+       "rating": 4.4,
+       "reviews": 7757,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "compacto": 51.0,
+       "intermedio": 51.0,
+       "grande": 52.0,
+       "suv": 54.0,
+       "suv_grande": 68.0,
+       "van": 93.0,
+       "premium": 67.0
+      }
+     },
      {
       "name": "Avis",
       "type": "Grande",
@@ -5106,10 +5153,8 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "compacto": 47.0,
-       "suv": 78.0,
-       "suv_grande": 124.0,
-       "van": 105.0,
+       "suv_grande": 162.0,
+       "van": 67.0,
        "premium": 58.0
       }
      },
@@ -5123,49 +5168,9 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "compacto": 49.0,
-       "suv": 78.0,
-       "suv_grande": 124.0,
-       "van": 75.0,
-       "premium": 112.0
-      }
-     },
-     {
-      "name": "SIXT",
-      "type": "Grande",
-      "rating": 8.5,
-      "google": {
-       "rating": 4.3,
-       "reviews": 12842,
-       "address": "Rental Car Center, 3900 NW 25th St"
-      },
-      "cats": {
-       "compacto": 49.0,
-       "intermedio": 49.0,
-       "grande": 50.0,
-       "suv": 52.0,
-       "suv_grande": 84.0,
-       "van": 56.0,
-       "premium": 74.0
-      }
-     },
-     {
-      "name": "Enterprise",
-      "type": "Grande",
-      "rating": 8.8,
-      "google": {
-       "rating": 4.4,
-       "reviews": 7757,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "compacto": 53.0,
-       "intermedio": 53.0,
-       "grande": 54.0,
-       "suv": 70.0,
-       "suv_grande": 70.0,
-       "van": 61.0,
-       "premium": 70.0
+       "suv_grande": 162.0,
+       "van": 67.0,
+       "premium": 82.0
       }
      },
      {
@@ -5188,7 +5193,7 @@
       },
       "cats": {
        "suv_grande": 107.0,
-       "van": 123.0
+       "van": 141.0
       }
      },
      {
@@ -5201,8 +5206,8 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv_grande": 112.0,
-       "van": 123.0
+       "suv_grande": 155.0,
+       "van": 141.0
       }
      },
      {
@@ -5211,21 +5216,21 @@
       "rating": 8.1,
       "google": null,
       "cats": {
-       "van": 123.0
+       "van": 141.0
       }
      }
     ],
     "categoryMin": {
-     "compacto": 47.0,
+     "compacto": 48.0,
      "intermedio": 49.0,
-     "grande": 50.0,
-     "suv": 52.0,
-     "suv_grande": 70.0,
-     "van": 56.0,
+     "grande": 49.0,
+     "suv": 51.0,
+     "suv_grande": 68.0,
+     "van": 54.0,
      "premium": 58.0
     },
     "categoryWho": {
-     "compacto": "Avis",
+     "compacto": "SIXT",
      "intermedio": "SIXT",
      "grande": "SIXT",
      "suv": "SIXT",
@@ -5234,10 +5239,52 @@
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 19.0,
+      "compacto": 19.0,
+      "intermedio": 19.0,
+      "grande": 15.0,
+      "suv": 15.0,
+      "suv_grande": 36.0,
+      "van": 41.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "Easirent",
+      "intermedio": "NextCar",
+      "grande": "Mex Rent A Car",
+      "suv": "Economy Rent a Car",
+      "suv_grande": "Fox",
+      "van": "Europcar",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 135.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 25.3,
+      "grande": 25.75,
+      "suv": 42.11,
+      "van": 104.92,
+      "suv_grande": 58.94,
+      "premium": 81.37
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-01-18",
@@ -5258,31 +5305,17 @@
       "address": "4111 NW 27th St"
      },
      "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
+      "suv_grande": 59.0,
+      "premium": 58.0
      }
     },
     {
-     "name": "U-Save",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": 6.1,
-     "google": {
-      "rating": 3.1,
-      "reviews": 3502,
-      "address": "Miami International Airport"
-     },
-     "cats": {
-      "suv_grande": 64.0,
-      "premium": 63.0
-     }
-    },
-    {
-     "name": "Global Rent A Car",
-     "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "premium": 63.0
+      "van": 48.0
      }
     },
     {
@@ -5297,22 +5330,13 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "grande": 15.0,
-      "van": 48.0
-     }
-    },
-    {
      "name": "Routes",
      "type": "Local",
      "rating": 5.6,
      "google": null,
      "cats": {
-      "grande": 18.0,
+      "economico": 15.0,
+      "intermedio": 15.0,
       "suv": 18.0
      }
     },
@@ -5327,6 +5351,38 @@
       "intermedio": 15.0,
       "suv": 30.0,
       "van": 50.0
+     }
+    },
+    {
+     "name": "Fox",
+     "type": "Local",
+     "rating": 7.6,
+     "google": {
+      "rating": 2.9,
+      "reviews": 6455,
+      "address": "3275 NW 24th Street Rd"
+     },
+     "cats": {
+      "economico": 17.0,
+      "compacto": 18.0,
+      "intermedio": 19.0,
+      "grande": 20.0,
+      "suv": 20.0,
+      "suv_grande": 26.0,
+      "van": 25.0
+     }
+    },
+    {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 24.0,
+      "compacto": 24.0,
+      "intermedio": 18.0,
+      "grande": 30.0,
+      "suv": 20.0
      }
     },
     {
@@ -5364,34 +5420,14 @@
      }
     },
     {
-     "name": "Fox",
-     "type": "Local",
-     "rating": 7.6,
-     "google": {
-      "rating": 2.9,
-      "reviews": 6455,
-      "address": "3275 NW 24th Street Rd"
-     },
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 22.0,
-      "grande": 24.0,
-      "suv": 24.0,
-      "suv_grande": 32.0,
-      "van": 30.0
-     }
-    },
-    {
      "name": "Easirent",
      "type": "Local",
      "rating": 5.6,
      "google": null,
      "cats": {
       "economico": 23.0,
-      "compacto": 25.0,
       "grande": 28.0,
-      "suv": 28.0
+      "suv": 21.0
      }
     },
     {
@@ -5400,11 +5436,11 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 33.0,
+      "economico": 32.0,
       "compacto": 33.0,
-      "intermedio": 40.0,
+      "intermedio": 39.0,
       "grande": 53.0,
-      "suv": 54.0
+      "suv": 53.0
      }
     },
     {
@@ -5421,6 +5457,82 @@
      }
     },
     {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
+      "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Hertz",
+     "type": "Grande",
+     "rating": 8.9,
+     "google": {
+      "rating": 3.5,
+      "reviews": 4782,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "economico": 51.0,
+      "compacto": 50.0,
+      "intermedio": 52.0,
+      "suv": 44.0,
+      "suv_grande": 55.0,
+      "van": 53.0
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
+      "suv": 54.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
      "name": "Zezgo",
      "type": "Local",
      "rating": 6.3,
@@ -5434,37 +5546,6 @@
      }
     },
     {
-     "name": "Hertz",
-     "type": "Grande",
-     "rating": 8.9,
-     "google": {
-      "rating": 3.5,
-      "reviews": 4782,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "compacto": 52.0,
-      "suv": 46.0,
-      "suv_grande": 60.0,
-      "van": 58.0
-     }
-    },
-    {
-     "name": "Thrifty",
-     "type": "Grande",
-     "rating": 8.1,
-     "google": null,
-     "cats": {
-      "economico": 47.0,
-      "compacto": 47.0,
-      "intermedio": 47.0,
-      "grande": 47.0,
-      "suv": 47.0,
-      "suv_grande": 53.0,
-      "van": 54.0
-     }
-    },
-    {
      "name": "Dollar",
      "type": "Grande",
      "rating": 8.2,
@@ -5474,11 +5555,26 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "economico": 47.0,
-      "compacto": 47.0,
-      "intermedio": 47.0,
-      "grande": 47.0,
-      "suv": 47.0,
+      "economico": 50.0,
+      "compacto": 50.0,
+      "intermedio": 50.0,
+      "grande": 50.0,
+      "suv": 46.0,
+      "suv_grande": 53.0,
+      "van": 54.0
+     }
+    },
+    {
+     "name": "Thrifty",
+     "type": "Grande",
+     "rating": 8.1,
+     "google": null,
+     "cats": {
+      "economico": 50.0,
+      "compacto": 50.0,
+      "intermedio": 50.0,
+      "grande": 50.0,
+      "suv": 46.0,
       "suv_grande": 53.0,
       "van": 54.0
      }
@@ -5504,12 +5600,11 @@
       "address": "Rental Car Center, 3900 NW 25th St"
      },
      "cats": {
-      "economico": 53.0,
-      "compacto": 53.0,
-      "intermedio": 53.0,
-      "grande": 54.0,
-      "suv": 52.0,
-      "van": 56.0
+      "economico": 52.0,
+      "compacto": 52.0,
+      "intermedio": 52.0,
+      "grande": 53.0,
+      "suv": 51.0
      }
     },
     {
@@ -5522,113 +5617,8 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "intermedio": 54.0
-     }
-    },
-    {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv": 62.0
-     }
-    },
-    {
-     "name": "Budget",
-     "type": "Grande",
-     "rating": 7.4,
-     "google": {
-      "rating": 3.3,
-      "reviews": 739,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 65.0
-     }
-    },
-    {
-     "name": "Alamo",
-     "type": "Grande",
-     "rating": 9.4,
-     "google": {
-      "rating": 4.3,
-      "reviews": 10059,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 65.0
-     }
-    },
-    {
-     "name": "Stride",
-     "type": "Local",
-     "rating": 5.8,
-     "google": {
-      "rating": 4.3,
-      "reviews": 2219,
-      "address": ""
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "economico": 26.64,
-       "compacto": 26.64,
-       "intermedio": 26.64,
-       "grande": 31.99,
-       "suv": 37.34,
-       "suv_grande": 58.74
-      },
-      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Street Rent a Car",
-     "type": "Local",
-     "rating": 7.1,
-     "google": null,
-     "cats": {},
-     "direct": {
-      "cats": {
-       "economico": 46.0,
-       "compacto": 46.0,
-       "intermedio": 46.0,
-       "grande": 55.0,
-       "suv": 60.0,
-       "suv_grande": 65.0
-      },
-      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
-      "centro": "",
-      "incl": {
-       "seguro": true
-      }
-     }
-    },
-    {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
-     "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 45.0,
-       "intermedio": 45.0,
-       "suv": 55.0,
-       "van": 75.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+      "intermedio": 53.0,
+      "suv": 54.0
      }
     },
     {
@@ -5660,7 +5650,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -5681,23 +5671,48 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
-    "economico": 19.0,
-    "compacto": 19.0,
+    "economico": 15.0,
+    "compacto": 18.0,
     "intermedio": 15.0,
-    "grande": 15.0,
+    "grande": 20.0,
     "suv": 15.0,
-    "suv_grande": 32.0,
-    "van": 30.0,
-    "premium": 57.0
+    "suv_grande": 26.0,
+    "van": 25.0,
+    "premium": 58.0
    },
    "categoryWho": {
-    "economico": "NextCar",
-    "compacto": "NextCar",
-    "intermedio": "York Car Rental",
-    "grande": "Mex Rent A Car",
+    "economico": "Routes",
+    "compacto": "Fox",
+    "intermedio": "Routes",
+    "grande": "Fox",
     "suv": "Economy Rent a Car",
     "suv_grande": "Fox",
     "van": "Fox",
@@ -5735,7 +5750,7 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Convertible.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -5750,31 +5765,12 @@
       },
       "cats": {
        "compacto": 48.0,
-       "intermedio": 49.0,
-       "grande": 49.0,
-       "suv": 51.0,
-       "suv_grande": 95.0,
-       "van": 60.0,
-       "premium": 73.0
-      }
-     },
-     {
-      "name": "Enterprise",
-      "type": "Grande",
-      "rating": 8.8,
-      "google": {
-       "rating": 4.4,
-       "reviews": 7757,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "economico": 53.0,
-       "compacto": 54.0,
-       "intermedio": 54.0,
-       "suv": 75.0,
-       "suv_grande": 75.0,
-       "van": 68.0,
-       "premium": 71.0
+       "intermedio": 48.0,
+       "grande": 48.0,
+       "suv": 49.0,
+       "suv_grande": 120.0,
+       "van": 59.0,
+       "premium": 72.0
       }
      },
      {
@@ -5787,9 +5783,30 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv_grande": 160.0,
-       "van": 116.0,
-       "premium": 78.0
+       "compacto": 50.0,
+       "intermedio": 54.0,
+       "suv_grande": 138.0,
+       "van": 70.0,
+       "premium": 58.0
+      }
+     },
+     {
+      "name": "Enterprise",
+      "type": "Grande",
+      "rating": 8.8,
+      "google": {
+       "rating": 4.4,
+       "reviews": 7757,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "compacto": 51.0,
+       "intermedio": 51.0,
+       "grande": 52.0,
+       "suv": 54.0,
+       "suv_grande": 68.0,
+       "van": 66.0,
+       "premium": 67.0
       }
      },
      {
@@ -5802,9 +5819,21 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv_grande": 160.0,
-       "van": 116.0,
-       "premium": 102.0
+       "compacto": 53.0,
+       "intermedio": 54.0,
+       "grande": 54.0,
+       "suv_grande": 134.0,
+       "van": 69.0,
+       "premium": 77.0
+      }
+     },
+     {
+      "name": "Payless",
+      "type": "Grande",
+      "rating": null,
+      "google": null,
+      "cats": {
+       "van": 81.0
       }
      },
      {
@@ -5817,8 +5846,17 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv_grande": 103.0,
-       "van": 110.0
+       "suv_grande": 107.0,
+       "van": 89.0
+      }
+     },
+     {
+      "name": "Thrifty",
+      "type": "Grande",
+      "rating": 8.1,
+      "google": null,
+      "cats": {
+       "van": 89.0
       }
      },
      {
@@ -5832,53 +5870,75 @@
       },
       "cats": {
        "suv_grande": 107.0,
-       "van": 110.0
-      }
-     },
-     {
-      "name": "Thrifty",
-      "type": "Grande",
-      "rating": 8.1,
-      "google": null,
-      "cats": {
-       "van": 110.0
-      }
-     },
-     {
-      "name": "Payless",
-      "type": "Grande",
-      "rating": null,
-      "google": null,
-      "cats": {
-       "van": 129.0
+       "van": 89.0
       }
      }
     ],
     "categoryMin": {
-     "economico": 53.0,
      "compacto": 48.0,
-     "intermedio": 49.0,
-     "grande": 49.0,
-     "suv": 51.0,
-     "suv_grande": 75.0,
-     "van": 60.0,
-     "premium": 71.0
+     "intermedio": 48.0,
+     "grande": 48.0,
+     "suv": 49.0,
+     "suv_grande": 68.0,
+     "van": 59.0,
+     "premium": 58.0
     },
     "categoryWho": {
-     "economico": "Enterprise",
      "compacto": "SIXT",
      "intermedio": "SIXT",
      "grande": "SIXT",
      "suv": "SIXT",
      "suv_grande": "Enterprise",
      "van": "SIXT",
-     "premium": "Enterprise"
+     "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 19.0,
+      "compacto": 19.0,
+      "intermedio": 15.0,
+      "grande": 15.0,
+      "suv": 15.0,
+      "suv_grande": 32.0,
+      "van": 30.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "Mex Rent A Car",
+      "suv": "Economy Rent a Car",
+      "suv_grande": "Fox",
+      "van": "Fox",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 75.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 21.08,
+      "grande": 25.75,
+      "suv": 35.09,
+      "suv_grande": 58.94,
+      "van": 87.43,
+      "premium": 81.37
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-02-05",
@@ -5899,8 +5959,8 @@
       "address": "4111 NW 27th St"
      },
      "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
+      "suv_grande": 59.0,
+      "premium": 58.0
      }
     },
     {
@@ -5914,19 +5974,17 @@
      },
      "cats": {
       "suv_grande": 64.0,
-      "van": 74.0,
       "premium": 63.0
      }
     },
     {
-     "name": "Global Rent A Car",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 63.0
+      "intermedio": 27.0,
+      "van": 59.0
      }
     },
     {
@@ -5973,17 +6031,16 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
+     "name": "Drivemore by Easirent",
      "type": "Local",
-     "rating": 5.5,
+     "rating": null,
      "google": null,
      "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
+      "economico": 24.0,
+      "compacto": 24.0,
+      "intermedio": 22.0,
+      "grande": 30.0,
+      "suv": 26.0
      }
     },
     {
@@ -5993,9 +6050,9 @@
      "google": null,
      "cats": {
       "economico": 24.0,
-      "compacto": 22.0,
+      "compacto": 25.0,
       "grande": 29.0,
-      "suv": 26.0,
+      "suv": 28.0,
       "premium": 69.0
      }
     },
@@ -6039,12 +6096,12 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 33.0,
+      "economico": 32.0,
       "compacto": 33.0,
       "intermedio": 36.0,
       "grande": 53.0,
-      "suv": 54.0,
-      "van": 66.0
+      "suv": 53.0,
+      "van": 65.0
      }
     },
     {
@@ -6053,12 +6110,10 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 35.0,
+      "economico": 37.0,
       "compacto": 35.0,
       "intermedio": 35.0,
-      "grande": 52.0,
-      "suv": 52.0,
-      "van": 103.0
+      "suv": 52.0
      }
     },
     {
@@ -6084,10 +6139,10 @@
       "address": ""
      },
      "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
       "suv": 52.0
      },
      "direct": {
@@ -6105,33 +6160,16 @@
      }
     },
     {
-     "name": "Zezgo",
-     "type": "Local",
-     "rating": 6.3,
-     "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
-     },
-     "cats": {
-      "compacto": 45.0,
-      "intermedio": 47.0,
-      "suv_grande": 111.0,
-      "van": 92.0
-     }
-    },
-    {
      "name": "Street Rent a Car",
      "type": "Local",
      "rating": 7.1,
      "google": null,
      "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
-      "suv": 54.0,
-      "suv_grande": 71.0
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
+      "suv": 54.0
      },
      "direct": {
       "cats": {
@@ -6150,6 +6188,20 @@
      }
     },
     {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "compacto": 45.0,
+      "intermedio": 47.0
+     }
+    },
+    {
      "name": "Dollar",
      "type": "Grande",
      "rating": 8.2,
@@ -6164,8 +6216,7 @@
       "intermedio": 53.0,
       "grande": 53.0,
       "suv": 48.0,
-      "suv_grande": 70.0,
-      "van": 77.0
+      "suv_grande": 70.0
      }
     },
     {
@@ -6178,9 +6229,7 @@
       "compacto": 53.0,
       "intermedio": 53.0,
       "grande": 53.0,
-      "suv": 48.0,
-      "suv_grande": 70.0,
-      "van": 77.0
+      "suv": 48.0
      }
     },
     {
@@ -6191,10 +6240,7 @@
      "cats": {
       "economico": 49.0,
       "compacto": 48.0,
-      "intermedio": 53.0,
-      "suv_grande": 91.0,
-      "van": 84.0,
-      "premium": 91.0
+      "intermedio": 53.0
      }
     },
     {
@@ -6207,9 +6253,8 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 50.0,
-      "suv_grande": 70.0,
-      "van": 77.0
+      "suv": 51.0,
+      "suv_grande": 70.0
      }
     },
     {
@@ -6225,45 +6270,6 @@
      }
     },
     {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv": 62.0,
-      "van": 69.0
-     }
-    },
-    {
-     "name": "Budget",
-     "type": "Grande",
-     "rating": 7.4,
-     "google": {
-      "rating": 3.3,
-      "reviews": 739,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 65.0,
-      "van": 75.0
-     }
-    },
-    {
-     "name": "Alamo",
-     "type": "Grande",
-     "rating": 9.4,
-     "google": {
-      "rating": 4.3,
-      "reviews": 10059,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 65.0,
-      "van": 70.0,
-      "premium": 103.0
-     }
-    },
-    {
      "name": "SIXT",
      "type": "Grande",
      "rating": 8.5,
@@ -6273,7 +6279,20 @@
       "address": "Rental Car Center, 3900 NW 25th St"
      },
      "cats": {
-      "suv": 66.0
+      "suv": 54.0
+     }
+    },
+    {
+     "name": "Ace",
+     "type": "Local",
+     "rating": 6.7,
+     "google": {
+      "rating": 4.0,
+      "reviews": 4693,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "intermedio": 54.0
      }
     },
     {
@@ -6286,73 +6305,16 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 77.0,
-      "van": 77.0,
-      "premium": 74.0
+      "premium": 68.0
      }
     },
     {
-     "name": "Enterprise",
+     "name": "Payless",
      "type": "Grande",
-     "rating": 8.8,
-     "google": {
-      "rating": 4.4,
-      "reviews": 7757,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv_grande": 84.0,
-      "van": 86.0,
-      "premium": 110.0
-     }
-    },
-    {
-     "name": "National",
-     "type": "Grande",
-     "rating": 8.7,
-     "google": {
-      "rating": 4.5,
-      "reviews": 2373,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv_grande": 116.0,
-      "van": 106.0,
-      "premium": 110.0
-     }
-    },
-    {
-     "name": "Zoom Rent A Car",
-     "type": "Local",
-     "rating": 6.3,
+     "rating": null,
      "google": null,
      "cats": {
-      "economico": 107.0
-     }
-    },
-    {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
-     "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 50.0,
-       "intermedio": 50.0,
-       "suv": 60.0,
-       "van": 90.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+      "van": 69.0
      }
     },
     {
@@ -6384,7 +6346,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -6405,6 +6367,31 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 50.0,
+       "intermedio": 50.0,
+       "suv": 60.0,
+       "van": 90.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -6415,7 +6402,7 @@
     "suv": 15.0,
     "suv_grande": 39.0,
     "van": 39.0,
-    "premium": 57.0
+    "premium": 58.0
    },
    "categoryWho": {
     "economico": "NextCar",
@@ -6459,7 +6446,7 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -6473,13 +6460,12 @@
        "address": "Rental Car Center, 3900 NW 25th St"
       },
       "cats": {
-       "compacto": 48.0,
-       "intermedio": 48.0,
-       "grande": 48.0,
-       "suv": 69.0,
-       "suv_grande": 107.0,
-       "van": 68.0,
-       "premium": 72.0
+       "compacto": 45.0,
+       "intermedio": 46.0,
+       "grande": 46.0,
+       "suv_grande": 105.0,
+       "van": 67.0,
+       "premium": 69.0
       }
      },
      {
@@ -6492,12 +6478,9 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "compacto": 49.0,
-       "intermedio": 51.0,
-       "suv": 77.0,
-       "suv_grande": 124.0,
+       "suv_grande": 125.0,
        "van": 88.0,
-       "premium": 58.0
+       "premium": 59.0
       }
      },
      {
@@ -6510,30 +6493,9 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "compacto": 49.0,
-       "intermedio": 50.0,
-       "suv": 76.0,
-       "suv_grande": 76.0,
+       "suv_grande": 75.0,
        "van": 109.0,
-       "premium": 80.0
-      }
-     },
-     {
-      "name": "Budget",
-      "type": "Grande",
-      "rating": 7.4,
-      "google": {
-       "rating": 3.3,
-       "reviews": 739,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "compacto": 51.0,
-       "intermedio": 51.0,
-       "suv": 77.0,
-       "suv_grande": 124.0,
-       "van": 88.0,
-       "premium": 112.0
+       "premium": 79.0
       }
      },
      {
@@ -6546,10 +6508,6 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "intermedio": 53.0,
-       "suv": 69.0,
        "suv_grande": 75.0,
        "van": 79.0
       }
@@ -6560,9 +6518,6 @@
       "rating": 8.1,
       "google": null,
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
        "van": 79.0
       }
      },
@@ -6576,9 +6531,6 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
        "suv_grande": 107.0,
        "van": 79.0
       }
@@ -6589,36 +6541,88 @@
       "rating": null,
       "google": null,
       "cats": {
-       "suv": 80.0,
        "van": 81.0
+      }
+     },
+     {
+      "name": "Budget",
+      "type": "Grande",
+      "rating": 7.4,
+      "google": {
+       "rating": 3.3,
+       "reviews": 739,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 125.0,
+       "van": 88.0,
+       "premium": 112.0
       }
      }
     ],
     "categoryMin": {
-     "economico": 54.0,
-     "compacto": 48.0,
-     "intermedio": 48.0,
-     "grande": 48.0,
-     "suv": 69.0,
+     "compacto": 45.0,
+     "intermedio": 46.0,
+     "grande": 46.0,
      "suv_grande": 75.0,
-     "van": 68.0,
-     "premium": 58.0
+     "van": 67.0,
+     "premium": 59.0
     },
     "categoryWho": {
-     "economico": "Hertz",
      "compacto": "SIXT",
      "intermedio": "SIXT",
      "grande": "SIXT",
-     "suv": "SIXT",
-     "suv_grande": "Hertz",
+     "suv_grande": "Enterprise",
      "van": "SIXT",
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 15.0,
+      "suv_grande": 39.0,
+      "van": 39.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Economy Rent a Car",
+      "suv_grande": "Fox",
+      "van": "Fox",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 90.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 21.08,
+      "grande": 25.75,
+      "suv": 35.09,
+      "suv_grande": 49.12,
+      "van": 87.43,
+      "premium": 67.81
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-02-18",
@@ -6639,8 +6643,8 @@
       "address": "4111 NW 27th St"
      },
      "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
+      "suv_grande": 59.0,
+      "premium": 58.0
      }
     },
     {
@@ -6654,19 +6658,18 @@
      },
      "cats": {
       "suv_grande": 64.0,
-      "van": 74.0,
+      "van": 73.0,
       "premium": 63.0
      }
     },
     {
-     "name": "Global Rent A Car",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 63.0
+      "intermedio": 27.0,
+      "van": 59.0
      }
     },
     {
@@ -6713,17 +6716,17 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
+     "name": "Drivemore by Easirent",
      "type": "Local",
-     "rating": 5.5,
+     "rating": null,
      "google": null,
      "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
+      "economico": 26.0,
+      "compacto": 24.0,
+      "intermedio": 22.0,
+      "grande": 30.0,
+      "suv": 30.0,
+      "premium": 71.0
      }
     },
     {
@@ -6733,7 +6736,7 @@
      "google": null,
      "cats": {
       "economico": 24.0,
-      "compacto": 22.0,
+      "compacto": 25.0,
       "grande": 29.0,
       "suv": 29.0,
       "premium": 66.0
@@ -6779,12 +6782,12 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 33.0,
+      "economico": 32.0,
       "compacto": 33.0,
       "intermedio": 36.0,
       "grande": 53.0,
-      "suv": 54.0,
-      "van": 66.0
+      "suv": 53.0,
+      "van": 65.0
      }
     },
     {
@@ -6793,13 +6796,11 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 35.0,
+      "economico": 37.0,
       "compacto": 35.0,
       "intermedio": 35.0,
-      "grande": 52.0,
       "suv": 52.0,
-      "van": 103.0,
-      "premium": 125.0
+      "van": 103.0
      }
     },
     {
@@ -6812,8 +6813,7 @@
       "compacto": 38.0,
       "intermedio": 41.0,
       "grande": 54.0,
-      "suv": 53.0,
-      "suv_grande": 133.0
+      "suv": 53.0
      }
     },
     {
@@ -6826,10 +6826,10 @@
       "address": ""
      },
      "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
       "suv": 52.0
      },
      "direct": {
@@ -6847,31 +6847,15 @@
      }
     },
     {
-     "name": "Zezgo",
-     "type": "Local",
-     "rating": 6.3,
-     "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
-     },
-     "cats": {
-      "compacto": 45.0,
-      "intermedio": 47.0,
-      "suv_grande": 111.0,
-      "van": 92.0
-     }
-    },
-    {
      "name": "Street Rent a Car",
      "type": "Local",
      "rating": 7.1,
      "google": null,
      "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
      },
@@ -6889,6 +6873,22 @@
       "incl": {
        "seguro": true
       }
+     }
+    },
+    {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "compacto": 45.0,
+      "intermedio": 47.0,
+      "suv_grande": 111.0,
+      "van": 91.0
      }
     },
     {
@@ -6923,7 +6923,7 @@
      "rating": 6.3,
      "google": null,
      "cats": {
-      "economico": 107.0
+      "economico": 98.0
      }
     },
     {
@@ -6936,8 +6936,18 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv_grande": 114.0,
-      "van": 112.0
+      "suv_grande": 101.0,
+      "van": 108.0
+     }
+    },
+    {
+     "name": "Thrifty",
+     "type": "Grande",
+     "rating": 8.1,
+     "google": null,
+     "cats": {
+      "suv_grande": 112.0,
+      "van": 109.0
      }
     },
     {
@@ -6950,44 +6960,8 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv_grande": 113.0,
-      "van": 117.0
-     }
-    },
-    {
-     "name": "Thrifty",
-     "type": "Grande",
-     "rating": 8.1,
-     "google": null,
-     "cats": {
-      "suv_grande": 113.0,
-      "van": 117.0
-     }
-    },
-    {
-     "name": "SIXT",
-     "type": "Grande",
-     "rating": 8.5,
-     "google": {
-      "rating": 4.3,
-      "reviews": 12842,
-      "address": "Rental Car Center, 3900 NW 25th St"
-     },
-     "cats": {
-      "van": 123.0
-     }
-    },
-    {
-     "name": "Ace",
-     "type": "Local",
-     "rating": 6.7,
-     "google": {
-      "rating": 4.0,
-      "reviews": 4693,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "van": 127.0
+      "suv_grande": 112.0,
+      "van": 109.0
      }
     },
     {
@@ -7000,86 +6974,7 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv_grande": 128.0,
-      "van": 139.0
-     }
-    },
-    {
-     "name": "Avis",
-     "type": "Grande",
-     "rating": 7.8,
-     "google": {
-      "rating": 4.1,
-      "reviews": 12635,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "premium": 132.0
-     }
-    },
-    {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "van": 134.0
-     }
-    },
-    {
-     "name": "Drivus",
-     "type": "Local",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "van": 137.0
-     }
-    },
-    {
-     "name": "Hub Rent a Car",
-     "type": "Local",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "van": 141.0
-     }
-    },
-    {
-     "name": "Enterprise",
-     "type": "Grande",
-     "rating": 8.8,
-     "google": {
-      "rating": 4.4,
-      "reviews": 7757,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv_grande": 142.0
-     }
-    },
-    {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
-     "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 50.0,
-       "intermedio": 50.0,
-       "suv": 60.0,
-       "van": 90.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+      "van": 112.0
      }
     },
     {
@@ -7111,7 +7006,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -7132,6 +7027,31 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 50.0,
+       "intermedio": 50.0,
+       "suv": 60.0,
+       "van": 90.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -7142,7 +7062,7 @@
     "suv": 15.0,
     "suv_grande": 39.0,
     "van": 39.0,
-    "premium": 57.0
+    "premium": 58.0
    },
    "categoryWho": {
     "economico": "NextCar",
@@ -7186,48 +7106,23 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
      {
-      "name": "Dollar",
+      "name": "Avis",
       "type": "Grande",
-      "rating": 8.2,
+      "rating": 7.8,
       "google": {
-       "rating": 2.8,
-       "reviews": 1677,
+       "rating": 4.1,
+       "reviews": 12635,
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 69.0,
-       "suv_grande": 107.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Thrifty",
-      "type": "Grande",
-      "rating": 8.1,
-      "google": null,
-      "cats": {
-       "suv": 69.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Hertz",
-      "type": "Grande",
-      "rating": 8.9,
-      "google": {
-       "rating": 3.5,
-       "reviews": 4782,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 69.0,
-       "suv_grande": 75.0,
-       "van": 79.0
+       "suv_grande": 114.0,
+       "van": 80.0,
+       "premium": 59.0
       }
      },
      {
@@ -7240,10 +7135,9 @@
        "address": "Rental Car Center, 3900 NW 25th St"
       },
       "cats": {
-       "suv": 79.0,
-       "suv_grande": 120.0,
-       "van": 70.0,
-       "premium": 99.0
+       "suv_grande": 106.0,
+       "van": 68.0,
+       "premium": 85.0
       }
      },
      {
@@ -7256,25 +7150,46 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 75.0,
        "suv_grande": 75.0,
-       "van": 86.0,
+       "van": 75.0,
        "premium": 79.0
       }
      },
      {
-      "name": "Avis",
+      "name": "Hertz",
       "type": "Grande",
-      "rating": 7.8,
+      "rating": 8.9,
       "google": {
-       "rating": 4.1,
-       "reviews": 12635,
+       "rating": 3.5,
+       "reviews": 4782,
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv_grande": 169.0,
-       "van": 92.0,
-       "premium": 75.0
+       "suv_grande": 75.0,
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Thrifty",
+      "type": "Grande",
+      "rating": 8.1,
+      "google": null,
+      "cats": {
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Dollar",
+      "type": "Grande",
+      "rating": 8.2,
+      "google": {
+       "rating": 2.8,
+       "reviews": 1677,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 107.0,
+       "van": 79.0
       }
      },
      {
@@ -7287,9 +7202,9 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv_grande": 169.0,
-       "van": 92.0,
-       "premium": 114.0
+       "suv_grande": 114.0,
+       "van": 80.0,
+       "premium": 91.0
       }
      },
      {
@@ -7298,27 +7213,67 @@
       "rating": null,
       "google": null,
       "cats": {
-       "van": 104.0
+       "van": 92.0
       }
      }
     ],
     "categoryMin": {
-     "suv": 69.0,
      "suv_grande": 75.0,
-     "van": 70.0,
-     "premium": 75.0
+     "van": 68.0,
+     "premium": 59.0
     },
     "categoryWho": {
-     "suv": "Dollar",
-     "suv_grande": "Hertz",
+     "suv_grande": "Enterprise",
      "van": "SIXT",
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 15.0,
+      "suv_grande": 39.0,
+      "van": 39.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Economy Rent a Car",
+      "suv_grande": "Fox",
+      "van": "Fox",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 90.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 21.08,
+      "grande": 25.75,
+      "suv": 35.09,
+      "van": 87.43,
+      "premium": 67.81,
+      "suv_grande": 58.94
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-03-05",
@@ -7340,7 +7295,7 @@
      },
      "cats": {
       "suv_grande": 68.0,
-      "premium": 57.0
+      "premium": 58.0
      }
     },
     {
@@ -7359,13 +7314,13 @@
      }
     },
     {
-     "name": "Global Rent A Car",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "van": 86.0,
-      "premium": 63.0
+      "intermedio": 27.0,
+      "van": 59.0
      }
     },
     {
@@ -7412,20 +7367,6 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
-     }
-    },
-    {
      "name": "FlexWays",
      "type": "Local",
      "rating": 6.8,
@@ -7442,13 +7383,27 @@
      }
     },
     {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 32.0,
+      "compacto": 33.0,
+      "intermedio": 33.0,
+      "grande": 35.0,
+      "suv": 29.0,
+      "premium": 68.0
+     }
+    },
+    {
      "name": "Easirent",
      "type": "Local",
      "rating": 5.6,
      "google": null,
      "cats": {
       "economico": 31.0,
-      "compacto": 33.0,
+      "compacto": 36.0,
       "grande": 33.0,
       "suv": 29.0,
       "premium": 64.0
@@ -7460,25 +7415,12 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 33.0,
+      "economico": 32.0,
       "compacto": 33.0,
       "intermedio": 36.0,
       "grande": 53.0,
-      "suv": 54.0,
-      "van": 72.0
-     }
-    },
-    {
-     "name": "Surprice",
-     "type": "Local",
-     "rating": 5.4,
-     "google": null,
-     "cats": {
-      "economico": 35.0,
-      "compacto": 38.0,
-      "intermedio": 41.0,
-      "grande": 54.0,
-      "suv": 53.0
+      "suv": 53.0,
+      "van": 71.0
      }
     },
     {
@@ -7495,7 +7437,20 @@
       "compacto": 54.0,
       "suv": 57.0,
       "suv_grande": 62.0,
-      "van": 35.0
+      "van": 34.0
+     }
+    },
+    {
+     "name": "Surprice",
+     "type": "Local",
+     "rating": 5.4,
+     "google": null,
+     "cats": {
+      "economico": 35.0,
+      "compacto": 38.0,
+      "intermedio": 41.0,
+      "grande": 54.0,
+      "suv": 53.0
      }
     },
     {
@@ -7508,7 +7463,7 @@
       "intermedio": 54.0,
       "suv": 59.0,
       "suv_grande": 65.0,
-      "van": 37.0
+      "van": 36.0
      }
     },
     {
@@ -7517,10 +7472,9 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 43.0,
+      "economico": 46.0,
       "compacto": 43.0,
-      "intermedio": 43.0,
-      "grande": 52.0,
+      "intermedio": 46.0,
       "suv": 77.0
      }
     },
@@ -7534,10 +7488,10 @@
       "address": ""
      },
      "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
       "suv": 52.0
      },
      "direct": {
@@ -7555,31 +7509,15 @@
      }
     },
     {
-     "name": "Zezgo",
-     "type": "Local",
-     "rating": 6.3,
-     "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
-     },
-     "cats": {
-      "compacto": 45.0,
-      "intermedio": 47.0,
-      "suv": 65.0,
-      "van": 92.0
-     }
-    },
-    {
      "name": "Street Rent a Car",
      "type": "Local",
      "rating": 7.1,
      "google": null,
      "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
      },
@@ -7597,6 +7535,22 @@
       "incl": {
        "seguro": true
       }
+     }
+    },
+    {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "compacto": 45.0,
+      "intermedio": 47.0,
+      "suv": 65.0,
+      "van": 91.0
      }
     },
     {
@@ -7634,54 +7588,6 @@
      }
     },
     {
-     "name": "Dollar",
-     "type": "Grande",
-     "rating": 8.2,
-     "google": {
-      "rating": 2.8,
-      "reviews": 1677,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 71.0,
-      "suv_grande": 90.0,
-      "van": 88.0
-     }
-    },
-    {
-     "name": "Thrifty",
-     "type": "Grande",
-     "rating": 8.1,
-     "google": null,
-     "cats": {
-      "suv": 71.0,
-      "suv_grande": 90.0,
-      "van": 88.0
-     }
-    },
-    {
-     "name": "SIXT",
-     "type": "Grande",
-     "rating": 8.5,
-     "google": {
-      "rating": 4.3,
-      "reviews": 12842,
-      "address": "Rental Car Center, 3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 81.0
-     }
-    },
-    {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv": 90.0
-     }
-    },
-    {
      "name": "Hertz",
      "type": "Grande",
      "rating": 8.9,
@@ -7691,8 +7597,9 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 90.0,
-      "van": 98.0
+      "suv": 74.0,
+      "suv_grande": 80.0,
+      "van": 85.0
      }
     },
     {
@@ -7705,50 +7612,58 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 90.0
+      "suv": 78.0,
+      "van": 88.0
      }
     },
     {
-     "name": "America Car Rental",
-     "type": "Local",
-     "rating": null,
+     "name": "Thrifty",
+     "type": "Grande",
+     "rating": 8.1,
      "google": null,
      "cats": {
-      "suv": 95.0
+      "suv": 82.0,
+      "suv_grande": 89.0,
+      "van": 85.0,
+      "premium": 87.0
      }
     },
     {
-     "name": "Priceless",
-     "type": "Local",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv": 96.0
-     }
-    },
-    {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
+     "name": "Dollar",
+     "type": "Grande",
+     "rating": 8.2,
      "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
+      "rating": 2.8,
+      "reviews": 1677,
+      "address": "3900 NW 25th St"
      },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 60.0,
-       "intermedio": 60.0,
-       "suv": 75.0,
-       "van": 110.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+     "cats": {
+      "suv": 82.0,
+      "suv_grande": 89.0,
+      "van": 85.0,
+      "premium": 87.0
+     }
+    },
+    {
+     "name": "SIXT",
+     "type": "Grande",
+     "rating": 8.5,
+     "google": {
+      "rating": 4.3,
+      "reviews": 12842,
+      "address": "Rental Car Center, 3900 NW 25th St"
+     },
+     "cats": {
+      "suv": 83.0
+     }
+    },
+    {
+     "name": "Payless",
+     "type": "Grande",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "suv": 89.0
      }
     },
     {
@@ -7780,7 +7695,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -7801,6 +7716,31 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 60.0,
+       "intermedio": 60.0,
+       "suv": 75.0,
+       "van": 110.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -7810,8 +7750,8 @@
     "grande": 19.0,
     "suv": 25.0,
     "suv_grande": 49.0,
-    "van": 35.0,
-    "premium": 57.0
+    "van": 34.0,
+    "premium": 58.0
    },
    "categoryWho": {
     "economico": "NextCar",
@@ -7855,19 +7795,39 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
      {
-      "name": "Thrifty",
+      "name": "SIXT",
       "type": "Grande",
-      "rating": 8.1,
-      "google": null,
+      "rating": 8.5,
+      "google": {
+       "rating": 4.3,
+       "reviews": 12842,
+       "address": "Rental Car Center, 3900 NW 25th St"
+      },
       "cats": {
-       "economico": 54.0,
        "compacto": 54.0,
-       "suv": 60.0,
+       "suv": 56.0,
+       "suv_grande": 106.0,
+       "van": 78.0,
+       "premium": 83.0
+      }
+     },
+     {
+      "name": "Hertz",
+      "type": "Grande",
+      "rating": 8.9,
+      "google": {
+       "rating": 3.5,
+       "reviews": 4782,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv": 57.0,
+       "suv_grande": 75.0,
        "van": 79.0
       }
      },
@@ -7881,44 +7841,19 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
        "suv": 60.0,
        "suv_grande": 107.0,
        "van": 79.0
       }
      },
      {
-      "name": "Hertz",
+      "name": "Thrifty",
       "type": "Grande",
-      "rating": 8.9,
-      "google": {
-       "rating": 3.5,
-       "reviews": 4782,
-       "address": "3900 NW 25th St"
-      },
+      "rating": 8.1,
+      "google": null,
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 57.0,
-       "suv_grande": 75.0,
+       "suv": 60.0,
        "van": 79.0
-      }
-     },
-     {
-      "name": "SIXT",
-      "type": "Grande",
-      "rating": 8.5,
-      "google": {
-       "rating": 4.3,
-       "reviews": 12842,
-       "address": "Rental Car Center, 3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 62.0,
-       "suv_grande": 117.0,
-       "van": 80.0,
-       "premium": 84.0
       }
      },
      {
@@ -7932,7 +7867,8 @@
       },
       "cats": {
        "suv": 70.0,
-       "van": 92.0,
+       "suv_grande": 120.0,
+       "van": 93.0,
        "premium": 62.0
       }
      },
@@ -7946,10 +7882,10 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 67.0,
-       "suv_grande": 76.0,
-       "van": 89.0,
-       "premium": 80.0
+       "suv": 69.0,
+       "suv_grande": 113.0,
+       "van": 87.0,
+       "premium": 79.0
       }
      },
      {
@@ -7963,7 +7899,8 @@
       },
       "cats": {
        "suv": 70.0,
-       "van": 92.0,
+       "suv_grande": 123.0,
+       "van": 93.0,
        "premium": 87.0
       }
      },
@@ -7974,31 +7911,71 @@
       "google": null,
       "cats": {
        "suv": 82.0,
-       "van": 104.0
+       "van": 106.0
       }
      }
     ],
     "categoryMin": {
-     "economico": 54.0,
      "compacto": 54.0,
-     "suv": 57.0,
+     "suv": 56.0,
      "suv_grande": 75.0,
-     "van": 79.0,
+     "van": 78.0,
      "premium": 62.0
     },
     "categoryWho": {
-     "economico": "Thrifty",
-     "compacto": "Thrifty",
-     "suv": "Hertz",
+     "compacto": "SIXT",
+     "suv": "SIXT",
      "suv_grande": "Hertz",
-     "van": "Thrifty",
+     "van": "SIXT",
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 25.0,
+      "suv_grande": 49.0,
+      "van": 35.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Economy Rent a Car",
+      "suv_grande": "Economy Rent a Car",
+      "van": "Fox",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 110.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 11.73,
+      "grande": 16.4,
+      "suv": 21.08,
+      "van": 35.09,
+      "premium": 49.12,
+      "suv_grande": 39.77
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-03-18",
@@ -8020,7 +7997,7 @@
      },
      "cats": {
       "suv_grande": 68.0,
-      "premium": 57.0
+      "premium": 58.0
      }
     },
     {
@@ -8034,18 +8011,18 @@
      },
      "cats": {
       "suv_grande": 64.0,
-      "van": 87.0,
+      "van": 86.0,
       "premium": 63.0
      }
     },
     {
-     "name": "Global Rent A Car",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "van": 86.0,
-      "premium": 63.0
+      "intermedio": 27.0,
+      "van": 59.0
      }
     },
     {
@@ -8092,20 +8069,6 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
-     }
-    },
-    {
      "name": "FlexWays",
      "type": "Local",
      "rating": 6.8,
@@ -8143,8 +8106,7 @@
       "economico": 36.0,
       "compacto": 37.0,
       "intermedio": 41.0,
-      "suv": 69.0,
-      "van": 84.0
+      "van": 83.0
      }
     },
     {
@@ -8153,10 +8115,11 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 43.0,
+      "economico": 46.0,
       "compacto": 43.0,
-      "intermedio": 43.0,
-      "grande": 52.0
+      "intermedio": 46.0,
+      "van": 103.0,
+      "premium": 107.0
      }
     },
     {
@@ -8169,10 +8132,10 @@
       "address": ""
      },
      "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
       "suv": 52.0
      },
      "direct": {
@@ -8196,24 +8159,10 @@
      "google": null,
      "cats": {
       "economico": 45.0,
-      "compacto": 46.0,
+      "compacto": 54.0,
       "grande": 54.0,
       "suv": 45.0,
       "premium": 65.0
-     }
-    },
-    {
-     "name": "Zezgo",
-     "type": "Local",
-     "rating": 6.3,
-     "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
-     },
-     "cats": {
-      "compacto": 45.0,
-      "intermedio": 47.0
      }
     },
     {
@@ -8222,10 +8171,10 @@
      "rating": 7.1,
      "google": null,
      "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
      },
@@ -8243,6 +8192,48 @@
       "incl": {
        "seguro": true
       }
+     }
+    },
+    {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "compacto": 45.0,
+      "intermedio": 47.0,
+      "van": 91.0
+     }
+    },
+    {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 47.0,
+      "compacto": 46.0,
+      "intermedio": 46.0,
+      "suv": 46.0,
+      "premium": 70.0
+     }
+    },
+    {
+     "name": "Fox",
+     "type": "Local",
+     "rating": 7.6,
+     "google": {
+      "rating": 2.9,
+      "reviews": 6455,
+      "address": "3275 NW 24th Street Rd"
+     },
+     "cats": {
+      "suv_grande": 95.0,
+      "van": 51.0
      }
     },
     {
@@ -8265,45 +8256,8 @@
      "cats": {
       "compacto": 54.0,
       "intermedio": 54.0,
-      "suv": 69.0,
-      "van": 57.0
-     }
-    },
-    {
-     "name": "Fox",
-     "type": "Local",
-     "rating": 7.6,
-     "google": {
-      "rating": 2.9,
-      "reviews": 6455,
-      "address": "3275 NW 24th Street Rd"
-     },
-     "cats": {
-      "van": 54.0
-     }
-    },
-    {
-     "name": "Hertz",
-     "type": "Grande",
-     "rating": 8.9,
-     "google": {
-      "rating": 3.5,
-      "reviews": 4782,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 75.0,
-      "suv_grande": 81.0
-     }
-    },
-    {
-     "name": "Thrifty",
-     "type": "Grande",
-     "rating": 8.1,
-     "google": null,
-     "cats": {
-      "suv": 83.0,
-      "van": 84.0
+      "suv_grande": 100.0,
+      "van": 53.0
      }
     },
     {
@@ -8316,34 +8270,92 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 83.0,
-      "suv_grande": 90.0,
-      "van": 85.0
+      "suv_grande": 78.0,
+      "van": 88.0,
+      "premium": 98.0
      }
     },
     {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
+     "name": "Thrifty",
+     "type": "Grande",
+     "rating": 8.1,
+     "google": null,
+     "cats": {
+      "suv_grande": 78.0,
+      "van": 88.0,
+      "premium": 88.0
+     }
+    },
+    {
+     "name": "Hertz",
+     "type": "Grande",
+     "rating": 8.9,
      "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
+      "rating": 3.5,
+      "reviews": 4782,
+      "address": "3900 NW 25th St"
      },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 60.0,
-       "intermedio": 60.0,
-       "suv": 75.0,
-       "van": 110.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+     "cats": {
+      "suv_grande": 83.0,
+      "van": 101.0,
+      "premium": 109.0
+     }
+    },
+    {
+     "name": "SIXT",
+     "type": "Grande",
+     "rating": 8.5,
+     "google": {
+      "rating": 4.3,
+      "reviews": 12842,
+      "address": "Rental Car Center, 3900 NW 25th St"
+     },
+     "cats": {
+      "van": 94.0
+     }
+    },
+    {
+     "name": "Zoom Rent A Car",
+     "type": "Local",
+     "rating": 6.3,
+     "google": null,
+     "cats": {
+      "economico": 98.0
+     }
+    },
+    {
+     "name": "Budget",
+     "type": "Grande",
+     "rating": 7.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 739,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "van": 102.0
+     }
+    },
+    {
+     "name": "Payless",
+     "type": "Grande",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "van": 102.0
+     }
+    },
+    {
+     "name": "Avis",
+     "type": "Grande",
+     "rating": 7.8,
+     "google": {
+      "rating": 4.1,
+      "reviews": 12635,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "premium": 107.0
      }
     },
     {
@@ -8375,7 +8387,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -8396,6 +8408,31 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 60.0,
+       "intermedio": 60.0,
+       "suv": 75.0,
+       "van": 110.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -8406,7 +8443,7 @@
     "suv": 25.0,
     "suv_grande": 49.0,
     "van": 46.0,
-    "premium": 57.0
+    "premium": 58.0
    },
    "categoryWho": {
     "economico": "NextCar",
@@ -8450,7 +8487,7 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -8464,13 +8501,12 @@
        "address": "Rental Car Center, 3900 NW 25th St"
       },
       "cats": {
-       "compacto": 51.0,
-       "intermedio": 52.0,
-       "grande": 52.0,
-       "suv": 67.0,
+       "compacto": 50.0,
+       "intermedio": 51.0,
+       "grande": 51.0,
        "suv_grande": 103.0,
        "van": 65.0,
-       "premium": 78.0
+       "premium": 77.0
       }
      },
      {
@@ -8484,10 +8520,38 @@
       },
       "cats": {
        "compacto": 52.0,
-       "suv": 80.0,
        "suv_grande": 92.0,
        "van": 92.0,
        "premium": 58.0
+      }
+     },
+     {
+      "name": "Enterprise",
+      "type": "Grande",
+      "rating": 8.8,
+      "google": {
+       "rating": 4.4,
+       "reviews": 7757,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 74.0,
+       "van": 97.0,
+       "premium": 78.0
+      }
+     },
+     {
+      "name": "Hertz",
+      "type": "Grande",
+      "rating": 8.9,
+      "google": {
+       "rating": 3.5,
+       "reviews": 4782,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 75.0,
+       "van": 79.0
       }
      },
      {
@@ -8496,9 +8560,6 @@
       "rating": 8.1,
       "google": null,
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
        "van": 79.0
       }
      },
@@ -8512,44 +8573,8 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
        "suv_grande": 107.0,
        "van": 79.0
-      }
-     },
-     {
-      "name": "Hertz",
-      "type": "Grande",
-      "rating": 8.9,
-      "google": {
-       "rating": 3.5,
-       "reviews": 4782,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
-       "suv_grande": 75.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Enterprise",
-      "type": "Grande",
-      "rating": 8.8,
-      "google": {
-       "rating": 4.4,
-       "reviews": 7757,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 74.0,
-       "suv_grande": 74.0,
-       "van": 97.0,
-       "premium": 76.0
       }
      },
      {
@@ -8562,7 +8587,6 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 80.0,
        "suv_grande": 92.0,
        "van": 92.0,
        "premium": 82.0
@@ -8579,30 +8603,68 @@
      }
     ],
     "categoryMin": {
-     "economico": 54.0,
-     "compacto": 51.0,
-     "intermedio": 52.0,
-     "grande": 52.0,
-     "suv": 67.0,
+     "compacto": 50.0,
+     "intermedio": 51.0,
+     "grande": 51.0,
      "suv_grande": 74.0,
      "van": 65.0,
      "premium": 58.0
     },
     "categoryWho": {
-     "economico": "Thrifty",
      "compacto": "SIXT",
      "intermedio": "SIXT",
      "grande": "SIXT",
-     "suv": "SIXT",
      "suv_grande": "Enterprise",
      "van": "SIXT",
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 25.0,
+      "suv_grande": 49.0,
+      "van": 46.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Economy Rent a Car",
+      "suv_grande": "Economy Rent a Car",
+      "van": "NextCar",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 110.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 11.73,
+      "grande": 16.4,
+      "suv": 21.08,
+      "suv_grande": 35.09,
+      "van": 35.09,
+      "premium": 49.12
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-04-05",
@@ -8623,8 +8685,8 @@
       "address": "4111 NW 27th St"
      },
      "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
+      "suv_grande": 59.0,
+      "premium": 58.0
      }
     },
     {
@@ -8643,14 +8705,13 @@
      }
     },
     {
-     "name": "Global Rent A Car",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 63.0
+      "intermedio": 27.0,
+      "van": 59.0
      }
     },
     {
@@ -8697,20 +8758,6 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
-     }
-    },
-    {
      "name": "FlexWays",
      "type": "Local",
      "rating": 6.8,
@@ -8733,10 +8780,24 @@
      "google": null,
      "cats": {
       "economico": 31.0,
-      "compacto": 33.0,
+      "compacto": 37.0,
       "grande": 34.0,
       "suv": 34.0,
       "premium": 71.0
+     }
+    },
+    {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 32.0,
+      "compacto": 33.0,
+      "intermedio": 33.0,
+      "grande": 35.0,
+      "suv": 35.0,
+      "premium": 76.0
      }
     },
     {
@@ -8747,9 +8808,7 @@
      "cats": {
       "economico": 36.0,
       "compacto": 37.0,
-      "intermedio": 41.0,
-      "suv": 69.0,
-      "van": 84.0
+      "intermedio": 41.0
      }
     },
     {
@@ -8760,10 +8819,7 @@
      "cats": {
       "economico": 37.0,
       "compacto": 40.0,
-      "intermedio": 42.0,
-      "suv": 71.0,
-      "suv_grande": 136.0,
-      "premium": 120.0
+      "intermedio": 42.0
      }
     },
     {
@@ -8781,7 +8837,7 @@
       "intermedio": 41.0,
       "grande": 43.0,
       "suv": 43.0,
-      "suv_grande": 54.0,
+      "suv_grande": 47.0,
       "van": 47.0
      }
     },
@@ -8796,7 +8852,7 @@
       "intermedio": 43.0,
       "grande": 44.0,
       "suv": 45.0,
-      "suv_grande": 56.0,
+      "suv_grande": 49.0,
       "van": 49.0
      }
     },
@@ -8806,12 +8862,9 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 43.0,
+      "economico": 46.0,
       "compacto": 43.0,
-      "intermedio": 43.0,
-      "grande": 52.0,
-      "van": 103.0,
-      "premium": 107.0
+      "intermedio": 46.0
      }
     },
     {
@@ -8824,10 +8877,10 @@
       "address": ""
      },
      "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
       "suv": 52.0
      },
      "direct": {
@@ -8845,31 +8898,15 @@
      }
     },
     {
-     "name": "Zezgo",
-     "type": "Local",
-     "rating": 6.3,
-     "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
-     },
-     "cats": {
-      "compacto": 45.0,
-      "intermedio": 47.0,
-      "suv_grande": 111.0,
-      "van": 92.0
-     }
-    },
-    {
      "name": "Street Rent a Car",
      "type": "Local",
      "rating": 7.1,
      "google": null,
      "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
      },
@@ -8890,6 +8927,20 @@
      }
     },
     {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "compacto": 45.0,
+      "intermedio": 47.0
+     }
+    },
+    {
      "name": "RightCars",
      "type": "Local",
      "rating": 5.2,
@@ -8902,30 +8953,13 @@
      }
     },
     {
-     "name": "SIXT",
-     "type": "Grande",
-     "rating": 8.5,
-     "google": {
-      "rating": 4.3,
-      "reviews": 12842,
-      "address": "Rental Car Center, 3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 81.0,
-      "suv_grande": 104.0,
-      "van": 74.0,
-      "premium": 88.0
-     }
-    },
-    {
      "name": "Thrifty",
      "type": "Grande",
      "rating": 8.1,
      "google": null,
      "cats": {
-      "suv": 76.0,
-      "suv_grande": 82.0,
-      "van": 79.0
+      "suv_grande": 66.0,
+      "van": 61.0
      }
     },
     {
@@ -8938,35 +8972,8 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 76.0,
-      "suv_grande": 82.0,
-      "van": 79.0
-     }
-    },
-    {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv": 77.0,
-      "van": 80.0
-     }
-    },
-    {
-     "name": "Budget",
-     "type": "Grande",
-     "rating": 7.4,
-     "google": {
-      "rating": 3.3,
-      "reviews": 739,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 77.0,
-      "suv_grande": 96.0,
-      "van": 82.0,
-      "premium": 85.0
+      "suv_grande": 66.0,
+      "van": 61.0
      }
     },
     {
@@ -8979,119 +8986,42 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 78.0,
-      "suv_grande": 85.0,
-      "van": 83.0
+      "suv_grande": 65.0
      }
     },
     {
-     "name": "Alamo",
+     "name": "SIXT",
      "type": "Grande",
-     "rating": 9.4,
+     "rating": 8.5,
      "google": {
       "rating": 4.3,
-      "reviews": 10059,
-      "address": "3900 NW 25th St"
+      "reviews": 12842,
+      "address": "Rental Car Center, 3900 NW 25th St"
      },
      "cats": {
-      "suv": 136.0,
-      "suv_grande": 101.0,
-      "van": 82.0,
-      "premium": 90.0
+      "van": 72.0
      }
     },
     {
-     "name": "Avis",
+     "name": "Payless",
      "type": "Grande",
-     "rating": 7.8,
-     "google": {
-      "rating": 4.1,
-      "reviews": 12635,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv_grande": 124.0,
-      "van": 114.0,
-      "premium": 88.0
-     }
-    },
-    {
-     "name": "Enterprise",
-     "type": "Grande",
-     "rating": 8.8,
-     "google": {
-      "rating": 4.4,
-      "reviews": 7757,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 140.0,
-      "suv_grande": 91.0,
-      "van": 92.0,
-      "premium": 92.0
-     }
-    },
-    {
-     "name": "Zoom Rent A Car",
-     "type": "Local",
-     "rating": 6.3,
+     "rating": null,
      "google": null,
      "cats": {
-      "economico": 107.0
+      "van": 75.0
      }
     },
     {
-     "name": "National",
+     "name": "Budget",
      "type": "Grande",
-     "rating": 8.7,
+     "rating": 7.4,
      "google": {
-      "rating": 4.5,
-      "reviews": 2373,
+      "rating": 3.3,
+      "reviews": 739,
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv_grande": 116.0,
-      "van": 142.0,
-      "premium": 110.0
-     }
-    },
-    {
-     "name": "Ace",
-     "type": "Local",
-     "rating": 6.7,
-     "google": {
-      "rating": 4.0,
-      "reviews": 4693,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv_grande": 142.0,
-      "van": 124.0
-     }
-    },
-    {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
-     "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 45.0,
-       "intermedio": 45.0,
-       "suv": 55.0,
-       "van": 75.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+      "van": 82.0
      }
     },
     {
@@ -9123,7 +9053,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -9144,6 +9074,31 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -9152,9 +9107,9 @@
     "intermedio": 15.0,
     "grande": 19.0,
     "suv": 15.0,
-    "suv_grande": 49.0,
+    "suv_grande": 47.0,
     "van": 46.0,
-    "premium": 57.0
+    "premium": 58.0
    },
    "categoryWho": {
     "economico": "NextCar",
@@ -9162,7 +9117,7 @@
     "intermedio": "York Car Rental",
     "grande": "NextCar",
     "suv": "Economy Rent a Car",
-    "suv_grande": "Economy Rent a Car",
+    "suv_grande": "Fox",
     "van": "NextCar",
     "premium": "Green Motion"
    },
@@ -9198,7 +9153,7 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -9218,30 +9173,6 @@
       }
      },
      {
-      "name": "Dollar",
-      "type": "Grande",
-      "rating": 8.2,
-      "google": {
-       "rating": 2.8,
-       "reviews": 1677,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 69.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Thrifty",
-      "type": "Grande",
-      "rating": 8.1,
-      "google": null,
-      "cats": {
-       "suv": 69.0,
-       "van": 79.0
-      }
-     },
-     {
       "name": "Hertz",
       "type": "Grande",
       "rating": 8.9,
@@ -9251,8 +9182,44 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 69.0,
        "suv_grande": 75.0,
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Enterprise",
+      "type": "Grande",
+      "rating": 8.8,
+      "google": {
+       "rating": 4.4,
+       "reviews": 7757,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 76.0,
+       "van": 91.0,
+       "premium": 80.0
+      }
+     },
+     {
+      "name": "Thrifty",
+      "type": "Grande",
+      "rating": 8.1,
+      "google": null,
+      "cats": {
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Dollar",
+      "type": "Grande",
+      "rating": 8.2,
+      "google": {
+       "rating": 2.8,
+       "reviews": 1677,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
        "van": 79.0
       }
      },
@@ -9266,26 +9233,9 @@
        "address": "Rental Car Center, 3900 NW 25th St"
       },
       "cats": {
-       "suv": 71.0,
        "suv_grande": 94.0,
        "van": 82.0,
        "premium": 84.0
-      }
-     },
-     {
-      "name": "Enterprise",
-      "type": "Grande",
-      "rating": 8.8,
-      "google": {
-       "rating": 4.4,
-       "reviews": 7757,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 79.0,
-       "suv_grande": 79.0,
-       "van": 91.0,
-       "premium": 80.0
       }
      },
      {
@@ -9298,7 +9248,6 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 80.0,
        "suv_grande": 114.0,
        "van": 92.0,
        "premium": 87.0
@@ -9315,22 +9264,62 @@
      }
     ],
     "categoryMin": {
-     "suv": 69.0,
      "suv_grande": 75.0,
      "van": 79.0,
      "premium": 62.0
     },
     "categoryWho": {
-     "suv": "Dollar",
      "suv_grande": "Hertz",
-     "van": "Dollar",
+     "van": "Hertz",
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 15.0,
+      "suv_grande": 49.0,
+      "van": 46.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Economy Rent a Car",
+      "suv_grande": "Economy Rent a Car",
+      "van": "NextCar",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 75.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 12.67,
+      "grande": 17.71,
+      "suv": 22.77,
+      "suv_grande": 37.9,
+      "van": 37.9,
+      "premium": 53.05
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-04-18",
@@ -9351,8 +9340,8 @@
       "address": "4111 NW 27th St"
      },
      "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
+      "suv_grande": 59.0,
+      "premium": 58.0
      }
     },
     {
@@ -9371,14 +9360,13 @@
      }
     },
     {
-     "name": "Global Rent A Car",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 63.0
+      "intermedio": 27.0,
+      "van": 59.0
      }
     },
     {
@@ -9414,20 +9402,6 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
-     }
-    },
-    {
      "name": "FlexWays",
      "type": "Local",
      "rating": 6.8,
@@ -9449,12 +9423,12 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 33.0,
+      "economico": 32.0,
       "compacto": 33.0,
       "intermedio": 36.0,
       "grande": 53.0,
-      "suv": 54.0,
-      "van": 72.0
+      "suv": 53.0,
+      "van": 71.0
      }
     },
     {
@@ -9465,8 +9439,7 @@
      "cats": {
       "economico": 37.0,
       "compacto": 40.0,
-      "intermedio": 42.0,
-      "suv": 71.0
+      "intermedio": 42.0
      }
     },
     {
@@ -9509,28 +9482,9 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 43.0,
+      "economico": 46.0,
       "compacto": 43.0,
-      "intermedio": 43.0,
-      "grande": 52.0
-     }
-    },
-    {
-     "name": "Ace",
-     "type": "Local",
-     "rating": 6.7,
-     "google": {
-      "rating": 4.0,
-      "reviews": 4693,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "economico": 44.0,
-      "compacto": 45.0,
-      "intermedio": 46.0,
-      "grande": 48.0,
-      "suv": 48.0,
-      "van": 56.0
+      "intermedio": 46.0
      }
     },
     {
@@ -9543,10 +9497,10 @@
       "address": ""
      },
      "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
       "suv": 52.0
      },
      "direct": {
@@ -9564,17 +9518,22 @@
      }
     },
     {
-     "name": "Zezgo",
+     "name": "Ace",
      "type": "Local",
-     "rating": 6.3,
+     "rating": 6.7,
      "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
+      "rating": 4.0,
+      "reviews": 4693,
+      "address": "3900 NW 25th St"
      },
      "cats": {
+      "economico": 44.0,
       "compacto": 45.0,
-      "intermedio": 47.0
+      "intermedio": 46.0,
+      "grande": 48.0,
+      "suv": 48.0,
+      "suv_grande": 79.0,
+      "van": 56.0
      }
     },
     {
@@ -9583,10 +9542,10 @@
      "rating": 7.1,
      "google": null,
      "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
      },
@@ -9604,6 +9563,20 @@
       "incl": {
        "seguro": true
       }
+     }
+    },
+    {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "compacto": 45.0,
+      "intermedio": 47.0
      }
     },
     {
@@ -9628,6 +9601,15 @@
      }
     },
     {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 61.0
+     }
+    },
+    {
      "name": "Hertz",
      "type": "Grande",
      "rating": 8.9,
@@ -9637,8 +9619,8 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 59.0,
-      "suv_grande": 65.0
+      "suv_grande": 65.0,
+      "premium": 62.0
      }
     },
     {
@@ -9647,9 +9629,9 @@
      "rating": 8.1,
      "google": null,
      "cats": {
-      "suv": 60.0,
-      "suv_grande": 65.0,
-      "van": 62.0
+      "suv_grande": 66.0,
+      "van": 62.0,
+      "premium": 62.0
      }
     },
     {
@@ -9662,9 +9644,9 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 60.0,
-      "suv_grande": 65.0,
-      "van": 62.0
+      "suv_grande": 66.0,
+      "van": 62.0,
+      "premium": 62.0
      }
     },
     {
@@ -9673,7 +9655,6 @@
      "rating": null,
      "google": null,
      "cats": {
-      "suv": 71.0,
       "van": 72.0
      }
     },
@@ -9687,32 +9668,33 @@
       "address": "Rental Car Center, 3900 NW 25th St"
      },
      "cats": {
-      "van": 73.0
+      "van": 74.0
      }
     },
     {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
+     "name": "Budget",
+     "type": "Grande",
+     "rating": 7.4,
      "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
+      "rating": 3.3,
+      "reviews": 739,
+      "address": "3900 NW 25th St"
      },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 45.0,
-       "intermedio": 45.0,
-       "suv": 55.0,
-       "van": 75.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+     "cats": {
+      "van": 82.0
+     }
+    },
+    {
+     "name": "Alamo",
+     "type": "Grande",
+     "rating": 9.4,
+     "google": {
+      "rating": 4.3,
+      "reviews": 10059,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "van": 82.0
      }
     },
     {
@@ -9744,7 +9726,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -9765,6 +9747,31 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -9772,17 +9779,17 @@
     "compacto": 15.0,
     "intermedio": 15.0,
     "grande": 19.0,
-    "suv": 29.0,
+    "suv": 30.0,
     "suv_grande": 54.0,
     "van": 46.0,
-    "premium": 57.0
+    "premium": 58.0
    },
    "categoryWho": {
     "economico": "NextCar",
     "compacto": "NextCar",
     "intermedio": "York Car Rental",
     "grande": "NextCar",
-    "suv": "Mex Rent A Car",
+    "suv": "York Car Rental",
     "suv_grande": "Fox",
     "van": "NextCar",
     "premium": "Green Motion"
@@ -9819,7 +9826,7 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -9833,50 +9840,9 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 80.0,
        "suv_grande": 96.0,
        "van": 92.0,
        "premium": 62.0
-      }
-     },
-     {
-      "name": "SIXT",
-      "type": "Grande",
-      "rating": 8.5,
-      "google": {
-       "rating": 4.3,
-       "reviews": 12842,
-       "address": "Rental Car Center, 3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 69.0,
-       "suv_grande": 91.0,
-       "van": 78.0,
-       "premium": 85.0
-      }
-     },
-     {
-      "name": "Dollar",
-      "type": "Grande",
-      "rating": 8.2,
-      "google": {
-       "rating": 2.8,
-       "reviews": 1677,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 69.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Thrifty",
-      "type": "Grande",
-      "rating": 8.1,
-      "google": null,
-      "cats": {
-       "suv": 69.0,
-       "van": 79.0
       }
      },
      {
@@ -9889,7 +9855,6 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 69.0,
        "suv_grande": 75.0,
        "van": 79.0
       }
@@ -9904,10 +9869,46 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 76.0,
        "suv_grande": 76.0,
        "van": 87.0,
        "premium": 80.0
+      }
+     },
+     {
+      "name": "SIXT",
+      "type": "Grande",
+      "rating": 8.5,
+      "google": {
+       "rating": 4.3,
+       "reviews": 12842,
+       "address": "Rental Car Center, 3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 91.0,
+       "van": 78.0,
+       "premium": 85.0
+      }
+     },
+     {
+      "name": "Thrifty",
+      "type": "Grande",
+      "rating": 8.1,
+      "google": null,
+      "cats": {
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Dollar",
+      "type": "Grande",
+      "rating": 8.2,
+      "google": {
+       "rating": 2.8,
+       "reviews": 1677,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "van": 79.0
       }
      },
      {
@@ -9920,7 +9921,6 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 80.0,
        "suv_grande": 96.0,
        "van": 92.0,
        "premium": 87.0
@@ -9937,22 +9937,62 @@
      }
     ],
     "categoryMin": {
-     "suv": 69.0,
      "suv_grande": 75.0,
      "van": 78.0,
      "premium": 62.0
     },
     "categoryWho": {
-     "suv": "SIXT",
      "suv_grande": "Hertz",
      "van": "SIXT",
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 29.0,
+      "suv_grande": 54.0,
+      "van": 46.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Mex Rent A Car",
+      "suv_grande": "Fox",
+      "van": "NextCar",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 75.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 11.73,
+      "grande": 16.4,
+      "suv": 21.08,
+      "suv_grande": 35.09,
+      "van": 35.09,
+      "premium": 49.12
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-05-05",
@@ -9973,8 +10013,8 @@
       "address": "4111 NW 27th St"
      },
      "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
+      "suv_grande": 59.0,
+      "premium": 58.0
      }
     },
     {
@@ -9988,19 +10028,18 @@
      },
      "cats": {
       "suv_grande": 64.0,
-      "van": 74.0,
+      "van": 73.0,
       "premium": 63.0
      }
     },
     {
-     "name": "Global Rent A Car",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 63.0
+      "intermedio": 27.0,
+      "van": 59.0
      }
     },
     {
@@ -10033,20 +10072,6 @@
       "suv": 41.0,
       "suv_grande": 57.0,
       "van": 46.0
-     }
-    },
-    {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
      }
     },
     {
@@ -10089,12 +10114,12 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 33.0,
+      "economico": 32.0,
       "compacto": 33.0,
       "intermedio": 36.0,
       "grande": 53.0,
-      "suv": 54.0,
-      "van": 72.0
+      "suv": 53.0,
+      "van": 71.0
      }
     },
     {
@@ -10105,8 +10130,7 @@
      "cats": {
       "economico": 37.0,
       "compacto": 40.0,
-      "intermedio": 42.0,
-      "suv": 71.0
+      "intermedio": 42.0
      }
     },
     {
@@ -10115,10 +10139,9 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 43.0,
+      "economico": 46.0,
       "compacto": 43.0,
-      "intermedio": 43.0,
-      "grande": 52.0
+      "intermedio": 46.0
      }
     },
     {
@@ -10131,10 +10154,10 @@
       "address": ""
      },
      "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
       "suv": 52.0
      },
      "direct": {
@@ -10149,6 +10172,35 @@
       "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
       "centro": "",
       "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
+      "suv": 54.0,
+      "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -10181,35 +10233,6 @@
      }
     },
     {
-     "name": "Street Rent a Car",
-     "type": "Local",
-     "rating": 7.1,
-     "google": null,
-     "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
-      "suv": 54.0,
-      "suv_grande": 71.0
-     },
-     "direct": {
-      "cats": {
-       "economico": 46.0,
-       "compacto": 46.0,
-       "intermedio": 46.0,
-       "grande": 55.0,
-       "suv": 60.0,
-       "suv_grande": 65.0
-      },
-      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
-      "centro": "",
-      "incl": {
-       "seguro": true
-      }
-     }
-    },
-    {
      "name": "RightCars",
      "type": "Local",
      "rating": 5.2,
@@ -10222,29 +10245,12 @@
      }
     },
     {
-     "name": "Thrifty",
-     "type": "Grande",
-     "rating": 8.1,
+     "name": "Easirent",
+     "type": "Local",
+     "rating": 5.6,
      "google": null,
      "cats": {
-      "suv": 52.0,
-      "suv_grande": 57.0,
-      "van": 65.0
-     }
-    },
-    {
-     "name": "Dollar",
-     "type": "Grande",
-     "rating": 8.2,
-     "google": {
-      "rating": 2.8,
-      "reviews": 1677,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 52.0,
-      "suv_grande": 57.0,
-      "van": 63.0
+      "economico": 60.0
      }
     },
     {
@@ -10257,17 +10263,52 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 55.0,
-      "suv_grande": 60.0
+      "suv_grande": 65.0,
+      "premium": 62.0
      }
     },
     {
-     "name": "Easirent",
-     "type": "Local",
-     "rating": 5.6,
+     "name": "Thrifty",
+     "type": "Grande",
+     "rating": 8.1,
      "google": null,
      "cats": {
-      "economico": 60.0
+      "suv_grande": 64.0,
+      "van": 62.0,
+      "premium": 65.0
+     }
+    },
+    {
+     "name": "Dollar",
+     "type": "Grande",
+     "rating": 8.2,
+     "google": {
+      "rating": 2.8,
+      "reviews": 1677,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 64.0,
+      "van": 62.0,
+      "premium": 62.0
+     }
+    },
+    {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 68.0
+     }
+    },
+    {
+     "name": "Payless",
+     "type": "Grande",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "van": 73.0
      }
     },
     {
@@ -10280,17 +10321,6 @@
       "address": "Rental Car Center, 3900 NW 25th St"
      },
      "cats": {
-      "suv": 77.0,
-      "van": 74.0
-     }
-    },
-    {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv": 75.0,
       "van": 74.0
      }
     },
@@ -10304,7 +10334,6 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 77.0,
       "van": 77.0,
       "premium": 82.0
      }
@@ -10319,32 +10348,20 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "van": 82.0
+      "van": 83.0
      }
     },
     {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
+     "name": "Avis",
+     "type": "Grande",
+     "rating": 7.8,
      "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
+      "rating": 4.1,
+      "reviews": 12635,
+      "address": "3900 NW 25th St"
      },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 45.0,
-       "intermedio": 45.0,
-       "suv": 55.0,
-       "van": 75.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
+     "cats": {
+      "premium": 83.0
      }
     },
     {
@@ -10376,7 +10393,7 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -10397,6 +10414,31 @@
       "centro": "",
       "incl": {}
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -10404,17 +10446,17 @@
     "compacto": 15.0,
     "intermedio": 15.0,
     "grande": 19.0,
-    "suv": 29.0,
+    "suv": 30.0,
     "suv_grande": 52.0,
     "van": 46.0,
-    "premium": 57.0
+    "premium": 58.0
    },
    "categoryWho": {
     "economico": "NextCar",
     "compacto": "NextCar",
     "intermedio": "York Car Rental",
     "grande": "NextCar",
-    "suv": "Mex Rent A Car",
+    "suv": "York Car Rental",
     "suv_grande": "Fox",
     "van": "NextCar",
     "premium": "Green Motion"
@@ -10451,19 +10493,75 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
+     {
+      "name": "Avis",
+      "type": "Grande",
+      "rating": 7.8,
+      "google": {
+       "rating": 4.1,
+       "reviews": 12635,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 92.0,
+       "van": 88.0,
+       "premium": 59.0
+      }
+     },
+     {
+      "name": "Hertz",
+      "type": "Grande",
+      "rating": 8.9,
+      "google": {
+       "rating": 3.5,
+       "reviews": 4782,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 75.0,
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Enterprise",
+      "type": "Grande",
+      "rating": 8.8,
+      "google": {
+       "rating": 4.4,
+       "reviews": 7757,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 76.0,
+       "van": 87.0,
+       "premium": 80.0
+      }
+     },
+     {
+      "name": "SIXT",
+      "type": "Grande",
+      "rating": 8.5,
+      "google": {
+       "rating": 4.3,
+       "reviews": 12842,
+       "address": "Rental Car Center, 3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 101.0,
+       "van": 78.0,
+       "premium": 97.0
+      }
+     },
      {
       "name": "Thrifty",
       "type": "Grande",
       "rating": 8.1,
       "google": null,
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
        "van": 79.0
       }
      },
@@ -10477,75 +10575,7 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
        "van": 79.0
-      }
-     },
-     {
-      "name": "Hertz",
-      "type": "Grande",
-      "rating": 8.9,
-      "google": {
-       "rating": 3.5,
-       "reviews": 4782,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
-       "suv_grande": 75.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Avis",
-      "type": "Grande",
-      "rating": 7.8,
-      "google": {
-       "rating": 4.1,
-       "reviews": 12635,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 77.0,
-       "suv_grande": 92.0,
-       "van": 88.0,
-       "premium": 59.0
-      }
-     },
-     {
-      "name": "SIXT",
-      "type": "Grande",
-      "rating": 8.5,
-      "google": {
-       "rating": 4.3,
-       "reviews": 12842,
-       "address": "Rental Car Center, 3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 76.0,
-       "suv_grande": 101.0,
-       "van": 82.0,
-       "premium": 97.0
-      }
-     },
-     {
-      "name": "Enterprise",
-      "type": "Grande",
-      "rating": 8.8,
-      "google": {
-       "rating": 4.4,
-       "reviews": 7757,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 76.0,
-       "suv_grande": 76.0,
-       "van": 91.0,
-       "premium": 80.0
       }
      },
      {
@@ -10558,7 +10588,6 @@
        "address": "3900 NW 25th St"
       },
       "cats": {
-       "suv": 77.0,
        "suv_grande": 92.0,
        "van": 88.0,
        "premium": 87.0
@@ -10575,26 +10604,62 @@
      }
     ],
     "categoryMin": {
-     "economico": 54.0,
-     "compacto": 54.0,
-     "suv": 69.0,
      "suv_grande": 75.0,
-     "van": 79.0,
+     "van": 78.0,
      "premium": 59.0
     },
     "categoryWho": {
-     "economico": "Thrifty",
-     "compacto": "Thrifty",
-     "suv": "Thrifty",
      "suv_grande": "Hertz",
-     "van": "Thrifty",
+     "van": "SIXT",
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 29.0,
+      "suv_grande": 52.0,
+      "van": 46.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Mex Rent A Car",
+      "suv_grande": "Fox",
+      "van": "NextCar",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 75.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 11.73,
+      "grande": 16.4,
+      "suv": 21.08,
+      "suv_grande": 35.09,
+      "van": 35.09,
+      "premium": 49.12
+     }
+    }
+   ]
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "search": {
     "location": "Aeropuerto de Miami (MIA)",
     "from": "2027-05-18",
@@ -10615,8 +10680,8 @@
       "address": "4111 NW 27th St"
      },
      "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
+      "suv_grande": 59.0,
+      "premium": 58.0
      }
     },
     {
@@ -10635,14 +10700,13 @@
      }
     },
     {
-     "name": "Global Rent A Car",
+     "name": "Mex Rent A Car",
      "type": "Local",
-     "rating": null,
+     "rating": 5.5,
      "google": null,
      "cats": {
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 63.0
+      "intermedio": 27.0,
+      "van": 59.0
      }
     },
     {
@@ -10678,31 +10742,17 @@
      }
     },
     {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
-     }
-    },
-    {
      "name": "Autounion",
      "type": "Local",
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 33.0,
+      "economico": 32.0,
       "compacto": 33.0,
       "intermedio": 36.0,
       "grande": 53.0,
-      "suv": 54.0,
-      "van": 72.0
+      "suv": 53.0,
+      "van": 71.0
      }
     },
     {
@@ -10713,8 +10763,7 @@
      "cats": {
       "economico": 37.0,
       "compacto": 40.0,
-      "intermedio": 42.0,
-      "suv": 71.0
+      "intermedio": 42.0
      }
     },
     {
@@ -10723,10 +10772,39 @@
      "rating": 5.6,
      "google": null,
      "cats": {
+      "economico": 46.0,
+      "compacto": 43.0,
+      "intermedio": 46.0
+     }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {
       "economico": 43.0,
       "compacto": 43.0,
       "intermedio": 43.0,
-      "grande": 52.0
+      "grande": 47.0,
+      "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -10743,9 +10821,37 @@
       "compacto": 45.0,
       "intermedio": 46.0,
       "grande": 47.0,
-      "suv": 59.0,
       "suv_grande": 64.0,
       "van": 67.0
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
+      "suv": 54.0,
+      "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -10774,7 +10880,7 @@
       "grande": 49.0,
       "suv": 53.0,
       "suv_grande": 67.0,
-      "van": 67.0
+      "van": 70.0
      }
     },
     {
@@ -10791,7 +10897,6 @@
       "compacto": 50.0,
       "intermedio": 51.0,
       "grande": 52.0,
-      "suv": 67.0,
       "suv_grande": 70.0,
       "van": 69.0
      }
@@ -10814,22 +10919,16 @@
      "rating": 5.6,
      "google": null,
      "cats": {
-      "economico": 55.0,
-      "suv": 81.0
+      "economico": 55.0
      }
     },
     {
-     "name": "Hertz",
-     "type": "Grande",
-     "rating": 8.9,
-     "google": {
-      "rating": 3.5,
-      "reviews": 4782,
-      "address": "3900 NW 25th St"
-     },
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
      "cats": {
-      "suv": 59.0,
-      "suv_grande": 65.0
+      "economico": 61.0
      }
     },
     {
@@ -10838,8 +10937,7 @@
      "rating": 8.1,
      "google": null,
      "cats": {
-      "suv": 60.0,
-      "suv_grande": 65.0,
+      "suv_grande": 64.0,
       "van": 61.0
      }
     },
@@ -10853,9 +10951,22 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 60.0,
-      "suv_grande": 65.0,
+      "suv_grande": 64.0,
       "van": 61.0
+     }
+    },
+    {
+     "name": "Hertz",
+     "type": "Grande",
+     "rating": 8.9,
+     "google": {
+      "rating": 3.5,
+      "reviews": 4782,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 65.0,
+      "van": 87.0
      }
     },
     {
@@ -10868,8 +10979,7 @@
       "address": "Rental Car Center, 3900 NW 25th St"
      },
      "cats": {
-      "suv": 79.0,
-      "van": 73.0
+      "van": 72.0
      }
     },
     {
@@ -10878,8 +10988,7 @@
      "rating": null,
      "google": null,
      "cats": {
-      "suv": 75.0,
-      "van": 74.0
+      "van": 73.0
      }
     },
     {
@@ -10892,7 +11001,7 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 77.0,
+      "suv_grande": 89.0,
       "van": 77.0,
       "premium": 82.0
      }
@@ -10907,8 +11016,8 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "suv": 82.0,
-      "van": 82.0
+      "van": 83.0,
+      "premium": 90.0
      }
     },
     {
@@ -10921,1337 +11030,7 @@
       "address": "3900 NW 25th St"
      },
      "cats": {
-      "premium": 84.0
-     }
-    },
-    {
-     "name": "Stride",
-     "type": "Local",
-     "rating": 5.8,
-     "google": {
-      "rating": 4.3,
-      "reviews": 2219,
-      "address": ""
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "economico": 26.64,
-       "compacto": 26.64,
-       "intermedio": 26.64,
-       "grande": 31.99,
-       "suv": 37.34,
-       "suv_grande": 58.74
-      },
-      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
-     "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 45.0,
-       "intermedio": 45.0,
-       "suv": 55.0,
-       "van": 75.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
-     }
-    },
-    {
-     "name": "NU Car",
-     "type": "Local",
-     "rating": 5.9,
-     "google": {
-      "rating": 1.5,
-      "reviews": 1366,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {},
-      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Capital Rent A Car",
-     "type": "Local",
-     "rating": 4.4,
-     "google": {
-      "rating": 3.3,
-      "reviews": 298,
-      "address": ""
-     },
-     "cats": {},
-     "direct": {
-      "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Americars",
-     "type": "Local",
-     "rating": null,
-     "google": {
-      "rating": 4.3,
-      "reviews": 1440,
-      "address": "4101 NW 28th St"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {},
-      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Street Rent a Car",
-     "type": "Local",
-     "rating": 7.1,
-     "google": null,
-     "cats": {},
-     "direct": {
-      "cats": {
-       "economico": 46.0,
-       "compacto": 46.0,
-       "intermedio": 46.0,
-       "grande": 55.0,
-       "suv": 60.0,
-       "suv_grande": 65.0
-      },
-      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
-      "centro": "",
-      "incl": {
-       "seguro": true
-      }
-     }
-    }
-   ],
-   "categoryMin": {
-    "economico": 15.0,
-    "compacto": 15.0,
-    "intermedio": 15.0,
-    "grande": 19.0,
-    "suv": 29.0,
-    "suv_grande": 57.0,
-    "van": 46.0,
-    "premium": 57.0
-   },
-   "categoryWho": {
-    "economico": "NextCar",
-    "compacto": "NextCar",
-    "intermedio": "York Car Rental",
-    "grande": "NextCar",
-    "suv": "Mex Rent A Car",
-    "suv_grande": "NextCar",
-    "van": "NextCar",
-    "premium": "Green Motion"
-   },
-   "categoryMinDirect": {
-    "economico": 26.64,
-    "compacto": 26.64,
-    "intermedio": 26.64,
-    "grande": 31.99,
-    "suv": 37.34,
-    "suv_grande": 58.74,
-    "van": 75.0,
-    "premium": 250.0
-   },
-   "categoryWhoDirect": {
-    "economico": "Stride",
-    "compacto": "Stride",
-    "intermedio": "Stride",
-    "grande": "Stride",
-    "suv": "Stride",
-    "suv_grande": "Stride",
-    "van": "Clubs Car Rental",
-    "premium": "Clubs Car Rental"
-   },
-   "loop": {
-    "cats": {
-     "intermedio": 11.73,
-     "grande": 16.4,
-     "suv": 21.08,
-     "suv_grande": 35.09,
-     "van": 35.09,
-     "premium": 49.12
-    },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
-    "incl": {}
-   },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
-   "centro": {
-    "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
-    "agencies": [
-     {
-      "name": "Hertz",
-      "type": "Grande",
-      "rating": 8.9,
-      "google": {
-       "rating": 3.5,
-       "reviews": 4782,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "intermedio": 53.0,
-       "suv": 69.0,
-       "suv_grande": 75.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Thrifty",
-      "type": "Grande",
-      "rating": 8.1,
-      "google": null,
-      "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Dollar",
-      "type": "Grande",
-      "rating": 8.2,
-      "google": {
-       "rating": 2.8,
-       "reviews": 1677,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "economico": 54.0,
-       "compacto": 54.0,
-       "suv": 69.0,
-       "van": 79.0
-      }
-     },
-     {
-      "name": "Avis",
-      "type": "Grande",
-      "rating": 7.8,
-      "google": {
-       "rating": 4.1,
-       "reviews": 12635,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 77.0,
-       "suv_grande": 92.0,
-       "van": 88.0,
-       "premium": 59.0
-      }
-     },
-     {
-      "name": "SIXT",
-      "type": "Grande",
-      "rating": 8.5,
-      "google": {
-       "rating": 4.3,
-       "reviews": 12842,
-       "address": "Rental Car Center, 3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 69.0,
-       "suv_grande": 91.0,
-       "van": 78.0,
-       "premium": 85.0
-      }
-     },
-     {
-      "name": "Enterprise",
-      "type": "Grande",
-      "rating": 8.8,
-      "google": {
-       "rating": 4.4,
-       "reviews": 7757,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 76.0,
-       "suv_grande": 76.0,
-       "van": 87.0,
-       "premium": 80.0
-      }
-     },
-     {
-      "name": "Budget",
-      "type": "Grande",
-      "rating": 7.4,
-      "google": {
-       "rating": 3.3,
-       "reviews": 739,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 77.0,
-       "suv_grande": 92.0,
-       "van": 88.0,
-       "premium": 87.0
-      }
-     },
-     {
-      "name": "Payless",
-      "type": "Grande",
-      "rating": null,
-      "google": null,
-      "cats": {
-       "van": 100.0
-      }
-     }
-    ],
-    "categoryMin": {
-     "economico": 54.0,
-     "compacto": 54.0,
-     "intermedio": 53.0,
-     "suv": 69.0,
-     "suv_grande": 75.0,
-     "van": 78.0,
-     "premium": 59.0
-    },
-    "categoryWho": {
-     "economico": "Hertz",
-     "compacto": "Hertz",
-     "intermedio": "Hertz",
-     "suv": "Hertz",
-     "suv_grande": "Hertz",
-     "van": "SIXT",
-     "premium": "Avis"
-    }
-   },
-   "history": []
-  },
-  {
-   "date": "2026-12-17",
-   "search": {
-    "location": "Aeropuerto de Miami (MIA)",
-    "from": "2027-06-05",
-    "to": "2027-06-06",
-    "days": 1,
-    "time": "10:00"
-   },
-   "source": "KAYAK y web de cada rentadora",
-   "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
-   "agencies": [
-    {
-     "name": "Green Motion",
-     "type": "Local",
-     "rating": 6.9,
-     "google": {
-      "rating": 3.0,
-      "reviews": 3782,
-      "address": "4111 NW 27th St"
-     },
-     "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
-     }
-    },
-    {
-     "name": "U-Save",
-     "type": "Local",
-     "rating": 6.1,
-     "google": {
-      "rating": 3.1,
-      "reviews": 3502,
-      "address": "Miami International Airport"
-     },
-     "cats": {
-      "suv_grande": 64.0,
-      "van": 74.0,
-      "premium": 63.0
-     }
-    },
-    {
-     "name": "Global Rent A Car",
-     "type": "Local",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 63.0
-     }
-    },
-    {
-     "name": "York Car Rental",
-     "type": "Local",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "economico": 30.0,
-      "compacto": 30.0,
-      "intermedio": 15.0,
-      "suv": 30.0,
-      "van": 50.0
-     }
-    },
-    {
-     "name": "NextCar",
-     "type": "Local",
-     "rating": 6.7,
-     "google": {
-      "rating": 4.5,
-      "reviews": 4413,
-      "address": "4101 NW 28th St"
-     },
-     "cats": {
-      "economico": 15.0,
-      "compacto": 15.0,
-      "intermedio": 15.0,
-      "grande": 19.0,
-      "suv": 41.0,
-      "suv_grande": 57.0,
-      "van": 46.0
-     }
-    },
-    {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
-     }
-    },
-    {
-     "name": "Autounion",
-     "type": "Local",
-     "rating": 5.6,
-     "google": null,
-     "cats": {
-      "economico": 33.0,
-      "compacto": 33.0,
-      "intermedio": 36.0,
-      "grande": 53.0,
-      "suv": 54.0,
-      "van": 72.0
-     }
-    },
-    {
-     "name": "FlexWays",
-     "type": "Local",
-     "rating": 6.8,
-     "google": null,
-     "cats": {
-      "economico": 35.0,
-      "compacto": 35.0,
-      "intermedio": 38.0,
-      "grande": 41.0,
-      "suv": 49.0
-     }
-    },
-    {
-     "name": "Surprice",
-     "type": "Local",
-     "rating": 5.4,
-     "google": null,
-     "cats": {
-      "economico": 38.0,
-      "compacto": 41.0,
-      "intermedio": 44.0,
-      "suv": 74.0
-     }
-    },
-    {
-     "name": "Routes",
-     "type": "Local",
-     "rating": 5.6,
-     "google": null,
-     "cats": {
-      "economico": 43.0,
-      "compacto": 43.0,
-      "intermedio": 43.0,
-      "grande": 52.0
-     }
-    },
-    {
-     "name": "Stride",
-     "type": "Local",
-     "rating": 5.8,
-     "google": {
-      "rating": 4.3,
-      "reviews": 2219,
-      "address": ""
-     },
-     "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
-      "suv": 52.0
-     },
-     "direct": {
-      "cats": {
-       "economico": 26.64,
-       "compacto": 26.64,
-       "intermedio": 26.64,
-       "grande": 31.99,
-       "suv": 37.34,
-       "suv_grande": 58.74
-      },
-      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Fox",
-     "type": "Local",
-     "rating": 7.6,
-     "google": {
-      "rating": 2.9,
-      "reviews": 6455,
-      "address": "3275 NW 24th Street Rd"
-     },
-     "cats": {
-      "economico": 50.0,
-      "compacto": 45.0,
-      "intermedio": 46.0,
-      "grande": 47.0,
-      "suv": 59.0,
-      "suv_grande": 64.0,
-      "van": 67.0
-     }
-    },
-    {
-     "name": "Zezgo",
-     "type": "Local",
-     "rating": 6.3,
-     "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
-     },
-     "cats": {
-      "compacto": 45.0,
-      "intermedio": 47.0
-     }
-    },
-    {
-     "name": "Street Rent a Car",
-     "type": "Local",
-     "rating": 7.1,
-     "google": null,
-     "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
-      "suv": 54.0,
-      "suv_grande": 71.0
-     },
-     "direct": {
-      "cats": {
-       "economico": 46.0,
-       "compacto": 46.0,
-       "intermedio": 46.0,
-       "grande": 55.0,
-       "suv": 60.0,
-       "suv_grande": 65.0
-      },
-      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
-      "centro": "",
-      "incl": {
-       "seguro": true
-      }
-     }
-    },
-    {
-     "name": "Europcar",
-     "type": "Grande",
-     "rating": 6.0,
-     "google": null,
-     "cats": {
-      "economico": 52.0,
-      "compacto": 47.0,
-      "intermedio": 47.0,
-      "grande": 49.0,
-      "suv": 54.0,
-      "suv_grande": 67.0,
-      "van": 67.0
-     }
-    },
-    {
-     "name": "Thrifty",
-     "type": "Grande",
-     "rating": 8.1,
-     "google": null,
-     "cats": {
-      "suv": 50.0,
-      "suv_grande": 55.0,
-      "van": 61.0
-     }
-    },
-    {
-     "name": "Ace",
-     "type": "Local",
-     "rating": 6.7,
-     "google": {
-      "rating": 4.0,
-      "reviews": 4693,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "economico": 53.0,
-      "compacto": 50.0,
-      "intermedio": 51.0,
-      "grande": 52.0,
-      "suv": 70.0,
-      "suv_grande": 70.0,
-      "van": 70.0
-     }
-    },
-    {
-     "name": "Dollar",
-     "type": "Grande",
-     "rating": 8.2,
-     "google": {
-      "rating": 2.8,
-      "reviews": 1677,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 50.0,
-      "suv_grande": 55.0,
-      "van": 61.0
-     }
-    },
-    {
-     "name": "RightCars",
-     "type": "Local",
-     "rating": 5.2,
-     "google": null,
-     "cats": {
-      "economico": 52.0,
-      "compacto": 52.0,
-      "intermedio": 52.0,
-      "grande": 52.0
-     }
-    },
-    {
-     "name": "Hertz",
-     "type": "Grande",
-     "rating": 8.9,
-     "google": {
-      "rating": 3.5,
-      "reviews": 4782,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 58.0,
-      "suv_grande": 63.0
-     }
-    },
-    {
-     "name": "Easirent",
-     "type": "Local",
-     "rating": 5.6,
-     "google": null,
-     "cats": {
-      "economico": 60.0
-     }
-    },
-    {
-     "name": "SIXT",
-     "type": "Grande",
-     "rating": 8.5,
-     "google": {
-      "rating": 4.3,
-      "reviews": 12842,
-      "address": "Rental Car Center, 3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 78.0,
-      "van": 77.0
-     }
-    },
-    {
-     "name": "Budget",
-     "type": "Grande",
-     "rating": 7.4,
-     "google": {
-      "rating": 3.3,
-      "reviews": 739,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 80.0,
-      "van": 78.0,
-      "premium": 82.0
-     }
-    },
-    {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv": 80.0,
-      "van": 80.0
-     }
-    },
-    {
-     "name": "Clubs Car Rental",
-     "type": "Local",
-     "rating": null,
-     "google": {
-      "rating": 3.9,
-      "reviews": 1340,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {
-       "compacto": 35.0,
-       "intermedio": 35.0,
-       "suv": 40.0,
-       "van": 60.0,
-       "premium": 250.0
-      },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
-      "centro": "",
-      "incl": {
-       "impuestos": true
-      }
-     }
-    },
-    {
-     "name": "NU Car",
-     "type": "Local",
-     "rating": 5.9,
-     "google": {
-      "rating": 1.5,
-      "reviews": 1366,
-      "address": "2185 NW 34th Ave"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {},
-      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Capital Rent A Car",
-     "type": "Local",
-     "rating": 4.4,
-     "google": {
-      "rating": 3.3,
-      "reviews": 298,
-      "address": ""
-     },
-     "cats": {},
-     "direct": {
-      "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Americars",
-     "type": "Local",
-     "rating": null,
-     "google": {
-      "rating": 4.3,
-      "reviews": 1440,
-      "address": "4101 NW 28th St"
-     },
-     "cats": {},
-     "direct": {
-      "cats": {},
-      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
-      "centro": "",
-      "incl": {}
-     }
-    }
-   ],
-   "categoryMin": {
-    "economico": 15.0,
-    "compacto": 15.0,
-    "intermedio": 15.0,
-    "grande": 19.0,
-    "suv": 29.0,
-    "suv_grande": 55.0,
-    "van": 46.0,
-    "premium": 57.0
-   },
-   "categoryWho": {
-    "economico": "NextCar",
-    "compacto": "NextCar",
-    "intermedio": "York Car Rental",
-    "grande": "NextCar",
-    "suv": "Mex Rent A Car",
-    "suv_grande": "Thrifty",
-    "van": "NextCar",
-    "premium": "Green Motion"
-   },
-   "categoryMinDirect": {
-    "economico": 26.64,
-    "compacto": 26.64,
-    "intermedio": 26.64,
-    "grande": 31.99,
-    "suv": 37.34,
-    "suv_grande": 58.74,
-    "van": 60.0,
-    "premium": 250.0
-   },
-   "categoryWhoDirect": {
-    "economico": "Stride",
-    "compacto": "Stride",
-    "intermedio": "Stride",
-    "grande": "Stride",
-    "suv": "Stride",
-    "suv_grande": "Stride",
-    "van": "Clubs Car Rental",
-    "premium": "Clubs Car Rental"
-   },
-   "loop": {
-    "cats": {
-     "intermedio": 11.73,
-     "grande": 16.4,
-     "suv": 21.08,
-     "suv_grande": 35.09,
-     "van": 35.09,
-     "premium": 49.12
-    },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
-    "incl": {}
-   },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
-   "centro": {
-    "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
-    "agencies": [
-     {
-      "name": "Dollar",
-      "type": "Grande",
-      "rating": 8.2,
-      "google": {
-       "rating": 2.8,
-       "reviews": 1677,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 76.0,
-       "van": 88.0
-      }
-     },
-     {
-      "name": "Thrifty",
-      "type": "Grande",
-      "rating": 8.1,
-      "google": null,
-      "cats": {
-       "suv": 76.0,
-       "van": 88.0
-      }
-     },
-     {
-      "name": "Hertz",
-      "type": "Grande",
-      "rating": 8.9,
-      "google": {
-       "rating": 3.5,
-       "reviews": 4782,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 76.0,
-       "suv_grande": 84.0,
-       "van": 88.0
-      }
-     },
-     {
-      "name": "Enterprise",
-      "type": "Grande",
-      "rating": 8.8,
-      "google": {
-       "rating": 4.4,
-       "reviews": 7757,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv": 77.0,
-       "suv_grande": 83.0,
-       "van": 109.0,
-       "premium": 88.0
-      }
-     },
-     {
-      "name": "Avis",
-      "type": "Grande",
-      "rating": 7.8,
-      "google": {
-       "rating": 4.1,
-       "reviews": 12635,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv_grande": 131.0,
-       "van": 114.0,
-       "premium": 78.0
-      }
-     },
-     {
-      "name": "Payless",
-      "type": "Grande",
-      "rating": null,
-      "google": null,
-      "cats": {
-       "van": 93.0
-      }
-     },
-     {
-      "name": "Budget",
-      "type": "Grande",
-      "rating": 7.4,
-      "google": {
-       "rating": 3.3,
-       "reviews": 739,
-       "address": "3900 NW 25th St"
-      },
-      "cats": {
-       "suv_grande": 131.0,
-       "van": 114.0,
-       "premium": 96.0
-      }
-     },
-     {
-      "name": "SIXT",
-      "type": "Grande",
-      "rating": 8.5,
-      "google": {
-       "rating": 4.3,
-       "reviews": 12842,
-       "address": "Rental Car Center, 3900 NW 25th St"
-      },
-      "cats": {
-       "suv_grande": 124.0,
-       "van": 107.0,
-       "premium": 114.0
-      }
-     }
-    ],
-    "categoryMin": {
-     "suv": 76.0,
-     "suv_grande": 83.0,
-     "van": 88.0,
-     "premium": 78.0
-    },
-    "categoryWho": {
-     "suv": "Dollar",
-     "suv_grande": "Enterprise",
-     "van": "Dollar",
-     "premium": "Avis"
-    }
-   },
-   "history": []
-  },
-  {
-   "date": "2026-12-17",
-   "search": {
-    "location": "Aeropuerto de Miami (MIA)",
-    "from": "2027-06-18",
-    "to": "2027-06-19",
-    "days": 1,
-    "time": "10:00"
-   },
-   "source": "KAYAK y web de cada rentadora",
-   "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
-   "agencies": [
-    {
-     "name": "Green Motion",
-     "type": "Local",
-     "rating": 6.9,
-     "google": {
-      "rating": 3.0,
-      "reviews": 3782,
-      "address": "4111 NW 27th St"
-     },
-     "cats": {
-      "suv_grande": 58.0,
-      "premium": 57.0
-     }
-    },
-    {
-     "name": "U-Save",
-     "type": "Local",
-     "rating": 6.1,
-     "google": {
-      "rating": 3.1,
-      "reviews": 3502,
-      "address": "Miami International Airport"
-     },
-     "cats": {
-      "suv_grande": 64.0,
-      "van": 74.0,
-      "premium": 63.0
-     }
-    },
-    {
-     "name": "Global Rent A Car",
-     "type": "Local",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 63.0
-     }
-    },
-    {
-     "name": "NextCar",
-     "type": "Local",
-     "rating": 6.7,
-     "google": {
-      "rating": 4.5,
-      "reviews": 4413,
-      "address": "4101 NW 28th St"
-     },
-     "cats": {
-      "economico": 15.0,
-      "compacto": 15.0,
-      "intermedio": 15.0,
-      "grande": 19.0,
-      "suv": 41.0,
-      "suv_grande": 57.0,
-      "van": 46.0
-     }
-    },
-    {
-     "name": "Mex Rent A Car",
-     "type": "Local",
-     "rating": 5.5,
-     "google": null,
-     "cats": {
-      "economico": 21.0,
-      "compacto": 21.0,
-      "intermedio": 21.0,
-      "grande": 28.0,
-      "suv": 29.0,
-      "van": 64.0
-     }
-    },
-    {
-     "name": "Autounion",
-     "type": "Local",
-     "rating": 5.6,
-     "google": null,
-     "cats": {
-      "economico": 33.0,
-      "compacto": 33.0,
-      "intermedio": 36.0,
-      "grande": 53.0,
-      "suv": 54.0,
-      "van": 72.0
-     }
-    },
-    {
-     "name": "FlexWays",
-     "type": "Local",
-     "rating": 6.8,
-     "google": null,
-     "cats": {
-      "economico": 35.0,
-      "compacto": 35.0,
-      "intermedio": 38.0,
-      "grande": 41.0,
-      "suv": 49.0
-     }
-    },
-    {
-     "name": "Surprice",
-     "type": "Local",
-     "rating": 5.4,
-     "google": null,
-     "cats": {
-      "economico": 38.0,
-      "compacto": 41.0,
-      "intermedio": 44.0,
-      "suv": 74.0
-     }
-    },
-    {
-     "name": "Routes",
-     "type": "Local",
-     "rating": 5.6,
-     "google": null,
-     "cats": {
-      "economico": 43.0,
-      "compacto": 43.0,
-      "intermedio": 43.0,
-      "grande": 52.0
-     }
-    },
-    {
-     "name": "Stride",
-     "type": "Local",
-     "rating": 5.8,
-     "google": {
-      "rating": 4.3,
-      "reviews": 2219,
-      "address": ""
-     },
-     "cats": {
-      "economico": 44.0,
-      "compacto": 44.0,
-      "intermedio": 44.0,
-      "grande": 48.0,
-      "suv": 52.0
-     },
-     "direct": {
-      "cats": {
-       "economico": 26.64,
-       "compacto": 26.64,
-       "intermedio": 26.64,
-       "grande": 31.99,
-       "suv": 37.34,
-       "suv_grande": 58.74
-      },
-      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
-      "centro": "",
-      "incl": {}
-     }
-    },
-    {
-     "name": "Fox",
-     "type": "Local",
-     "rating": 7.6,
-     "google": {
-      "rating": 2.9,
-      "reviews": 6455,
-      "address": "3275 NW 24th Street Rd"
-     },
-     "cats": {
-      "economico": 50.0,
-      "compacto": 45.0,
-      "intermedio": 46.0,
-      "grande": 47.0,
-      "suv": 59.0,
-      "suv_grande": 64.0,
-      "van": 67.0
-     }
-    },
-    {
-     "name": "Zezgo",
-     "type": "Local",
-     "rating": 6.3,
-     "google": {
-      "rating": 3.8,
-      "reviews": 3794,
-      "address": ""
-     },
-     "cats": {
-      "compacto": 45.0,
-      "intermedio": 47.0
-     }
-    },
-    {
-     "name": "Street Rent a Car",
-     "type": "Local",
-     "rating": 7.1,
-     "google": null,
-     "cats": {
-      "economico": 46.0,
-      "compacto": 46.0,
-      "intermedio": 46.0,
-      "grande": 50.0,
-      "suv": 54.0,
-      "suv_grande": 71.0
-     },
-     "direct": {
-      "cats": {
-       "economico": 46.0,
-       "compacto": 46.0,
-       "intermedio": 46.0,
-       "grande": 55.0,
-       "suv": 60.0,
-       "suv_grande": 65.0
-      },
-      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
-      "centro": "",
-      "incl": {
-       "seguro": true
-      }
-     }
-    },
-    {
-     "name": "Europcar",
-     "type": "Grande",
-     "rating": 6.0,
-     "google": null,
-     "cats": {
-      "economico": 52.0,
-      "compacto": 47.0,
-      "intermedio": 47.0,
-      "grande": 49.0,
-      "suv": 54.0,
-      "suv_grande": 67.0,
-      "van": 67.0
-     }
-    },
-    {
-     "name": "Ace",
-     "type": "Local",
-     "rating": 6.7,
-     "google": {
-      "rating": 4.0,
-      "reviews": 4693,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "economico": 53.0,
-      "compacto": 50.0,
-      "intermedio": 51.0,
-      "grande": 52.0,
-      "suv": 70.0,
-      "suv_grande": 70.0,
-      "van": 73.0,
-      "premium": 90.0
-     }
-    },
-    {
-     "name": "RightCars",
-     "type": "Local",
-     "rating": 5.2,
-     "google": null,
-     "cats": {
-      "economico": 52.0,
-      "compacto": 52.0,
-      "intermedio": 52.0,
-      "grande": 52.0
-     }
-    },
-    {
-     "name": "Thrifty",
-     "type": "Grande",
-     "rating": 8.1,
-     "google": null,
-     "cats": {
-      "suv": 63.0,
-      "suv_grande": 69.0,
-      "van": 62.0
-     }
-    },
-    {
-     "name": "Dollar",
-     "type": "Grande",
-     "rating": 8.2,
-     "google": {
-      "rating": 2.8,
-      "reviews": 1677,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 63.0,
-      "suv_grande": 69.0,
-      "van": 62.0
-     }
-    },
-    {
-     "name": "Easirent",
-     "type": "Local",
-     "rating": 5.6,
-     "google": null,
-     "cats": {
-      "economico": 65.0
-     }
-    },
-    {
-     "name": "Hertz",
-     "type": "Grande",
-     "rating": 8.9,
-     "google": {
-      "rating": 3.5,
-      "reviews": 4782,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 71.0,
-      "suv_grande": 77.0,
-      "van": 87.0
-     }
-    },
-    {
-     "name": "Budget",
-     "type": "Grande",
-     "rating": 7.4,
-     "google": {
-      "rating": 3.3,
-      "reviews": 739,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "suv": 80.0,
-      "van": 78.0,
-      "premium": 82.0
-     }
-    },
-    {
-     "name": "Payless",
-     "type": "Grande",
-     "rating": null,
-     "google": null,
-     "cats": {
-      "suv": 80.0,
-      "van": 80.0
-     }
-    },
-    {
-     "name": "Avis",
-     "type": "Grande",
-     "rating": 7.8,
-     "google": {
-      "rating": 4.1,
-      "reviews": 12635,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "premium": 84.0
-     }
-    },
-    {
-     "name": "Alamo",
-     "type": "Grande",
-     "rating": 9.4,
-     "google": {
-      "rating": 4.3,
-      "reviews": 10059,
-      "address": "3900 NW 25th St"
-     },
-     "cats": {
-      "van": 91.0,
-      "premium": 90.0
+      "premium": 83.0
      }
     },
     {
@@ -12296,7 +11075,1367 @@
      "cats": {},
      "direct": {
       "cats": {},
-      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible, a $180,50).",
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 45.0,
+       "intermedio": 45.0,
+       "suv": 55.0,
+       "van": 75.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    }
+   ],
+   "categoryMin": {
+    "economico": 15.0,
+    "compacto": 15.0,
+    "intermedio": 15.0,
+    "grande": 19.0,
+    "suv": 30.0,
+    "suv_grande": 57.0,
+    "van": 46.0,
+    "premium": 58.0
+   },
+   "categoryWho": {
+    "economico": "NextCar",
+    "compacto": "NextCar",
+    "intermedio": "York Car Rental",
+    "grande": "NextCar",
+    "suv": "York Car Rental",
+    "suv_grande": "NextCar",
+    "van": "NextCar",
+    "premium": "Green Motion"
+   },
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 75.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "centro": {
+    "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
+    "agencies": [
+     {
+      "name": "Avis",
+      "type": "Grande",
+      "rating": 7.8,
+      "google": {
+       "rating": 4.1,
+       "reviews": 12635,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 92.0,
+       "van": 88.0,
+       "premium": 59.0
+      }
+     },
+     {
+      "name": "Hertz",
+      "type": "Grande",
+      "rating": 8.9,
+      "google": {
+       "rating": 3.5,
+       "reviews": 4782,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 75.0,
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Enterprise",
+      "type": "Grande",
+      "rating": 8.8,
+      "google": {
+       "rating": 4.4,
+       "reviews": 7757,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 76.0,
+       "van": 87.0,
+       "premium": 80.0
+      }
+     },
+     {
+      "name": "SIXT",
+      "type": "Grande",
+      "rating": 8.5,
+      "google": {
+       "rating": 4.3,
+       "reviews": 12842,
+       "address": "Rental Car Center, 3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 91.0,
+       "van": 78.0,
+       "premium": 85.0
+      }
+     },
+     {
+      "name": "Thrifty",
+      "type": "Grande",
+      "rating": 8.1,
+      "google": null,
+      "cats": {
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Dollar",
+      "type": "Grande",
+      "rating": 8.2,
+      "google": {
+       "rating": 2.8,
+       "reviews": 1677,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Budget",
+      "type": "Grande",
+      "rating": 7.4,
+      "google": {
+       "rating": 3.3,
+       "reviews": 739,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 92.0,
+       "van": 88.0,
+       "premium": 87.0
+      }
+     },
+     {
+      "name": "Payless",
+      "type": "Grande",
+      "rating": null,
+      "google": null,
+      "cats": {
+       "van": 100.0
+      }
+     }
+    ],
+    "categoryMin": {
+     "suv_grande": 75.0,
+     "van": 78.0,
+     "premium": 59.0
+    },
+    "categoryWho": {
+     "suv_grande": "Hertz",
+     "van": "SIXT",
+     "premium": "Avis"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 29.0,
+      "suv_grande": 57.0,
+      "van": 46.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Mex Rent A Car",
+      "suv_grande": "NextCar",
+      "van": "NextCar",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 75.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 11.73,
+      "grande": 16.4,
+      "suv": 21.08,
+      "suv_grande": 35.09,
+      "van": 35.09,
+      "premium": 49.12
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "search": {
+    "location": "Aeropuerto de Miami (MIA)",
+    "from": "2027-06-05",
+    "to": "2027-06-06",
+    "days": 1,
+    "time": "10:00"
+   },
+   "source": "KAYAK y web de cada rentadora",
+   "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
+   "agencies": [
+    {
+     "name": "Green Motion",
+     "type": "Local",
+     "rating": 6.9,
+     "google": {
+      "rating": 3.0,
+      "reviews": 3782,
+      "address": "4111 NW 27th St"
+     },
+     "cats": {
+      "suv_grande": 59.0,
+      "premium": 58.0
+     }
+    },
+    {
+     "name": "U-Save",
+     "type": "Local",
+     "rating": 6.1,
+     "google": {
+      "rating": 3.1,
+      "reviews": 3502,
+      "address": "Miami International Airport"
+     },
+     "cats": {
+      "suv_grande": 64.0,
+      "van": 74.0,
+      "premium": 63.0
+     }
+    },
+    {
+     "name": "Mex Rent A Car",
+     "type": "Local",
+     "rating": 5.5,
+     "google": null,
+     "cats": {
+      "intermedio": 27.0,
+      "van": 59.0
+     }
+    },
+    {
+     "name": "York Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 30.0,
+      "compacto": 30.0,
+      "intermedio": 15.0,
+      "suv": 30.0,
+      "van": 50.0
+     }
+    },
+    {
+     "name": "NextCar",
+     "type": "Local",
+     "rating": 6.7,
+     "google": {
+      "rating": 4.5,
+      "reviews": 4413,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 41.0,
+      "suv_grande": 57.0,
+      "van": 46.0
+     }
+    },
+    {
+     "name": "Autounion",
+     "type": "Local",
+     "rating": 5.6,
+     "google": null,
+     "cats": {
+      "economico": 32.0,
+      "compacto": 33.0,
+      "intermedio": 36.0,
+      "grande": 53.0,
+      "suv": 53.0,
+      "van": 71.0
+     }
+    },
+    {
+     "name": "FlexWays",
+     "type": "Local",
+     "rating": 6.8,
+     "google": null,
+     "cats": {
+      "economico": 35.0,
+      "compacto": 35.0,
+      "intermedio": 38.0,
+      "grande": 41.0,
+      "suv": 49.0
+     }
+    },
+    {
+     "name": "Surprice",
+     "type": "Local",
+     "rating": 5.4,
+     "google": null,
+     "cats": {
+      "economico": 38.0,
+      "compacto": 41.0,
+      "intermedio": 44.0
+     }
+    },
+    {
+     "name": "Routes",
+     "type": "Local",
+     "rating": 5.6,
+     "google": null,
+     "cats": {
+      "economico": 46.0,
+      "compacto": 43.0,
+      "intermedio": 46.0
+     }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
+      "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Fox",
+     "type": "Local",
+     "rating": 7.6,
+     "google": {
+      "rating": 2.9,
+      "reviews": 6455,
+      "address": "3275 NW 24th Street Rd"
+     },
+     "cats": {
+      "economico": 50.0,
+      "compacto": 45.0,
+      "intermedio": 46.0,
+      "grande": 47.0,
+      "suv_grande": 64.0,
+      "van": 67.0
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
+      "suv": 54.0,
+      "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "compacto": 45.0,
+      "intermedio": 47.0
+     }
+    },
+    {
+     "name": "Europcar",
+     "type": "Grande",
+     "rating": 6.0,
+     "google": null,
+     "cats": {
+      "economico": 52.0,
+      "compacto": 47.0,
+      "intermedio": 47.0,
+      "grande": 49.0,
+      "suv": 54.0,
+      "suv_grande": 67.0,
+      "van": 70.0
+     }
+    },
+    {
+     "name": "Ace",
+     "type": "Local",
+     "rating": 6.7,
+     "google": {
+      "rating": 4.0,
+      "reviews": 4693,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "economico": 53.0,
+      "compacto": 50.0,
+      "intermedio": 51.0,
+      "grande": 52.0,
+      "suv_grande": 70.0,
+      "van": 70.0
+     }
+    },
+    {
+     "name": "RightCars",
+     "type": "Local",
+     "rating": 5.2,
+     "google": null,
+     "cats": {
+      "economico": 52.0,
+      "compacto": 52.0,
+      "intermedio": 52.0,
+      "grande": 52.0
+     }
+    },
+    {
+     "name": "Easirent",
+     "type": "Local",
+     "rating": 5.6,
+     "google": null,
+     "cats": {
+      "economico": 60.0
+     }
+    },
+    {
+     "name": "Hertz",
+     "type": "Grande",
+     "rating": 8.9,
+     "google": {
+      "rating": 3.5,
+      "reviews": 4782,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 65.0,
+      "van": 75.0,
+      "premium": 62.0
+     }
+    },
+    {
+     "name": "Thrifty",
+     "type": "Grande",
+     "rating": 8.1,
+     "google": null,
+     "cats": {
+      "suv_grande": 68.0,
+      "van": 62.0,
+      "premium": 65.0
+     }
+    },
+    {
+     "name": "Dollar",
+     "type": "Grande",
+     "rating": 8.2,
+     "google": {
+      "rating": 2.8,
+      "reviews": 1677,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 68.0,
+      "van": 62.0,
+      "premium": 71.0
+     }
+    },
+    {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 68.0
+     }
+    },
+    {
+     "name": "Payless",
+     "type": "Grande",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "van": 73.0
+     }
+    },
+    {
+     "name": "Budget",
+     "type": "Grande",
+     "rating": 7.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 739,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 89.0,
+      "van": 77.0,
+      "premium": 82.0
+     }
+    },
+    {
+     "name": "SIXT",
+     "type": "Grande",
+     "rating": 8.5,
+     "google": {
+      "rating": 4.3,
+      "reviews": 12842,
+      "address": "Rental Car Center, 3900 NW 25th St"
+     },
+     "cats": {
+      "van": 77.0
+     }
+    },
+    {
+     "name": "Avis",
+     "type": "Grande",
+     "rating": 7.8,
+     "google": {
+      "rating": 4.1,
+      "reviews": 12635,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "premium": 84.0
+     }
+    },
+    {
+     "name": "Alamo",
+     "type": "Grande",
+     "rating": 9.4,
+     "google": {
+      "rating": 4.3,
+      "reviews": 10059,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "van": 85.0,
+      "premium": 90.0
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Americars",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.3,
+      "reviews": 1440,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Para 1 día su web muestra tarifas de bloqueo (más de $1.000 por día), así que no las tomé.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "compacto": 35.0,
+       "intermedio": 35.0,
+       "suv": 40.0,
+       "van": 60.0,
+       "premium": 250.0
+      },
+      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "centro": "",
+      "incl": {
+       "impuestos": true
+      }
+     }
+    }
+   ],
+   "categoryMin": {
+    "economico": 15.0,
+    "compacto": 15.0,
+    "intermedio": 15.0,
+    "grande": 19.0,
+    "suv": 30.0,
+    "suv_grande": 57.0,
+    "van": 46.0,
+    "premium": 58.0
+   },
+   "categoryWho": {
+    "economico": "NextCar",
+    "compacto": "NextCar",
+    "intermedio": "York Car Rental",
+    "grande": "NextCar",
+    "suv": "York Car Rental",
+    "suv_grande": "NextCar",
+    "van": "NextCar",
+    "premium": "Green Motion"
+   },
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 31.99,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 60.0,
+    "premium": 250.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental",
+    "premium": "Clubs Car Rental"
+   },
+   "loop": {
+    "cats": {
+     "intermedio": 11.73,
+     "grande": 16.4,
+     "suv": 21.08,
+     "suv_grande": 35.09,
+     "van": 35.09,
+     "premium": 49.12
+    },
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "incl": {}
+   },
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "centro": {
+    "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
+    "agencies": [
+     {
+      "name": "Hertz",
+      "type": "Grande",
+      "rating": 8.9,
+      "google": {
+       "rating": 3.5,
+       "reviews": 4782,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 75.0,
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Enterprise",
+      "type": "Grande",
+      "rating": 8.8,
+      "google": {
+       "rating": 4.4,
+       "reviews": 7757,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 76.0,
+       "van": 109.0,
+       "premium": 80.0
+      }
+     },
+     {
+      "name": "SIXT",
+      "type": "Grande",
+      "rating": 8.5,
+      "google": {
+       "rating": 4.3,
+       "reviews": 12842,
+       "address": "Rental Car Center, 3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 113.0,
+       "van": 78.0,
+       "premium": 108.0
+      }
+     },
+     {
+      "name": "Avis",
+      "type": "Grande",
+      "rating": 7.8,
+      "google": {
+       "rating": 4.1,
+       "reviews": 12635,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 131.0,
+       "van": 114.0,
+       "premium": 78.0
+      }
+     },
+     {
+      "name": "Thrifty",
+      "type": "Grande",
+      "rating": 8.1,
+      "google": null,
+      "cats": {
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Dollar",
+      "type": "Grande",
+      "rating": 8.2,
+      "google": {
+       "rating": 2.8,
+       "reviews": 1677,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "van": 79.0
+      }
+     },
+     {
+      "name": "Payless",
+      "type": "Grande",
+      "rating": null,
+      "google": null,
+      "cats": {
+       "van": 93.0
+      }
+     },
+     {
+      "name": "Budget",
+      "type": "Grande",
+      "rating": 7.4,
+      "google": {
+       "rating": 3.3,
+       "reviews": 739,
+       "address": "3900 NW 25th St"
+      },
+      "cats": {
+       "suv_grande": 131.0,
+       "van": 114.0,
+       "premium": 96.0
+      }
+     }
+    ],
+    "categoryMin": {
+     "suv_grande": 75.0,
+     "van": 78.0,
+     "premium": 78.0
+    },
+    "categoryWho": {
+     "suv_grande": "Hertz",
+     "van": "SIXT",
+     "premium": "Avis"
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 29.0,
+      "suv_grande": 55.0,
+      "van": 46.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "York Car Rental",
+      "grande": "NextCar",
+      "suv": "Mex Rent A Car",
+      "suv_grande": "Thrifty",
+      "van": "NextCar",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74,
+      "van": 60.0,
+      "premium": 250.0
+     },
+     "loop": {
+      "intermedio": 11.73,
+      "grande": 16.4,
+      "suv": 21.08,
+      "suv_grande": 35.09,
+      "van": 35.09,
+      "premium": 49.12
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "search": {
+    "location": "Aeropuerto de Miami (MIA)",
+    "from": "2027-06-18",
+    "to": "2027-06-19",
+    "days": 1,
+    "time": "10:00"
+   },
+   "source": "KAYAK y web de cada rentadora",
+   "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
+   "agencies": [
+    {
+     "name": "Green Motion",
+     "type": "Local",
+     "rating": 6.9,
+     "google": {
+      "rating": 3.0,
+      "reviews": 3782,
+      "address": "4111 NW 27th St"
+     },
+     "cats": {
+      "suv_grande": 59.0,
+      "premium": 58.0
+     }
+    },
+    {
+     "name": "U-Save",
+     "type": "Local",
+     "rating": 6.1,
+     "google": {
+      "rating": 3.1,
+      "reviews": 3502,
+      "address": "Miami International Airport"
+     },
+     "cats": {
+      "suv_grande": 64.0,
+      "van": 74.0,
+      "premium": 63.0
+     }
+    },
+    {
+     "name": "Mex Rent A Car",
+     "type": "Local",
+     "rating": 5.5,
+     "google": null,
+     "cats": {
+      "intermedio": 27.0,
+      "van": 59.0
+     }
+    },
+    {
+     "name": "NextCar",
+     "type": "Local",
+     "rating": 6.7,
+     "google": {
+      "rating": 4.5,
+      "reviews": 4413,
+      "address": "4101 NW 28th St"
+     },
+     "cats": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 41.0,
+      "suv_grande": 57.0,
+      "van": 46.0
+     }
+    },
+    {
+     "name": "Autounion",
+     "type": "Local",
+     "rating": 5.6,
+     "google": null,
+     "cats": {
+      "economico": 32.0,
+      "compacto": 33.0,
+      "intermedio": 36.0,
+      "grande": 53.0,
+      "suv": 53.0,
+      "van": 71.0
+     }
+    },
+    {
+     "name": "FlexWays",
+     "type": "Local",
+     "rating": 6.8,
+     "google": null,
+     "cats": {
+      "economico": 35.0,
+      "compacto": 35.0,
+      "intermedio": 38.0,
+      "grande": 41.0,
+      "suv": 49.0
+     }
+    },
+    {
+     "name": "Surprice",
+     "type": "Local",
+     "rating": 5.4,
+     "google": null,
+     "cats": {
+      "economico": 38.0,
+      "compacto": 41.0,
+      "intermedio": 44.0
+     }
+    },
+    {
+     "name": "Routes",
+     "type": "Local",
+     "rating": 5.6,
+     "google": null,
+     "cats": {
+      "economico": 46.0,
+      "compacto": 43.0,
+      "intermedio": 46.0
+     }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {
+      "economico": 43.0,
+      "compacto": 43.0,
+      "intermedio": 43.0,
+      "grande": 47.0,
+      "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 26.64,
+       "compacto": 26.64,
+       "intermedio": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Total de 1 día en rentcar.rent (pago en mostrador). Es la misma tarifa en todas las quincenas de 2027.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Fox",
+     "type": "Local",
+     "rating": 7.6,
+     "google": {
+      "rating": 2.9,
+      "reviews": 6455,
+      "address": "3275 NW 24th Street Rd"
+     },
+     "cats": {
+      "economico": 50.0,
+      "compacto": 45.0,
+      "intermedio": 46.0,
+      "grande": 47.0,
+      "suv_grande": 64.0,
+      "van": 67.0
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {
+      "economico": 45.0,
+      "compacto": 45.0,
+      "intermedio": 45.0,
+      "grande": 49.0,
+      "suv": 54.0,
+      "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Total de 1 día en su web; incluye SLI, CDW y robo (franquicia $1000). Es la misma tarifa en todas las fechas de 2027 que revisé.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Zezgo",
+     "type": "Local",
+     "rating": 6.3,
+     "google": {
+      "rating": 3.8,
+      "reviews": 3794,
+      "address": ""
+     },
+     "cats": {
+      "compacto": 45.0,
+      "intermedio": 47.0,
+      "van": 91.0
+     }
+    },
+    {
+     "name": "Europcar",
+     "type": "Grande",
+     "rating": 6.0,
+     "google": null,
+     "cats": {
+      "economico": 52.0,
+      "compacto": 47.0,
+      "intermedio": 47.0,
+      "grande": 49.0,
+      "suv": 54.0,
+      "suv_grande": 67.0,
+      "van": 70.0
+     }
+    },
+    {
+     "name": "Ace",
+     "type": "Local",
+     "rating": 6.7,
+     "google": {
+      "rating": 4.0,
+      "reviews": 4693,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "economico": 53.0,
+      "compacto": 50.0,
+      "intermedio": 51.0,
+      "grande": 52.0,
+      "suv_grande": 70.0,
+      "van": 69.0
+     }
+    },
+    {
+     "name": "RightCars",
+     "type": "Local",
+     "rating": 5.2,
+     "google": null,
+     "cats": {
+      "economico": 52.0,
+      "compacto": 52.0,
+      "intermedio": 52.0,
+      "grande": 52.0
+     }
+    },
+    {
+     "name": "Thrifty",
+     "type": "Grande",
+     "rating": 8.1,
+     "google": null,
+     "cats": {
+      "suv_grande": 69.0,
+      "van": 63.0,
+      "premium": 71.0
+     }
+    },
+    {
+     "name": "Dollar",
+     "type": "Grande",
+     "rating": 8.2,
+     "google": {
+      "rating": 2.8,
+      "reviews": 1677,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 69.0,
+      "van": 63.0,
+      "premium": 71.0
+     }
+    },
+    {
+     "name": "Easirent",
+     "type": "Local",
+     "rating": 5.6,
+     "google": null,
+     "cats": {
+      "economico": 65.0
+     }
+    },
+    {
+     "name": "Hertz",
+     "type": "Grande",
+     "rating": 8.9,
+     "google": {
+      "rating": 3.5,
+      "reviews": 4782,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 78.0,
+      "van": 89.0,
+      "premium": 71.0
+     }
+    },
+    {
+     "name": "Payless",
+     "type": "Grande",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "van": 73.0
+     }
+    },
+    {
+     "name": "Drivemore by Easirent",
+     "type": "Local",
+     "rating": null,
+     "google": null,
+     "cats": {
+      "economico": 75.0
+     }
+    },
+    {
+     "name": "Budget",
+     "type": "Grande",
+     "rating": 7.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 739,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 89.0,
+      "van": 77.0,
+      "premium": 82.0
+     }
+    },
+    {
+     "name": "Alamo",
+     "type": "Grande",
+     "rating": 9.4,
+     "google": {
+      "rating": 4.3,
+      "reviews": 10059,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "van": 82.0,
+      "premium": 90.0
+     }
+    },
+    {
+     "name": "Avis",
+     "type": "Grande",
+     "rating": 7.8,
+     "google": {
+      "rating": 4.1,
+      "reviews": 12635,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "premium": 84.0
+     }
+    },
+    {
+     "name": "Enterprise",
+     "type": "Grande",
+     "rating": 8.8,
+     "google": {
+      "rating": 4.4,
+      "reviews": 7757,
+      "address": "3900 NW 25th St"
+     },
+     "cats": {
+      "suv_grande": 91.0,
+      "van": 92.0,
+      "premium": 92.0
+     }
+    },
+    {
+     "name": "NU Car",
+     "type": "Local",
+     "rating": 5.9,
+     "google": {
+      "rating": 1.5,
+      "reviews": 1366,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web no ofrece alquileres de 1 día: con 1 día dice 'No Vehicle available' (con 3 días sí muestra autos).",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Capital Rent A Car",
+     "type": "Local",
+     "rating": 4.4,
+     "google": {
+      "rating": 3.3,
+      "reviews": 298,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {},
+      "note": "Su web muestra la flota sin tarifas para alquileres de 1 día en estas fechas (en enero solo el convertible).",
       "centro": "",
       "incl": {}
      }
@@ -12341,17 +12480,17 @@
     "compacto": 15.0,
     "intermedio": 15.0,
     "grande": 19.0,
-    "suv": 29.0,
+    "suv": 41.0,
     "suv_grande": 57.0,
     "van": 46.0,
-    "premium": 57.0
+    "premium": 58.0
    },
    "categoryWho": {
     "economico": "NextCar",
     "compacto": "NextCar",
     "intermedio": "NextCar",
     "grande": "NextCar",
-    "suv": "Mex Rent A Car",
+    "suv": "NextCar",
     "suv_grande": "NextCar",
     "van": "NextCar",
     "premium": "Green Motion"
@@ -12384,7 +12523,7 @@
     "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
     "incl": {}
    },
-   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
+   "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
    "centro": {
     "source": "KAYAK (sucursales a menos de 2 millas del centro, sin aeropuerto)",
     "agencies": [
@@ -12415,7 +12554,7 @@
       "cats": {
        "suv_grande": 89.0,
        "van": 110.0,
-       "premium": 89.0
+       "premium": 93.0
       }
      },
      {
@@ -12488,9 +12627,9 @@
        "address": "Rental Car Center, 3900 NW 25th St"
       },
       "cats": {
-       "suv_grande": 264.0,
-       "van": 209.0,
-       "premium": 236.0
+       "suv_grande": 305.0,
+       "van": 241.0,
+       "premium": 272.0
       }
      }
     ],
@@ -12505,7 +12644,47 @@
      "premium": "Avis"
     }
    },
-   "history": []
+   "history": [
+    {
+     "date": "2026-12-17",
+     "categoryMin": {
+      "economico": 15.0,
+      "compacto": 15.0,
+      "intermedio": 15.0,
+      "grande": 19.0,
+      "suv": 29.0,
+      "suv_grande": 57.0,
+      "van": 46.0,
+      "premium": 57.0
+     },
+     "categoryWho": {
+      "economico": "NextCar",
+      "compacto": "NextCar",
+      "intermedio": "NextCar",
+      "grande": "NextCar",
+      "suv": "Mex Rent A Car",
+      "suv_grande": "NextCar",
+      "van": "NextCar",
+      "premium": "Green Motion"
+     },
+     "categoryMinDirect": {
+      "economico": 26.64,
+      "compacto": 26.64,
+      "intermedio": 26.64,
+      "grande": 31.99,
+      "suv": 37.34,
+      "suv_grande": 58.74
+     },
+     "loop": {
+      "intermedio": 11.73,
+      "grande": 16.4,
+      "suv": 21.08,
+      "suv_grande": 35.09,
+      "van": 35.09,
+      "premium": 49.12
+     }
+    }
+   ]
   },
   {
    "date": "2026-12-17",
