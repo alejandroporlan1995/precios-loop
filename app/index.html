@@ -244,6 +244,32 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 @media(display-mode:standalone){.inst{display:none!important}}
 @media(max-width:430px){.hd .tt{display:none}}@media(max-width:380px){.big b{font-size:28px}}
 @media(min-width:721px){h1{font-size:28px}}
+/* Computadora: más ancho y más grande */
+@media(min-width:900px){
+  .wrap{max-width:1240px;padding:0 32px}
+  body{font-size:17px}
+  .hd{min-height:72px}.hd img{height:48px}.hd .tt b{font-size:17px}.hd .tt span{font-size:13px}
+  .ctx{font-size:14px;min-height:44px;padding:0 16px}
+  .chips{flex-wrap:wrap;overflow:visible;margin:0;padding:2px 0 14px}
+  .chips button{min-height:42px;font-size:15px;padding:0 18px}
+  main{padding-top:26px}
+  h1{font-size:32px}.sub{font-size:15px}h2{font-size:21px}
+  .hero{grid-template-columns:1fr 1fr 1.3fr}
+  .loopc{grid-column:auto}
+  .big b{font-size:42px}.loopc .tx b{font-size:32px}.loopc .pos{width:84px;height:84px}.loopc .pos b{font-size:30px}
+  .tb{font-size:15px}.tb th,.tb td{padding:12px 14px}.tb thead th{font-size:13px}
+  .tb th:first-child,.tb td:first-child{max-width:240px}
+  .rk{padding:14px 20px}.rk .v{font-size:19px}
+  #rList,.sheet .list{max-width:900px}
+  .vs{grid-template-columns:repeat(auto-fill,minmax(360px,1fr));align-items:start}
+  #s-cmp .seg{display:inline-flex}
+  #quin{grid-template-columns:repeat(auto-fill,minmax(480px,1fr));align-items:start}
+  .acc{max-width:900px}
+  .tabbar .wrap{max-width:760px}
+  .tabbar button{font-size:13px;flex-direction:row;gap:8px;min-height:50px}
+  .sheet .wrap.body{max-width:1100px}
+  .inst{max-width:900px}
+}
 </style>
 </head>
 <body>
@@ -502,7 +528,7 @@ function renderCmp(){
   const L0=latest();if(!L0)return;const s=cmpSrc(),k=cat,E=L0.estimate||{};
   document.querySelectorAll("#vSort button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===vSort));
   // fechas: la búsqueda del día + todas las del calendario desde hoy
-  const today=iso(new Date()),dl=[{i:-1,l:`${fshort(L0.search.from)} · del día`}].concat(cal.map((e,i)=>({e,i})).filter(({e})=>e.kind==="cal"&&e.search.from>=today).map(({e,i})=>({i,l:fshort(e.search.from)+(pd(e.search.from).getFullYear()!==pd(today).getFullYear()?" "+String(pd(e.search.from).getFullYear()).slice(2):"")})));
+  const today=iso(new Date()),dl=[{i:-1,l:`${fshort(L0.search.from)} · del día`}].concat(cal.map((e,i)=>({e,i})).filter(({e})=>e.kind==="cal"&&e.search.from>=today&&!(e.search.from===L0.search.from&&e.search.to===L0.search.to)).map(({e,i})=>({i,l:fshort(e.search.from)+(pd(e.search.from).getFullYear()!==pd(today).getFullYear()?" "+String(pd(e.search.from).getFullYear()).slice(2):"")})));
   if(!dl.some(d=>d.i===cmpI))cmpI=-1;
   $("vDates").innerHTML=dl.map(d=>`<button data-i="${d.i}" aria-pressed="${d.i===cmpI}">${esc(d.l)}</button>`).join("");
   const on=$("vDates").querySelector("[aria-pressed=true]");on&&on.scrollIntoView({block:"nearest",inline:"center"});
