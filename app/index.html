@@ -1,649 +1,517 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Precios Loop</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0b4f8a">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Precios Loop">
-<meta name="claude:search" content="Tablero de precios de la competencia para una rentadora de autos en Miami, separado por categoría de auto, aeropuerto o centro, y fuente (KAYAK o la web de cada rentadora). Muestra el más barato de cada categoría, un ranking por agencia, la comparación con las tarifas propias, comentarios por rentadora y la evolución diaria.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e9ebf0);--mute:light-dark(#5d6372,#9aa1b0);--line:light-dark(#e6e8ec,#262b35);--soft:light-dark(#f5f6f8,#161a22);--blue:light-dark(#0b4f8a,#5aa9f0);--blue2:light-dark(#e7f0f9,#14263b);--red:light-dark(#c1121f,#ff6b75);--red2:light-dark(#fdecee,#3a1519);--green:light-dark(#1d7a3e,#5fd08b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:700;line-height:1.1;margin:0}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-section{padding:44px 0}
-h2{font-size:clamp(24px,3vw,30px);margin-bottom:6px}
-.sub{color:var(--mute);margin:0 0 22px;max-width:70ch}
-button,select{font:inherit}
-:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-.num{font-variant-numeric:tabular-nums}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-<style>
-/* ---- modo app ---- */
-.top{padding-top:env(safe-area-inset-top)}
-.appbar{display:none}
-.inst{display:none;margin-top:14px;min-height:36px;padding:0 14px;border-radius:99px;border:1px solid rgb(255 255 255/.5);background:transparent;color:#fff;font-weight:600;font-size:14px;cursor:pointer}
-.inst.on{display:inline-flex;align-items:center;gap:6px}
-.iostip{display:none;background:var(--blue2);color:var(--ink);font-size:14px;padding:10px 14px;border-radius:12px;margin:12px 0 0;line-height:1.4}
-.iostip.on{display:block}.iostip button{float:right;border:0;background:none;font-size:18px;color:var(--mute);cursor:pointer}
-.offl{display:none;position:sticky;top:0;z-index:30;background:#8a5a00;color:#fff;font-size:13px;text-align:center;padding:6px 10px}
-.offl.on{display:block}
-@media(max-width:700px){
-  .views{display:none!important}.top .wrap:has(.views){padding-bottom:18px!important}
-  .appbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--bg);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom));gap:6px;box-shadow:0 -4px 16px rgb(0 0 0/.06)}
-  .appbar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;border:0;border-radius:12px;background:none;color:var(--mute);font:600 12px Inter,sans-serif;cursor:pointer}
-  .appbar button svg{width:24px;height:24px}
-  .appbar button[aria-selected=true]{color:var(--blue);background:var(--blue2)}
-  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+:root{
+  --teal:#12a89e;--teal2:#e3f5f3;--teal-d:#0c7d75;
+  --orange:#dc5a24;--orange2:#fdeee6;
+  --ink:#1d2a32;--mute:#66737c;--line:#e3e8eb;--bg:#f3f6f7;--card:#fff;
+  --green:#14834f;--green2:#e2f4ea;--red:#c9372c;--red2:#fbe7e5;
+  --r:18px;--safe-b:env(safe-area-inset-bottom);
 }
-@media(display-mode:standalone){.inst,.iostip{display:none!important}body{overscroll-behavior-y:contain}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Inter,system-ui,-apple-system,sans-serif}
+button{font:inherit;color:inherit}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px}
+
+/* Encabezado */
+header{position:sticky;top:0;z-index:30;background:rgb(255 255 255/.94);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.hd{display:flex;align-items:center;gap:12px;min-height:60px}
+.hd img{height:38px;width:auto;display:block}
+.hd .tt{display:flex;flex-direction:column;line-height:1.15;border-left:1px solid var(--line);padding-left:12px}
+.hd .tt b{font-size:15px;font-weight:700}
+.hd .tt span{font-size:12px;color:var(--mute)}
+.ctx{margin-left:auto;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:13px;font-weight:600;white-space:nowrap}
+.ctx svg{width:18px;height:18px;color:var(--teal-d)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px 16px 12px;margin:0 -16px}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:38px;padding:0 15px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px;font-weight:600;color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.chips button:disabled{opacity:.4}
+
+/* Pantallas */
+main{padding:18px 0 calc(96px + var(--safe-b))}
+.screen[hidden]{display:none}
+h1{font-size:24px;line-height:1.2;margin:4px 0 4px;font-weight:800;letter-spacing:-.01em}
+.sub{color:var(--mute);font-size:14px;margin:0 0 16px}
+h2{font-size:18px;margin:26px 0 10px;font-weight:700}
+.card{background:var(--card);border-radius:var(--r);border:1px solid var(--line);padding:18px}
+.stack{display:grid;gap:12px}
+
+/* Tarjetas grandes */
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.big{padding:16px 18px}
+.big small{display:block;font-size:13px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.big b{display:block;font-size:34px;line-height:1.1;font-weight:800;margin:6px 0 4px}
+.big span{font-size:14px;color:var(--mute)}
+.big.lo b{color:var(--green)}.big.hi b{color:var(--red)}
+.loopc{grid-column:1/-1;display:flex;align-items:center;gap:16px;background:var(--teal2);border-color:transparent}
+.loopc .pos{flex:none;width:70px;height:70px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.loopc .pos b{font-size:26px;font-weight:800;color:var(--teal-d)}
+.loopc .pos span{font-size:11px;color:var(--mute);margin-top:3px}
+.loopc .tx small{font-size:13px;color:var(--teal-d);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.loopc .tx b{display:block;font-size:26px;font-weight:800;margin:2px 0}
+.loopc .tx span{font-size:14px}
+.loopc.none{background:#fff;border-color:var(--line)}
+.loopc.none .tx span{color:var(--mute)}
+
+/* Lista de categorías */
+.list{background:var(--card);border-radius:var(--r);border:1px solid var(--line);overflow:hidden}
+.li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);width:100%;text-align:start;background:none;border-left:0;border-right:0;border-top:0;cursor:pointer}
+.li:last-child{border-bottom:0}
+.li[aria-pressed=true]{background:var(--teal2)}
+.li .n b{display:block;font-size:16px}
+.li .n span{display:block;font-size:13px;color:var(--mute)}
+.li .p{text-align:end;font-weight:800;font-size:18px;color:var(--green)}
+.li .p small{display:block;font-size:11px;color:var(--mute);font-weight:600}
+.li .lp{text-align:end;min-width:78px}
+.li .lp b{display:block;font-size:15px}
+.li .lp span{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-top:2px}
+.up{background:var(--red2);color:var(--red)}.ok{background:var(--green2);color:var(--green)}.na{color:var(--mute)}
+.colhead{display:grid;grid-template-columns:1fr auto auto;gap:12px;padding:0 16px 6px;font-size:12px;color:var(--mute);font-weight:600}
+.colhead span:nth-child(2){text-align:end}.colhead span:nth-child(3){min-width:78px;text-align:end}
+
+details.sum{margin-top:16px}
+details.sum summary{cursor:pointer;font-weight:600;color:var(--teal-d);list-style:none;display:flex;align-items:center;gap:6px;min-height:44px}
+details.sum summary::-webkit-details-marker{display:none}
+details.sum summary:before{content:"▸";transition:transform .2s}
+details.sum[open] summary:before{transform:rotate(90deg)}
+details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
+
+/* Ranking */
+.seg{display:inline-flex;background:#e7ecee;border-radius:12px;padding:3px;gap:2px;margin:0 0 12px}
+.seg button{min-height:36px;padding:0 14px;border:0;border-radius:9px;background:none;cursor:pointer;font-size:14px;font-weight:600;color:var(--mute)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgb(0 0 0/.1)}
+.rk{display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.rk:last-child{border-bottom:0}
+.rk .i{font-size:13px;color:var(--mute);font-weight:700;text-align:center}
+.rk .n{min-width:0}
+.rk .n b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rk .n span{font-size:12px;color:var(--mute)}
+.rk .n .g{color:#b7791f;font-weight:600}
+.rk .bar{height:6px;border-radius:9px;background:#edf1f3;margin-top:6px;overflow:hidden}
+.rk .bar i{display:block;height:100%;background:#9fb4bf;border-radius:9px}
+.rk .v{font-weight:800;font-size:17px;text-align:end}
+.rk.me{background:var(--teal2)}.rk.me .n b{color:var(--teal-d);font-weight:800}.rk.me .bar i{background:var(--teal)}
+.rk.lo .v{color:var(--green)}.rk.lo .bar i{background:var(--green)}
+.rk.hi .v{color:var(--red)}.rk.hi .bar i{background:var(--red)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-left:6px;vertical-align:1px}
+.tag.lo{background:var(--green2);color:var(--green)}.tag.hi{background:var(--red2);color:var(--red)}
+.rk.gap{display:block;text-align:center;font-size:13px;color:var(--mute);padding:6px}
+.more{display:block;width:100%;min-height:48px;margin-top:12px;border-radius:14px;border:1px solid var(--line);background:#fff;font-weight:600;cursor:pointer}
+.note{font-size:13px;color:var(--mute);margin:12px 2px 0;line-height:1.5}
+
+/* Calendario */
+.mnav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px}
+.mnav h1{margin:0;text-align:center}
+.mnav h1 small{display:block;font-size:14px;color:var(--mute);font-weight:600}
+.mnav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;cursor:pointer;flex:none}
+.mnav button:disabled{opacity:.3}
+.months{margin:0 0 16px}
+.months button{min-height:34px;font-size:13px}
+.qcard{padding:0;overflow:hidden}
+.qh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#fafcfc;border-bottom:1px solid var(--line)}
+.qh b{font-size:17px}
+.qh span{font-size:13px;color:var(--mute)}
+.qrow{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line)}
+.qrow:last-of-type{border-bottom:0}
+.qrow.sel{background:var(--teal2)}
+.qrow .n{font-weight:600;font-size:15px}
+.qrow .n small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.qrow .p{text-align:end;font-weight:800;color:var(--green)}
+.qrow .lp{text-align:end;min-width:74px;font-size:14px;font-weight:700}
+.qrow .lp small{display:block;font-size:11px;font-weight:700}
+.qopen{display:block;width:100%;min-height:50px;border:0;border-top:1px solid var(--line);background:#fff;color:var(--teal-d);font-weight:700;cursor:pointer}
+.empty{color:var(--mute);font-size:15px;padding:18px;text-align:center}
+
+/* Panel de detalle */
+.sheet{position:fixed;inset:0;z-index:60;background:var(--bg);overflow-y:auto;transform:translateY(100%);transition:transform .28s ease;padding-bottom:calc(30px + var(--safe-b))}
+.sheet.on{transform:none}
+.sheet .sh{position:sticky;top:0;z-index:2;background:rgb(255 255 255/.96);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.sheet .sh .wrap{display:flex;align-items:center;gap:10px;min-height:58px}
+.sheet .sh b{font-size:16px}
+.sheet .sh button{margin-left:auto;min-height:40px;padding:0 16px;border-radius:99px;border:0;background:var(--teal);color:#fff;font-weight:700;cursor:pointer}
+.sheet .wrap.body{padding-top:16px}
+
+/* Ajustes */
+.dlg{position:fixed;inset:0;z-index:70;display:none;align-items:flex-end;justify-content:center;background:rgb(15 25 30/.4)}
+.dlg.on{display:flex}
+.dlg .box{width:100%;max-width:560px;background:#fff;border-radius:22px 22px 0 0;padding:20px 18px calc(20px + var(--safe-b))}
+.dlg h3{margin:0 0 4px;font-size:19px}
+.dlg .opt{margin:16px 0 0}
+.dlg .opt>span{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:6px}
+.dlg .seg{display:flex;margin:0}
+.dlg .seg button{flex:1;min-height:44px}
+.dlg .opt p{font-size:13px;color:var(--mute);margin:6px 2px 0}
+.dlg .done{display:block;width:100%;min-height:50px;margin-top:22px;border:0;border-radius:14px;background:var(--teal);color:#fff;font-weight:700;font-size:16px;cursor:pointer}
+
+/* Más */
+.acc{background:#fff;border:1px solid var(--line);border-radius:var(--r);margin:0 0 12px;overflow:hidden}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px;min-height:60px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .ic{flex:none;width:38px;height:38px;border-radius:12px;background:var(--teal2);color:var(--teal-d);display:flex;align-items:center;justify-content:center;font-size:18px}
+.acc summary b{display:block}
+.acc summary span{display:block;font-size:13px;color:var(--mute)}
+.acc summary:after{content:"›";margin-left:auto;font-size:24px;color:var(--mute);transition:transform .2s}
+.acc[open] summary:after{transform:rotate(90deg)}
+.acc .in{padding:0 16px 16px}
+.vs{display:grid;gap:10px}
+.vsr{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.vsr.me{background:var(--teal2);border-color:transparent}
+.vsr .t{display:flex;justify-content:space-between;gap:8px;font-weight:700}
+.vsr .g4{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.vsr .g4 div small{display:block;font-size:11px;color:var(--mute);font-weight:600}
+.vsr .g4 div b{font-size:15px}
+.vsr p{font-size:13px;color:var(--mute);margin:8px 0 0}
+.gl{display:grid;gap:2px}
+.gr{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.gr:last-child{border-bottom:0}
+.gr .n{font-weight:600}.gr .n small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.gr .r{font-weight:800;color:#b7791f;text-align:end}.gr .r.lo{color:var(--red)}
+.gr .c{grid-column:1/-1;font-size:12px;color:var(--mute)}
+.gr.me .n{color:var(--teal-d)}
+.chg div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.chg div:last-child{border-bottom:0}
+.chg .u{color:var(--red);font-weight:600}.chg .d{color:var(--green);font-weight:600}
+.mxw{overflow-x:auto;margin:0 -16px;padding:0 16px}
+.mx{border-collapse:collapse;font-size:13px;min-width:100%}
+.mx th,.mx td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap}
+.mx th:first-child,.mx td:first-child{text-align:start;position:sticky;left:0;background:#fff}
+.mx th{color:var(--mute);font-weight:600}
+.mx th.sel{color:var(--teal-d)}
+.mx td.b{color:var(--green);font-weight:800}.mx td.w{color:var(--red);font-weight:800}
+.mx tr.me td{background:var(--teal2)}
+.hl div{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+
+/* Barra de abajo */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgb(255 255 255/.97);border-top:1px solid var(--line);padding:6px 8px calc(6px + var(--safe-b))}
+.tabbar .wrap{display:flex;gap:4px;padding:0}
+.tabbar button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:54px;border:0;border-radius:14px;background:none;color:var(--mute);font-size:12px;font-weight:600;cursor:pointer}
+.tabbar svg{width:24px;height:24px}
+.tabbar button[aria-selected=true]{color:var(--teal-d)}
+.tabbar button[aria-selected=true] svg{background:var(--teal2);border-radius:10px;padding:2px 10px;width:44px;height:28px;box-sizing:border-box}
+
+.inst{display:none;align-items:center;gap:10px;margin:0 0 16px;padding:12px 14px;border-radius:16px;background:var(--orange2);font-size:14px}
+.inst.on{display:flex}
+.inst button{margin-left:auto;flex:none;min-height:38px;padding:0 14px;border-radius:99px;border:0;background:var(--orange);color:#fff;font-weight:700;cursor:pointer}
+.inst .x{background:none;color:var(--mute);padding:0 6px;font-size:20px;margin-left:0}
+.offl{display:none;background:#8a5a00;color:#fff;font-size:13px;text-align:center;padding:6px 10px}
+.offl.on{display:block}
+@media(display-mode:standalone){.inst{display:none!important}}
+@media(max-width:430px){.hd .tt{display:none}}@media(max-width:380px){.big b{font-size:28px}}
+@media(min-width:721px){h1{font-size:28px}}
 </style>
 </head>
 <body>
 <div class="offl" id="offl">Sin conexión: estás viendo los últimos precios guardados.</div>
-<nav class="appbar" id="appbar" aria-label="Secciones"><button data-v="hoy" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Búsqueda del día</button><button data-v="cal" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendario</button></nav>
-
-<style>
-.top{background:var(--blue);color:#fff}
-.top .wrap{padding-block:28px 30px}
-.eyebrow{font-size:14px;opacity:.85;margin:0 0 8px}
-.top h1{font-size:clamp(30px,4.4vw,46px);max-width:24ch}
-@media(max-width:600px){.top .wrap{padding-block:20px 22px}.top h1{font-size:25px;line-height:1.15}.top .meta{font-size:13px}.eyebrow{font-size:12px}section{padding:30px 0}h2{font-size:22px}.sub{font-size:14px}}
-.top .meta{margin:12px 0 0;opacity:.9;font-size:15px}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 2px 10px rgb(0 0 0/.04)}
-.bar .wrap{display:flex;flex-direction:column;gap:10px;padding-block:12px}
-.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
-.pills button{flex:none;min-height:40px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:500}
-.pills button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.ctl{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center}
-.seg{display:inline-flex;background:var(--soft);border-radius:10px;padding:3px;gap:2px}
-.seg button{min-height:36px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--mute);cursor:pointer;font-size:14px;font-weight:500}
-.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgb(0 0 0/.12)}
-.seg button:disabled{opacity:.4;cursor:not-allowed}
-.lbl{font-size:13px;color:var(--mute);margin-right:6px}
-.views{display:flex;gap:6px;margin-top:20px;flex-wrap:wrap}
-.views button{min-height:42px;padding:0 18px;border-radius:10px 10px 0 0;border:0;background:rgb(255 255 255/.16);color:#fff;cursor:pointer;font-weight:600;font-size:15px}
-.views button[aria-selected=true]{background:var(--bg);color:var(--ink)}
-.top .wrap:has(.views){padding-bottom:0}
-.nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
-.nav a{color:var(--mute);text-decoration:none}.nav a:hover{color:var(--blue)}
-@media(max-width:700px){.nav{display:none}.bar .wrap{gap:8px;padding-block:8px}.ctl{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}.ctl::-webkit-scrollbar{display:none}.ctl>span{flex:none}.lbl{display:none}.seg button{padding:0 10px;min-height:34px;font-size:13px;white-space:nowrap}.pills button{min-height:36px;padding:0 13px;font-size:14px}}
-</style>
-<header class="top"><div class="wrap">
-  <p class="eyebrow">Loop Rent a Car · Precios de la competencia en Miami</p>
-  <h1 id="title">Cargando los precios de hoy…</h1>
-  <p class="meta" id="meta"></p>
-  <h1 id="ctitle" hidden>Calendario de precios por quincena</h1>
-  <p class="meta" id="cmeta" hidden>Retiro el 5 y el 18 de cada mes a las 10:00, por 1 día. Elegí el mes que querés ver.</p>
-  <button class="inst" id="instBtn" type="button">⬇ Instalar la app</button>
-  <div class="iostip" id="iostip"><button aria-label="Cerrar" id="iosx">×</button>Para instalar la app en tu iPhone: tocá el botón <b>Compartir</b> de Safari y después <b>Agregar a inicio</b>.</div>
-  <div class="views" id="views" role="tablist" aria-label="Vista"><button role="tab" data-v="hoy" aria-selected="true">Búsqueda del día</button><button role="tab" data-v="cal" aria-selected="false">Calendario por mes</button></div>
-</div></header>
-<div class="bar"><div class="wrap">
-  <div class="pills" id="pills" role="group" aria-label="Categoría de auto"></div>
-  <div class="ctl">
-    <span><span class="lbl">Retiro</span><span class="seg" id="tLoc"><button data-v="aeropuerto" aria-pressed="true">Aeropuerto</button><button data-v="centro" aria-pressed="false">Centro</button></span></span>
-    <span><span class="lbl">Mostrar</span><span class="seg" id="tFin"><button data-v="pub" aria-pressed="true">Precio publicado</button><button data-v="fin" aria-pressed="false">Final estimado</button></span></span>
-    <span><span class="lbl">Precios de</span><span class="seg" id="tSrc"><button data-v="kayak" aria-pressed="true">KAYAK</button><button data-v="directo" aria-pressed="false">Web de cada rentadora</button></span></span>
-    <nav class="nav" id="nav"><a href="#ranking">Ranking</a><a href="#comparar">KAYAK vs web</a><a href="#google">Google</a><a href="#historial">Historial</a><a href="#mapa">Mapa completo</a></nav>
+<header>
+  <div class="wrap">
+    <div class="hd">
+      <img src="logo.png" alt="Loop Rent a Car">
+      <div class="tt"><b>Precios</b><span>Competencia en Miami</span></div>
+      <button class="ctx" id="ctxBtn" type="button" aria-label="Cambiar ajustes de precios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span id="ctxTxt">Aeropuerto · KAYAK</span></button>
+    </div>
+    <div class="chips" id="cats" role="group" aria-label="Categoría de auto"></div>
   </div>
+</header>
+
+<main class="wrap">
+  <div class="inst" id="inst"><span id="instTxt">Instalá la app en tu celular para tenerla a mano.</span><button id="instBtn" type="button">Instalar</button><button class="x" id="instX" type="button" aria-label="Cerrar">×</button></div>
+
+  <!-- HOY -->
+  <section class="screen" id="s-hoy">
+    <h1 id="hTitle">Cargando…</h1>
+    <p class="sub" id="hSub"></p>
+    <div class="hero" id="hero"></div>
+    <h2>Todas las categorías</h2>
+    <div class="colhead"><span>Categoría</span><span>Más barato</span><span>Loop</span></div>
+    <div class="list" id="catList"></div>
+    <details class="sum" id="sumBox"><summary>Ver el resumen de la búsqueda</summary><p id="sumTxt"></p></details>
+  </section>
+
+  <!-- RANKING -->
+  <section class="screen" id="s-rank" hidden>
+    <h1 id="rTitle">Ranking</h1>
+    <p class="sub" id="rSub"></p>
+    <div class="seg" id="rFilter"><button data-v="all" aria-pressed="true">Todas</button><button data-v="Local">Locales</button><button data-v="Grande">Cadenas</button></div>
+    <div class="list" id="rList"></div>
+    <button class="more" id="rMore" type="button" hidden></button>
+    <p class="note" id="rNote"></p>
+  </section>
+
+  <!-- CALENDARIO -->
+  <section class="screen" id="s-cal" hidden>
+    <div class="mnav"><button id="mPrev" type="button" aria-label="Mes anterior">‹</button><h1 id="mTitle"></h1><button id="mNext" type="button" aria-label="Mes siguiente">›</button></div>
+    <div class="chips months" id="months" role="group" aria-label="Mes"></div>
+    <p class="sub" id="cSub"></p>
+    <div class="stack" id="quin"></div>
+  </section>
+
+  <!-- MÁS -->
+  <section class="screen" id="s-mas" hidden>
+    <h1>Más información</h1>
+    <p class="sub">Comparaciones y detalles de la búsqueda del día.</p>
+    <details class="acc"><summary><span class="ic">⇄</span><div><b>KAYAK contra la web de cada una</b><span id="vsS">Precio en KAYAK, en su web y final estimado</span></div></summary><div class="in"><div class="vs" id="vs"></div></div></details>
+    <details class="acc"><summary><span class="ic">★</span><div><b>Opiniones en Google</b><span>Nota y cantidad de reseñas de cada rentadora</span></div></summary><div class="in"><div class="seg" id="gSort"><button data-v="rating" aria-pressed="true">Mejor nota</button><button data-v="reviews">Más reseñas</button></div><div class="gl" id="gl"></div></div></details>
+    <details class="acc"><summary><span class="ic">↕</span><div><b>Qué cambió desde la búsqueda anterior</b><span id="chgS">Subas y bajas de más del 5%</span></div></summary><div class="in"><div class="chg" id="chg"></div></div></details>
+    <details class="acc"><summary><span class="ic">▦</span><div><b>Todas las rentadoras, todas las categorías</b><span>Tabla completa (deslizá para los costados)</span></div></summary><div class="in"><div class="mxw"><table class="mx" id="mx"></table></div><p class="note">En verde el más barato y en rojo el más caro de cada categoría.</p></div></details>
+    <details class="acc"><summary><span class="ic">i</span><div><b>Cómo se calculan los precios</b><span>De dónde salen y qué incluyen</span></div></summary><div class="in"><p class="note" id="method" style="margin:0"></p></div></details>
+  </section>
+</main>
+
+<nav class="tabbar" aria-label="Secciones"><div class="wrap" id="tabs">
+  <button data-v="hoy" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoy</button>
+  <button data-v="rank" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Ranking</button>
+  <button data-v="cal" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendario</button>
+  <button data-v="mas" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>Más</button>
+</div></nav>
+
+<div class="sheet" id="sheet" aria-hidden="true"><div class="sh"><div class="wrap"><b id="shT"></b><button id="shX" type="button">Cerrar</button></div></div><div class="wrap body" id="shB"></div></div>
+
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="box">
+  <h3 id="dlgT">Ajustes de precios</h3>
+  <p class="sub" style="margin:0">Cambian lo que muestran todas las pantallas.</p>
+  <div class="opt"><span>Retiro en</span><div class="seg" id="oLoc"><button data-v="aeropuerto">Aeropuerto</button><button data-v="centro">Centro</button></div></div>
+  <div class="opt"><span>Precios de</span><div class="seg" id="oSrc"><button data-v="kayak">KAYAK</button><button data-v="directo">Web de cada rentadora</button></div><p id="oSrcP"></p></div>
+  <div class="opt"><span>Mostrar</span><div class="seg" id="oFin"><button data-v="pub">Precio publicado</button><button data-v="fin">Final estimado</button></div><p>"Final estimado" le suma a cada precio los impuestos, el seguro y los peajes que no incluye.</p></div>
+  <button class="done" id="dlgOk" type="button">Listo</button>
 </div></div>
 
-<style>
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-@media(max-width:600px){.kpis{grid-template-columns:1fr 1fr;gap:10px}.kpi{padding:14px}.kpi b{font-size:26px}}
-.kpi{border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.kpi small{display:block;color:var(--mute);font-size:14px}
-.kpi b{display:block;font-size:clamp(30px,3.6vw,40px);line-height:1.1;margin:4px 0}
-.kpi span{font-size:14px;color:var(--mute)}
-.kpi.loop{background:var(--red2);border-color:transparent}
-.kpi.loop b{color:var(--red)}
-.kpi.loop.ok{background:var(--blue2)}.kpi.loop.ok b{color:var(--blue)}
-.kpi.lo b{color:var(--green)}.kpi.hi b{color:var(--red)}
-.kpis{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
-.srcnote{font-size:14px;color:var(--mute);margin:16px 0 0;max-width:85ch}
-.summary{margin-top:18px;padding:16px 18px;border-left:4px solid var(--blue);background:var(--soft);border-radius:0 12px 12px 0;max-width:85ch}
-.summary b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:4px}
-</style>
-<section style="padding-top:30px"><div class="wrap">
-  <div class="kpis" id="kpis"></div>
-  <p class="srcnote" id="srcnote"></p>
-  <div class="summary" id="summary" hidden><b>Resumen del día</b><span id="summaryTxt"></span></div>
-</div></section>
-
-<style>
-.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
-.cat{all:unset;box-sizing:border-box;cursor:pointer;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:6px;background:var(--bg)}
-.cat:hover{border-color:var(--blue)}
-.cat[aria-pressed=true]{border:2px solid var(--blue);padding:15px 17px}
-.cat h3{font-family:Inter,sans-serif;font-size:15px;font-weight:600;color:var(--mute)}
-.cat .p{font-size:30px;font-weight:700;line-height:1.1}
-.cat .p small{font-size:14px;font-weight:400;color:var(--mute)}
-.cat .who{font-size:14px}
-.cat .hiw{font-size:13px;color:var(--mute)}.cat .hiw b{color:var(--red)}
-@media(max-width:600px){.cats{grid-template-columns:1fr 1fr;gap:10px}.cat{padding:12px;gap:4px}.cat[aria-pressed=true]{padding:11px}.cat h3{font-size:13px}.cat .p{font-size:22px}.cat .p small{font-size:12px}.cat .who{font-size:13px}.tag{font-size:11px;padding:2px 8px;white-space:normal}}
-.tag{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:600}
-.tag.bad{background:var(--red2);color:var(--red)}.tag.good{background:var(--blue2);color:var(--blue)}.tag.mid{background:var(--soft);color:var(--mute)}
-</style>
-<section style="background:var(--soft)"><div class="wrap">
-  <h2>El más barato de cada categoría</h2>
-  <p class="sub" id="catSub"></p>
-  <div class="cats" id="cats"></div>
-</div></section>
-
-<style>
-.caltop{display:flex;gap:12px 20px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
-.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.mo{border:1px solid var(--line);border-radius:14px;padding:14px 14px 10px;background:var(--bg)}
-.mo h3{font-size:19px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:baseline}
-.mo h3 small{font:500 12px Inter,sans-serif;color:var(--mute)}
-.mini{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;font-size:12px;text-align:center;margin-bottom:10px}
-.mini b{font-weight:600;color:var(--mute);font-size:11px;padding:2px 0}
-.mini span{padding:3px 0;border-radius:6px;color:var(--mute)}
-.mini span.rng{background:var(--soft);color:var(--ink)}
-.mini span.pk{color:var(--ink);font-weight:700;outline:2px solid var(--blue);outline-offset:-2px}
-.mini span.plan{outline:1px dashed var(--mute);outline-offset:-2px}
-.mini span.lo{background:light-dark(#dff3e6,#15301f)}.mini span.hi{background:var(--red2)}.mini span.md{background:var(--blue2)}
-.slots{display:grid;gap:6px}
-.slot{all:unset;box-sizing:border-box;display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;align-items:center;padding:8px 10px;border-radius:10px;border:1px solid var(--line);cursor:pointer;font-size:14px}
-.slot:hover{border-color:var(--blue)}
-.slot[aria-pressed=true]{border:2px solid var(--blue);padding:7px 9px}
-.slot .d{font-weight:600;white-space:nowrap}
-.slot .w{color:var(--mute);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.slot .p{font-weight:700;text-align:end}
-.slot .t{grid-column:1/-1;font-size:12px}
-.slot.lo{background:light-dark(#eef8f1,#122419)}.slot.hi{background:var(--red2)}
-.slot.empty{cursor:default;color:var(--mute);border-style:dashed}.slot.empty:hover{border-color:var(--line)}
-.calleg{display:flex;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:13px}
-.calleg i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
-.cdet{margin-top:26px;border:2px solid var(--blue);border-radius:16px;padding:20px;background:var(--bg)}
-.cdet h3{font-size:22px;margin-bottom:4px}
-.cdet .meta2{color:var(--mute);font-size:14px;margin:0 0 16px}
-.cdet .cats{margin-bottom:20px}
-.cdet .cat{cursor:default}
-.cdet h4{font:600 15px Inter,sans-serif;margin:18px 0 10px}
-.hl{display:grid;gap:6px;max-width:760px}
-.hl div{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;flex-wrap:wrap;font-size:14px}
-#csvg{width:100%;height:260px;display:block;margin-top:8px}
-.mpick{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 16px}
-.mpick button{flex:none;min-height:38px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-size:14px;font-weight:500;white-space:nowrap}
-.mpick button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.mpick button.all{border-style:dashed}
-.mnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}
-.mnav h3{font-size:clamp(24px,3vw,30px)}
-.mnav h3 small{font:500 15px Inter,sans-serif;color:var(--mute);margin-left:8px}
-.mnav button{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:500}
-.mnav button:disabled{opacity:.35;cursor:default}
-.months.one{grid-template-columns:1fr}
-#mtab h4,.cdet h4.mxh{font:600 17px Inter,sans-serif;margin:26px 0 4px}
-#mtab p.s2,.cdet p.s2{color:var(--mute);font-size:14px;margin:0 0 12px}
-.mtw{border:1px solid var(--line);border-radius:14px;overflow-x:auto;background:var(--bg)}
-.mt{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
-.mt th,.mt td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap;vertical-align:top}
-.mt thead th{color:var(--mute);font-weight:600;font-size:13px;background:var(--soft)}
-.mt thead tr:first-child th{color:var(--ink);font-size:14px}
-.mt th.q{border-left:1px solid var(--line)}
-.mt td.q{border-left:1px solid var(--line)}
-.mt th:first-child,.mt td:first-child{text-align:start;position:sticky;left:0;background:var(--bg);z-index:1}
-.mt thead th:first-child{background:var(--soft)}
-.mt tbody tr{cursor:pointer}.mt tbody tr:hover td{background:var(--soft)}
-.mt tbody tr.sel td{background:var(--blue2)}.mt tbody tr.sel td:first-child{box-shadow:inset 3px 0 var(--blue)}
-.mt td b{font-size:16px}.mt td b.lo{color:var(--green)}.mt td b.hi{color:var(--red)}.mt td small{display:block;color:var(--mute);font-size:12px}
-.mt td .up{color:var(--red);font-weight:600}.mt td .down{color:var(--green);font-weight:600}
-.mt tr:last-child td{border-bottom:0}
-@media(max-width:600px){.mt{font-size:14px;min-width:0}.mt th,.mt td{padding:8px}.mt td b{font-size:15px}}
-.mo.one{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:10px 24px;align-items:start;padding:16px}
-.mo.one h3{display:none}
-.mo.one .mini{font-size:14px;margin:0}
-.mo.one .slots{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
-.mo.one .slot{padding:12px 14px;font-size:15px}.mo.one .slot[aria-pressed=true]{padding:11px 13px}
-.mo.one .slot .p{font-size:20px}
-@media(max-width:600px){.mpick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}.mpick::-webkit-scrollbar{display:none}.mo.one{grid-template-columns:1fr}.mo.one .mini{display:grid;max-width:340px}.mnav button{padding:0 10px;font-size:14px}.views button{flex:1;padding:0 10px;font-size:14px}.months{grid-template-columns:1fr;gap:10px}.mini{display:none}.mo{padding:12px 12px 8px}.cdet{padding:14px}.cdet h3{font-size:19px}}
-</style>
-<section id="calendario"><div class="wrap">
-  <h2 style="position:absolute;left:-9999px">Calendario de precios</h2>
-  <p class="sub" id="calSub"></p>
-  <div class="mpick" id="tMonth" role="group" aria-label="Mes"></div>
-  <div class="mnav" id="mnav" hidden></div>
-  <div class="caltop">
-    <div class="calleg"><span><i style="background:light-dark(#dff3e6,#15301f)"></i>Más barato del año</span><span><i style="background:var(--blue2)"></i>Intermedio</span><span><i style="background:var(--red2)"></i>Más caro del año</span><span><i style="outline:1px dashed var(--mute);outline-offset:-2px"></i>Fecha a buscar</span></div></div>
-  <div class="months" id="months"></div>
-  <div id="mtab"></div>
-  <div class="cdet" id="cdet" hidden></div>
-  <h4 style="font:600 16px Inter,sans-serif;margin:30px 0 0" id="cchartT">Cómo cambia el precio a lo largo del año</h4>
-  <svg id="csvg" role="img" aria-label="Precio más barato por fecha de retiro"></svg>
-</div></section>
-
-<style>
-.bars{display:grid;gap:8px}
-.row{display:grid;grid-template-columns:minmax(120px,210px) minmax(0,1fr) 86px;gap:14px;align-items:center}
-.row .n{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.row .n i{font-style:normal;font-size:12px;color:var(--mute);margin-left:8px;font-weight:600}
-.row .n i.g{color:#b7791f}.row .n i.g.lo{color:var(--red)}
-.track{position:relative;height:14px;background:var(--soft);border-radius:7px}
-.fill{position:absolute;inset:0 auto 0 0;border-radius:7px;background:var(--blue)}
-.row.big .fill{background:light-dark(#9aa4b5,#56607a)}
-.row.top1 .fill{background:var(--green)}
-.row.nolp .nl{font-size:13px;color:var(--mute);line-height:1.3}
-@media(max-width:600px){.row.nolp .nl{grid-column:1/-1;grid-row:2}}.row.last .fill{background:var(--red)}
-.bt{font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-right:6px;vertical-align:1px}
-.bt.lo{background:light-dark(#dff3e6,#15301f);color:var(--green)}.bt.hi{background:var(--red2);color:var(--red)}
-.row.me .n{font-weight:700}.row.me .fill{background:var(--ink)}
-.row .v{text-align:end;font-weight:600}
-@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}.row .n{grid-column:1;grid-row:1}.row .v{grid-column:2;grid-row:1}.row .track{grid-column:1/-1;grid-row:2;height:8px}.bars{gap:12px}.legend{gap:10px;font-size:12px}}
-.more{margin-top:14px;min-height:42px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:500}
-.legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin:0 0 16px}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px}
-.filt{margin-bottom:16px}
-</style>
-<section id="ranking"><div class="wrap">
-  <h2 id="mkTitle">Ranking</h2>
-  <p class="sub">El auto más barato de cada rentadora en esta categoría, en dólares por día. Loop cuenta como una rentadora más (en negrita), con la tarifa de su web. Siempre se muestran la más barata y la más cara.</p>
-  <div class="filt"><span class="seg" id="tType"><button data-v="all" aria-pressed="true">Todas</button><button data-v="Local" aria-pressed="false">Locales</button><button data-v="Grande" aria-pressed="false">Cadenas grandes</button></span></div>
-  <div class="legend"><span><i style="background:var(--green)"></i>La más barata</span><span><i style="background:var(--red)"></i>La más cara</span><span><i style="background:var(--blue)"></i>Local</span><span><i style="background:light-dark(#9aa4b5,#56607a)"></i>Cadena grande</span><span><i style="background:var(--ink)"></i>Loop</span></div>
-  <div class="bars" id="bars"></div>
-  <button class="more" id="moreBtn" hidden>Ver todas</button>
-</div></section>
-
-<style>
-.vs{width:100%;border-collapse:collapse}
-.vs th{font-size:13px;font-weight:600;color:var(--mute);text-align:start;padding:10px 12px;border-bottom:2px solid var(--line)}
-.vs td{padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-.vs td.n{text-align:end;white-space:nowrap;font-weight:600}
-.vs tr.me td{background:var(--soft)}
-.vs .cm{font-size:14px;color:var(--mute);line-height:1.5;max-width:52ch}
-.up{color:var(--red)}.down{color:var(--green)}
-@media(max-width:700px){.vs thead{display:none}.vs tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px 10px;padding:12px 0;border-bottom:1px solid var(--line)}.vs td{border:0;padding:2px 0}.vs td:first-child,.vs td.cm,.vs td.gg{grid-column:1/-1}.vs td.n{text-align:start;font-size:14px}.vs td.n::before{content:attr(data-l);display:block;font-size:11px;color:var(--mute);font-weight:400}.vs td.gg::before{display:inline;margin-right:6px}.vs td.gg{font-size:13px}}
-.cmd summary{cursor:pointer;color:var(--blue);font-size:13px;list-style:none}.cmd summary::-webkit-details-marker{display:none}.cmd[open] summary{display:none}.cmd p{margin:0}
-</style>
-<section id="comparar" style="background:var(--soft)"><div class="wrap">
-  <h2 id="vsTitle">KAYAK contra la web de cada rentadora</h2>
-  <p class="sub" id="vsSub"></p>
-  <div style="background:var(--bg);border-radius:14px;padding:6px 12px;overflow-x:auto"><table class="vs" id="vs"></table></div>
-  <button class="more" id="vsMore" hidden>Ver todas</button>
-</div></section>
-
-<style>
-.chg{display:grid;gap:8px;max-width:760px}
-.chg div{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border:1px solid var(--line);border-radius:10px;flex-wrap:wrap}
-.hctl{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}
-.hctl label{display:grid;gap:4px;font-size:13px;color:var(--mute);width:min(280px,100%)}
-.hctl select{min-height:44px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px}
-#hsvg{width:100%;height:280px;display:block}
-.empty{color:var(--mute)}
-</style>
-<style>
-.gl{display:grid;gap:6px}
-.gr{display:grid;grid-template-columns:minmax(140px,260px) 64px minmax(0,1fr) 150px;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
-.gr .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.gr .n small{display:block;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.gr .r{font-weight:700;color:#b7791f}.gr .r.lo{color:var(--red)}
-.gr .tk{height:10px;background:var(--soft);border-radius:5px;position:relative}.gr .tk div{position:absolute;inset:0 auto 0 0;border-radius:5px;background:#e0a526}
-.gr .c{text-align:end;color:var(--mute);font-size:14px;white-space:nowrap}
-.gr.me{background:var(--blue2);border-radius:8px;padding-inline:8px;border:0}.gr.me .n{font-weight:700}
-.gr.ot .n{color:var(--ink)}
-.gtop{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
-@media(max-width:600px){.gr{grid-template-columns:minmax(0,1fr) 46px 104px;gap:8px}.gr .tk{display:none}.gr .c{font-size:13px}.gtop .seg button{font-size:13px}}
-</style>
-<section id="google"><div class="wrap">
-  <h2>Reputación en Google</h2>
-  <p class="sub" id="gSub"></p>
-  <div class="gtop"><span class="seg" id="tGs"><button data-v="rating" aria-pressed="true">Por valoración</button><button data-v="reviews" aria-pressed="false">Por cantidad de reseñas</button></span></div>
-  <div class="gl" id="gl"></div>
-  <button class="more" id="gMore" hidden>Ver todas</button>
-</div></section>
-
-<section id="historial"><div class="wrap">
-  <h2>Cambios e historial</h2>
-  <p class="sub" id="chgSub"></p>
-  <div class="chg" id="chg"></div>
-  <div style="height:28px"></div>
-  <div class="hctl"><label>Rentadora<select id="hsel"></select></label><label>Categoría<select id="hcat"></select></label></div>
-  <svg id="hsvg" role="img" aria-label="Evolución del precio"></svg>
-</div></section>
-
-<style>
-details.full{border-top:1px solid var(--line)}
-details.full summary{cursor:pointer;list-style:none;padding:28px 0;font-family:Literata,serif;font-weight:700;font-size:clamp(22px,2.6vw,28px);display:flex;justify-content:space-between;align-items:center}
-details.full summary::after{content:"Mostrar";font:500 14px Inter,sans-serif;color:var(--blue)}
-details.full[open] summary::after{content:"Ocultar"}
-.scroll{overflow-x:auto}
-.mx{border-collapse:collapse;font-size:14px;width:100%;min-width:820px}
-.mx th,.mx td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap}
-.mx th{color:var(--mute);font-weight:600;cursor:pointer;position:sticky;top:0;background:var(--bg)}
-.mx th:first-child,.mx td:first-child{text-align:start;position:sticky;left:0;background:var(--bg);z-index:1}
-.mx td.best{color:var(--green);font-weight:700}.mx td.worst{color:var(--red);font-weight:700}
-.mx tr.me td{background:var(--blue2)!important}
-.mx th.sel{color:var(--blue)}
-footer{padding:28px 0 48px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-footer p{margin:0 0 8px;max-width:90ch}
-@media(max-width:600px){.mobhint{display:block!important}.mx{font-size:13px}.kpi small,.kpi span{font-size:12px}.summary{font-size:15px;padding:14px}.chg div{font-size:14px}}
-</style>
-<section id="mapa" style="padding-top:0"><div class="wrap">
-  <details class="full"><summary>Mapa completo de precios</summary>
-    <p class="sub">Todas las rentadoras y todas las categorías. En rojo, el más barato de cada columna; el tono azul marca qué tan barato es. Tocá un encabezado para ordenar.</p>
-    <p class="sub mobhint" style="display:none">Deslizá la tabla hacia los costados para ver todas las categorías.</p>
-    <div class="scroll"><table class="mx" id="mx"></table></div>
-  </details>
-</div></section>
-
-<footer><div class="wrap"><p id="method"></p><p>La búsqueda diaria usa siempre la misma regla: retiro dentro de 7 días a las 10:00, por 3 días. El calendario suma las fechas de cada quincena (del 5 al 6 y del 18 al 19 de cada mes, a las 10:00), para ver cómo cambian los precios según el mes. "Aeropuerto" son las sucursales de MIA y alrededores; "Centro" son las que están a menos de 2 millas del centro de Miami (Downtown/Brickell). Cada web informa el precio a su manera: con o sin impuestos y seguros, según figura en los comentarios.</p></div></footer>
-
 <script>
-{
 const CATS=[["economico","Económico"],["compacto","Compacto"],["intermedio","Intermedio"],["grande","Full-size"],["suv","SUV"],["suv_grande","SUV grande"],["van","Minivan"],["premium","Premium"]];
 const CN=Object.fromEntries(CATS),cl=k=>k.startsWith("suv")?CN[k]:CN[k].toLowerCase();
+const MES=["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const usd=n=>n==null||isNaN(n)?"—":(n<0?"-":"")+"$"+Math.abs(n).toLocaleString("es-AR",{minimumFractionDigits:Math.abs(n)%1?2:0,maximumFractionDigits:2});
-const fdate=d=>{if(!d)return"";const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("es-AR",{day:"numeric",month:"long"})};
-let gMore=false,vsAll=false,gAll=false,gSort="rating",snaps=[],cfg={loopPrices:{}},cat="economico",filter="all",sortK=null,sortDir=1,loc="aeropuerto",src="kayak",showAll=false;
+const pd=d=>{const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd)};
+const iso=dt=>`${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`;
+const fdate=d=>d?pd(d).toLocaleDateString("es-AR",{day:"numeric",month:"long"}):"";
+const fshort=d=>pd(d).toLocaleDateString("es-AR",{day:"numeric",month:"short"}).replace(".","");
+const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+
+let D=null,snaps=[],cfg={loopPrices:{}},cal=[];
+let cat=store.get("cat")||"intermedio",loc=store.get("loc")||"aeropuerto",src=store.get("src")||"kayak",fin=store.get("fin")==="1";
+let view=(location.hash||"").replace("#","")||"hoy",rFilter="all",rAll=false,gSort="rating",calMonth=null;
+if(!["hoy","rank","cal","mas"].includes(view))view="hoy";
+
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
 const useD=()=>src==="directo"&&loc==="aeropuerto";
 const kp=(a,k)=>a?.cats?.[k]??null,dp=(a,k)=>a?.direct?.cats?.[k]??null;
-let fin=false;
 const estP=(p,incl)=>{if(p==null)return null;const E=latest()?.estimate||{tax:.07,fees_day:3,cdw_day:20,tolls_day:9.99};incl=incl||{};return Math.round((p+(incl.impuestos?0:p*E.tax+E.fees_day)+(incl.seguro?0:E.cdw_day)+(incl.peajes?0:E.tolls_day))*100)/100};
 const inclOf=a=>useD()?(a?.direct?.incl||{}):(latest()?.kayakIncl||{impuestos:true});
 const price=(a,k)=>{if(!a)return null;const p=a.me?(a.cats?.[k]??null):(useD()?dp(a,k):kp(a,k));return fin?estP(p,a.me?a.incl:inclOf(a)):p};
-const mxOf=(A,k)=>{let m=null,w=null;for(const a of A){const v=price(a,k);if(v!=null&&(m==null||v>=m)){m=v;w=a.name}}return [m,w]};
-const rankOf=(A,k)=>{const L=A.filter(a=>price(a,k)!=null).sort((a,b)=>price(a,k)-price(b,k));const i=L.findIndex(isMe);return i<0?null:[i+1,L.length]};
 const LOOPN="Loop (tu web)";
 const loopAg=s=>{if(loc!=="aeropuerto"||!s)return null;const L=s.loop?.cats?s.loop:(s===latest()?{cats:cfg.loopPrices||{},incl:cfg.loopIncl||{}}:null);if(!L)return null;
   const cats=Object.fromEntries(Object.entries(L.cats||{}).filter(([,v])=>+v>0).map(([k,v])=>[k,+v]));if(!Object.keys(cats).length)return null;
   return {name:LOOPN,type:"Local",me:true,cats,incl:L.incl||{},google:cfg.loopGoogle}};
 const agsOf=s=>{const b=loc==="centro"?(s?.centro?.agencies||[]):(s?.agencies||[]),l=loopAg(s);return l?[...b,l]:b};
-const isMe=a=>!!a?.me;
-const noLoopRow=(k,s)=>{const L=loopAg(s);const alt=L?CATS.filter(([c])=>L.cats[c]!=null&&c!==k)[0]:null;
-  return `<div class="row me nolp"><span class="n">${LOOPN}</span><div class="nl">${L?`No ofrece ${esc(cl(k))} en su web${alt?`; su auto más chico es ${esc(cl(alt[0]))} a ${esc(usd(price(L,alt[0])))} por día`:""}.`:"Sin tarifas de Loop cargadas para esta fecha."}</div><span class="v">—</span></div>`};
-const mw=s=>{const m={},w={};for(const [k] of CATS){for(const a of agsOf(s)){const v=price(a,k);if(v!=null&&(m[k]==null||v<m[k])){m[k]=v;w[k]=a.name}}}return [m,w]};
-const minOf=s=>mw(s)[0],whoOf=s=>mw(s)[1];
-const lp=k=>{const v=+cfg.loopPrices?.[k];return v>0&&loc==="aeropuerto"?(fin?estP(v,cfg.loopIncl||{}):v):null};
-const gfmt=g=>g&&g.rating?`★ ${g.rating.toLocaleString('es-AR',{minimumFractionDigits:1})} · ${g.reviews.toLocaleString('es-AR')} reseñas`:'';
-const setPressed=(id,v)=>document.querySelectorAll("#"+id+" button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
+const sorted=(s,k)=>agsOf(s).filter(a=>price(a,k)!=null).sort((a,b)=>price(a,k)-price(b,k));
+const stats=(s,k)=>{const L=sorted(s,k),i=L.findIndex(a=>a.me);return {L,best:L[0],worst:L.length>1?L[L.length-1]:null,me:i<0?null:L[i],pos:i<0?null:i+1,n:L.length}};
+const gstar=g=>g?.rating?`★ ${g.rating.toLocaleString("es-AR",{minimumFractionDigits:1})}`:"";
+const pct=(a,b)=>Math.round((a-b)/b*100);
 
-function render(){
-  const s=latest();if(!s){$("title").textContent="Todavía no hay búsquedas guardadas";return}
-  const has=CATS.map(c=>c[0]).filter(k=>agsOf(s).some(a=>price(a,k)!=null));
-  if(!has.includes(cat)&&has.length)cat=has[0];
-  $("pills").innerHTML=CATS.filter(([k])=>has.includes(k)).map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===cat}">${l}</button>`).join("");
-  setPressed("tLoc",loc);setPressed("tFin",fin?"fin":"pub");setPressed("tSrc",loc==="centro"?"kayak":src);setPressed("tType",filter);
-  document.querySelector('#tSrc [data-v=directo]').disabled=loc==="centro";
-  const ag=agsOf(s).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat));
-  const best=ag[0],me=lp(cat),sr=s.search||{};
-  $("title").textContent=best?`${best.name} es la más barata en ${cl(cat)}: ${usd(price(best,cat))} por día`:`Sin ofertas en ${cl(cat)}`;
-  $("meta").textContent=`Búsqueda del ${fdate(s.date)} · retiro ${fdate(sr.from)}, devolución ${fdate(sr.to)} (${sr.days||3} días) · ${loc==="centro"?"centro de Miami":"aeropuerto de Miami"} · precios ${loc==="centro"||!useD()?"de KAYAK":"de la web de cada rentadora"}${fin?" · precio final estimado":""}`;
-  const L=ag.filter(a=>a.type==="Local"),B=ag.filter(a=>a.type==="Grande"),avg=x=>x.length?x.reduce((t,a)=>t+price(a,cat),0)/x.length:null;
-  const worst=ag[ag.length-1],rk=rankOf(ag,cat);let loopK;
-  if(me&&best){const d=me-price(best,cat);loopK=`<div class="kpi loop ${d<=0?"ok":""}"><small>Loop: puesto ${rk?rk[0]:"—"} de ${rk?rk[1]:ag.length}</small><b class="num">${esc(usd(me))}</b><span>${d<=0?"Es la más barata de todas":`${esc(usd(d))} más que el más barato (+${(d/price(best,cat)*100).toFixed(0)}%)`}${isMe(worst)?" · es la más cara":""}${cfg.loopGoogle?`<br>Google: ${esc(gfmt(cfg.loopGoogle))}`:""}</span></div>`}
-  else loopK=`<div class="kpi"><small>Loop</small><b>—</b><span>${loc==="centro"?"Loop no tiene sucursal en el centro":"Loop no publica esta categoría"}</span></div>`;
-  $("kpis").innerHTML=`<div class="kpi lo"><small>Más barato</small><b class="num">${esc(usd(price(best,cat)))}</b><span>${esc(best?.name||"")}</span></div><div class="kpi hi"><small>Más caro</small><b class="num">${esc(usd(price(worst,cat)))}</b><span>${esc(worst?.name||"")}</span></div><div class="kpi"><small>Promedio locales</small><b class="num">${esc(usd(avg(L)))}</b><span>${L.length} rentadoras${L.some(isMe)?", con Loop":""}</span></div><div class="kpi"><small>Promedio cadenas grandes</small><b class="num">${esc(usd(avg(B)))}</b><span>${B.length} cadenas</span></div>`+loopK;
-  $("srcnote").textContent=(fin?"Precio final estimado: "+(s.estimate?.note||"").replace(/^Precio final estimado por día = /,'precio publicado + ')+" ":"")+(loc==="centro"?(s.centro?.note||""):useD()?(s.directSearch?.note||""):"Precios de KAYAK. Las rentadoras que solo venden en su web (como Senda) aparecen al elegir 'Web de cada rentadora'.");
-  $("summary").hidden=!s.summary;$("summaryTxt").textContent=s.summary||"";
-  $("mkTitle").textContent=`Ranking en ${cl(cat)}`;
-  renderCats();renderBars(ag,best,me);renderVs();renderGoogle();renderMatrix();renderChanges();renderHist();renderCal();
-  $("method").textContent=(s.priceNote||"")+" "+(s.estimate?.note||"");
+/* ---------- Ajustes ---------- */
+function ctxText(){return (loc==="centro"?"Centro":"Aeropuerto")+" · "+(useD()?"Webs":"KAYAK")+(fin?" · final":"")}
+function syncSettings(){
+  const sp=(id,v)=>document.querySelectorAll("#"+id+" button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
+  sp("oLoc",loc);sp("oSrc",loc==="centro"?"kayak":src);sp("oFin",fin?"fin":"pub");
+  document.querySelector('#oSrc [data-v=directo]').disabled=loc==="centro";
+  $("oSrcP").textContent=loc==="centro"?"En el centro solo hay precios de KAYAK (allí solo operan cadenas grandes).":"KAYAK incluye impuestos. En la web de cada rentadora depende de cada una: lo aclara la sección \"Más\".";
+  $("ctxTxt").textContent=ctxText();
+  store.set("loc",loc);store.set("src",src);store.set("fin",fin?"1":"0");
 }
+$("ctxBtn").onclick=()=>{syncSettings();$("dlg").classList.add("on")};
+$("dlgOk").onclick=()=>$("dlg").classList.remove("on");
+$("dlg").onclick=e=>{if(e.target===$("dlg"))$("dlg").classList.remove("on")};
+$("oLoc").onclick=e=>{const b=e.target.closest("button");if(b){loc=b.dataset.v;renderAll()}};
+$("oSrc").onclick=e=>{const b=e.target.closest("button");if(b&&!b.disabled){src=b.dataset.v;renderAll()}};
+$("oFin").onclick=e=>{const b=e.target.closest("button");if(b){fin=b.dataset.v==="fin";renderAll()}};
 
+/* ---------- Categorías ---------- */
 function renderCats(){
-  const s=latest(),cm=minOf(s),cw=whoOf(s);
-  $("catSub").textContent=lp("intermedio")?"Tocá una categoría para ver su ranking. Loop cuenta como una rentadora más: la etiqueta muestra su tarifa y en qué puesto queda.":"Tocá una categoría para ver su ranking.";
-  const A=agsOf(s);
-  $("cats").innerHTML=CATS.filter(([k])=>cm[k]!=null).map(([k,l])=>{const c=cm[k],me=lp(k),[hv,hw]=mxOf(A,k),rk=rankOf(A,k);let t="";
-    if(me){const d=me-c,p=d/c*100;t=d<=0?`<span class="tag good">Loop es la más barata</span>`:`<span class="tag bad">Loop ${esc(usd(me))} · puesto ${rk[0]} de ${rk[1]} · +${p.toFixed(0)}%</span>`}
-    else t=`<span class="tag mid">${loc==="centro"?"Loop no opera en el centro":"Loop no publica esta categoría"}</span>`;
-    return `<button class="cat" data-k="${k}" aria-pressed="${k===cat}"><h3>${l}</h3><div class="p num">${esc(usd(c))}<small> /día</small></div><div class="who">Más barato: ${esc(cw[k]||"")}</div><div class="hiw">Más caro: <b class="num">${esc(usd(hv))}</b> ${esc(hw||"")}</div>${t}</button>`}).join("");
+  const s=latest();const has=CATS.map(c=>c[0]).filter(k=>agsOf(s).some(a=>price(a,k)!=null)||cal.some(e=>agsOf(e).some(a=>price(a,k)!=null)));
+  if(!has.includes(cat)&&has.length)cat=has[0];
+  $("cats").innerHTML=CATS.filter(([k])=>has.includes(k)).map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===cat}">${l}</button>`).join("");
+  const on=$("cats").querySelector("[aria-pressed=true]");on&&on.scrollIntoView({block:"nearest",inline:"center"});
 }
+$("cats").onclick=e=>{const b=e.target.closest("button[data-k]");if(b&&b.dataset.k!==cat){cat=b.dataset.k;store.set("cat",cat);rAll=false;renderAll()}};
 
-function renderBars(ag,best,me){
-  let list=ag.filter(a=>filter==="all"||a.type===filter).map(a=>({n:a.name,t:a.me?"me":a.type,v:price(a,cat),g:a.google}));
-  list.sort((a,b)=>a.v-b.v);if(list.length){list[0].best=true;if(list.length>1)list[list.length-1].worst=true}
-  const total=list.length,shown=showAll?list:list.slice(0,12);
-  const lr=list.find(x=>x.t==="me");if(lr&&!showAll&&!shown.includes(lr))shown.push(lr);
-  const vs=list.map(x=>x.v),med=vs[Math.floor(vs.length/2)]||1,MAX=Math.min(vs[vs.length-1]||1,Math.max((vs[0]||1)*3,med*2)),pct=v=>Math.max(2,Math.min(v,MAX)/MAX*100);
-  if(!showAll&&list.length>12&&!shown.includes(list[list.length-1]))shown.push(list[list.length-1]);
-  $("bars").innerHTML=shown.map(x=>`<div class="row ${x.t==="Grande"?"big":""} ${x.best?"top1":""} ${x.worst?"last":""} ${x.t==="me"?"me":""}"><span class="n" title="${esc(x.n)}">${x.best?'<em class="bt lo">más barata</em>':x.worst?'<em class="bt hi">más cara</em>':""}${esc(x.n)}${x.g?.rating?`<i class="g ${x.g.rating<3.5?'lo':''}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</i>`:""}</span><div class="track"><div class="fill" style="width:${pct(x.v)}%"></div></div><span class="v num">${esc(usd(x.v))}</span></div>`).join("")||`<p class="empty">No hay rentadoras en este filtro.</p>`;
-  if(loc==="aeropuerto"&&filter!=="Grande"&&!lr)$("bars").innerHTML+=noLoopRow(cat,latest());
-  $("moreBtn").hidden=total<=12;$("moreBtn").textContent=showAll?"Ver menos":`Ver las ${total}`;
+/* ---------- Hoy ---------- */
+function renderHoy(){
+  const s=latest();if(!s){$("hTitle").textContent="Todavía no hay búsquedas guardadas";return}
+  const sr=s.search||{},st=stats(s,cat);
+  $("hTitle").textContent=CN[cat];
+  $("hSub").textContent=`Retiro ${fdate(sr.from)} → ${fdate(sr.to)} (${sr.days||3} días) · buscado el ${fdate(s.date)} · precio por día`;
+  let h="";
+  if(st.best){
+    h+=`<div class="card big lo"><small>Más barato</small><b class="num">${esc(usd(price(st.best,cat)))}</b><span>${esc(st.best.name)}</span></div>`;
+    h+=st.worst?`<div class="card big hi"><small>Más caro</small><b class="num">${esc(usd(price(st.worst,cat)))}</b><span>${esc(st.worst.name)}</span></div>`:`<div class="card big"><small>Más caro</small><b>—</b><span>Hay una sola oferta</span></div>`;
+  } else h+=`<div class="card" style="grid-column:1/-1"><p class="empty">Sin ofertas en ${esc(cl(cat))} con estos ajustes.</p></div>`;
+  if(st.me){const v=price(st.me,cat),b=price(st.best,cat),d=v-b;
+    h+=`<div class="card loopc"><div class="pos"><b>${st.pos}°</b><span>de ${st.n}</span></div><div class="tx"><small>Loop</small><b class="num">${esc(usd(v))}</b><span>${d<=0?"Es la más barata de todas.":`${esc(usd(d))} más que el más barato (+${pct(v,b)}%).`}${st.worst===st.me?" Es la más cara.":""}</span></div></div>`;
+  } else {
+    const L=loopAg(s),alt=L?CATS.find(([k])=>L.cats[k]!=null):null;
+    h+=`<div class="card loopc none"><div class="pos"><b>—</b></div><div class="tx"><small>Loop</small><span>${loc==="centro"?"Loop no tiene sucursal en el centro.":L?`No ofrece ${esc(cl(cat))} en su web.${alt?` Su auto más chico es ${esc(cl(alt[0]))}, a ${esc(usd(price(L,alt[0])))} por día.`:""}`:"Sin tarifas de Loop cargadas."}</span></div></div>`;
+  }
+  $("hero").innerHTML=h;
+  $("catList").innerHTML=CATS.map(([k,l])=>{const t=stats(s,k);if(!t.best)return"";
+    const lv=t.me?price(t.me,k):null,b=price(t.best,k);
+    const tag=!t.me?`<span class="na">—</span>`:lv<=b?`<span class="ok">la más barata</span>`:`<span class="up">+${pct(lv,b)}%</span>`;
+    return `<button class="li" data-k="${k}" aria-pressed="${k===cat}"><span class="n"><b>${l}</b><span>${esc(t.best.name)}</span></span><span class="p num">${esc(usd(b))}</span><span class="lp">${t.me?`<b class="num">${esc(usd(lv))}</b>`:""}${tag}</span></button>`}).join("")||`<p class="empty">Sin precios con estos ajustes.</p>`;
+  $("sumBox").hidden=!s.summary;$("sumTxt").textContent=s.summary||"";
 }
+$("catList").onclick=e=>{const b=e.target.closest("button[data-k]");if(b){cat=b.dataset.k;store.set("cat",cat);renderAll();scrollTo({top:0,behavior:"smooth"})}};
 
-function renderVs(){
-  const s=latest(),k=cat;
-  $("vsTitle").textContent=`KAYAK contra la web de cada rentadora · ${CN[k]}`;
-  if(loc==="centro"){$("vsSub").textContent="En el centro solo relevamos KAYAK: ahí solo hay cadenas grandes.";$("vs").innerHTML="";return}
-  $("vsSub").textContent="Precio por día en el aeropuerto, con las mismas fechas. 'Final estimado' le suma al precio de la web los impuestos, el seguro y los peajes que no incluye (ver fórmula al pie). El comentario aclara qué incluye cada web o por qué no se pudo cotizar.";
-  const wide=matchMedia('(min-width:701px)').matches;let rows=(s.agencies||[]).filter(a=>a.direct).sort((a,b)=>(dp(a,k)??1e9)-(dp(b,k)??1e9));
-  const tr=a=>{const K=kp(a,k),D=dp(a,k),F=estP(D,a.direct?.incl);let diff="—";if(K!=null&&D!=null){const p=(D-K)/K*100;diff=`<span class="${p>0?"up":"down"}">${p>0?"+":""}${p.toFixed(0)}%</span>`}
-    return `<tr><td><b>${esc(a.name)}</b></td><td class="n num" data-l="KAYAK">${esc(usd(K))}</td><td class="n num" data-l="Su web">${esc(usd(D))}</td><td class="n num" data-l="Diferencia">${diff}</td><td class="n num" data-l="Final estimado">${esc(usd(F))}</td><td class="n gg" data-l="Google" style="font-weight:500">${esc(gfmt(a.google)||'—')}</td><td class="cm"><details class="cmd" ${wide?"open":""}><summary>Ver comentario</summary><p>${esc([a.direct.note,a.direct.centro].filter(Boolean).join(" "))}</p></details></td></tr>`};
-  const me=+cfg.loopPrices?.[k]||null;
-  $("vs").innerHTML=`<thead><tr><th>Rentadora</th><th style="text-align:end">KAYAK</th><th style="text-align:end">Su web</th><th style="text-align:end">Web vs KAYAK</th><th style="text-align:end">Final estimado</th><th style="text-align:end">Google</th><th>Comentario</th></tr></thead><tbody>${me?`<tr class="me"><td><b>Loop (tu web)</b></td><td class="n" data-l="KAYAK">—</td><td class="n num" data-l="Su web">${esc(usd(me))}</td><td class="n" data-l="Diferencia">—</td><td class="n num" data-l="Final estimado">${esc(usd(estP(+cfg.loopPrices?.[k]||null,cfg.loopIncl||{})))}</td><td class="n gg" data-l="Google" style="font-weight:500">${esc(gfmt(cfg.loopGoogle)||'—')}</td><td class="cm"><details class="cmd" ${wide?"open":""}><summary>Ver comentario</summary><p>${esc(cfg.loopNote||"")}</p></details></td></tr>`:""}${(vsAll||wide?rows:rows.slice(0,8)).map(tr).join("")}</tbody>`;
-  $("vsMore").hidden=wide||rows.length<=8;$("vsMore").textContent=vsAll?"Ver menos":`Ver las ${rows.length}`;
+/* ---------- Ranking ---------- */
+function rankRows(L,k,all){
+  const vs=L.map(a=>price(a,k)),med=vs[Math.floor(vs.length/2)]||1,MAX=Math.min(vs[vs.length-1]||1,Math.max((vs[0]||1)*3,med*2));
+  const idx=L.map((a,i)=>i),show=all?idx:idx.filter(i=>i<10||L[i].me||i===L.length-1);
+  let out="",last=-1;
+  for(const i of show){if(i-last>1)out+=`<div class="rk gap">···</div>`;last=i;const a=L[i],v=vs[i],lo=i===0,hi=L.length>1&&i===L.length-1;
+    out+=`<div class="rk ${a.me?"me":""} ${lo?"lo":hi?"hi":""}"><span class="i">${i+1}</span><div class="n"><b>${esc(a.name)}${lo?'<span class="tag lo">más barata</span>':hi?'<span class="tag hi">más cara</span>':""}</b><span>${a.me?"Tu tarifa":a.type==="Grande"?"Cadena grande":"Local"}${a.google?.rating&&!a.me?` · <span class="g">${esc(gstar(a.google))}</span>`:""}</span><div class="bar"><i style="width:${Math.max(3,Math.min(v,MAX)/MAX*100)}%"></i></div></div><span class="v num">${esc(usd(v))}</span></div>`}
+  return out;
 }
-
-function renderMatrix(){
-  const s=latest(),A=agsOf(s),cs=CATS.filter(([k])=>A.some(a=>price(a,k)!=null));
-  const mm=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,[Math.min(...v),Math.max(...v)]]}));
-  const sk=sortK||cat,rows=A.filter(a=>cs.some(([k])=>price(a,k)!=null)).sort((a,b)=>sk==="name"?a.name.localeCompare(b.name)*sortDir:((price(a,sk)??1e9)-(price(b,sk)??1e9))*sortDir);
-  const cell=(v,k)=>{if(v==null)return `<td style="color:var(--mute)">·</td>`;const[mn,mx]=mm[k],t=mx>mn?1-(Math.log(v)-Math.log(mn))/(Math.log(mx)-Math.log(mn)):1;return `<td class="num ${v===mn?"best":v===mx&&mx>mn?"worst":""}" style="background:color-mix(in srgb,var(--blue) ${Math.round(t*24)}%,transparent)">${esc(usd(v))}</td>`};
-  $("mx").innerHTML=`<thead><tr><th data-s="name">Rentadora</th>${cs.map(([k,l])=>`<th data-s="${k}" class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${rows.map(a=>`<tr class="${a.me?"me":""}"><td>${a.me?"<b>"+esc(a.name)+"</b>":esc(a.name)}</td>${cs.map(([k])=>cell(price(a,k),k)).join("")}</tr>`).join("")}</tbody>`;
+function renderRank(){
+  const s=latest();if(!s)return;
+  document.querySelectorAll("#rFilter button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===rFilter));
+  const L=sorted(s,cat).filter(a=>rFilter==="all"||a.type===rFilter);
+  $("rTitle").textContent=`Ranking en ${cl(cat)}`;
+  $("rSub").textContent=`${L.length} rentadora${L.length===1?"":"s"}, de la más barata a la más cara · precio por día · ${ctxText()}`;
+  let h=rankRows(L,cat,rAll);
+  if(!L.some(a=>a.me)&&loc==="aeropuerto"&&rFilter!=="Grande"){const Lp=loopAg(s),alt=Lp?CATS.find(([k])=>Lp.cats[k]!=null):null;h+=`<div class="rk me"><span class="i">—</span><div class="n"><b>${LOOPN}</b><span>${Lp?`No ofrece ${esc(cl(cat))}${alt?`; su auto más chico es ${esc(cl(alt[0]))} a ${esc(usd(price(Lp,alt[0])))}`:""}`:"Sin tarifas cargadas"}</span></div><span class="v">—</span></div>`}
+  $("rList").innerHTML=h||`<p class="empty">No hay rentadoras en este filtro.</p>`;
+  $("rMore").hidden=L.length<=12;$("rMore").textContent=rAll?"Ver menos":`Ver las ${L.length}`;
+  $("rNote").textContent=loc==="centro"?(s.centro?.note||""):useD()?(s.directSearch?.note||""):"Precios de KAYAK con impuestos incluidos. Las ofertas de menos de $15 por día que se repiten en todas las fechas no se tienen en cuenta en el calendario.";
 }
-
-function renderGoogle(){
-  const s=latest(),G=snaps.length?(window.__D?.google||{}):{};
-  $("gSub").textContent=(loc==="centro"?"Fichas de Google de las sucursales del centro. ":"Fichas de Google de las sucursales de la zona del aeropuerto. Las que tienen menos de 20 reseñas van al final, porque su nota es poco confiable. ")+(G.note?G.note.replace(/^Valoración[^.]*\.\s*/,''):'');
-  let L=agsOf(s).filter(a=>!a.me&&a.google?.rating).map(a=>({n:a.name,g:a.google,t:a.type}));
-  if(loc==="aeropuerto"&&cfg.loopGoogle)L.push({n:"Loop Rent a Car",g:cfg.loopGoogle,t:"me"});
-  if(loc==="aeropuerto")L=L.concat((G.others||[]).filter(o=>!/centro/i.test(o.name)).map(o=>({n:o.name,g:o,t:"ot"})));
-  if(loc==="centro")L=L.concat((G.others||[]).filter(o=>/centro/i.test(o.name)).map(o=>({n:o.name.replace(/\s*\(centro\)/,''),g:o,t:"ot"})));
-  const few=x=>x.g.reviews<20?1:0;L.sort((a,b)=>gSort==="rating"?(few(a)-few(b))||(b.g.rating-a.g.rating)||(b.g.reviews-a.g.reviews):(b.g.reviews-a.g.reviews));
-  const gShow=gMore?L:L.slice(0,15);$("gMore").hidden=L.length<=15;$("gMore").textContent=gMore?"Ver menos":`Ver las ${L.length}`;
-  $("gl").innerHTML=gShow.map(x=>`<div class="gr ${x.t==="me"?"me":x.t==="ot"?"ot":""}"><span class="n">${esc(x.n)}${x.g.address||x.t==="ot"?`<small>${esc(x.g.address||"")}${x.t==="ot"?" · sin precios relevados":""}</small>`:""}</span><span class="r num ${x.g.rating<3.5?"lo":""}">★ ${esc(x.g.rating.toLocaleString('es-AR',{minimumFractionDigits:1}))}</span><span class="tk"><div style="width:${x.g.rating/5*100}%"></div></span><span class="c num">${esc(x.g.reviews.toLocaleString('es-AR'))} ${x.g.reviews===1?'reseña':'reseñas'}${x.g.reviews<20?' · pocas':''}</span></div>`).join("")||`<p class="empty">Sin datos de Google.</p>`;
-    document.querySelectorAll("#tGs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===gSort));
-}
-
-function renderChanges(){
-  const s=latest(),p=prev();
-  if(!p){$("chgSub").textContent="Por ahora hay una sola búsqueda guardada. Desde la próxima vas a ver acá las subas, bajas y rentadoras nuevas.";$("chg").innerHTML="";return}
-  $("chgSub").textContent=`${CN[cat]}: cambios de más del 5% entre el ${fdate(p.date)} y el ${fdate(s.date)}.`;
-  const pm=new Map(agsOf(p).map(a=>[a.name,a])),out=[];
-  for(const a of agsOf(s)){const v=price(a,cat);if(v==null)continue;const o=price(pm.get(a.name),cat);
-    if(o==null){if(!a.me)out.push([a.name,`Nueva: ${usd(v)}`,"",1e6]);continue}
-    const d=v-o;if(Math.abs(d)/o>.05)out.push([a.name,`${usd(o)} → ${usd(v)} (${d>0?"+":""}${(d/o*100).toFixed(0)}%)`,d>0?"up":"down",Math.abs(d)])}
-  out.sort((a,b)=>b[3]-a[3]);
-  $("chg").innerHTML=out.length?out.map(x=>`<div><span>${esc(x[0])}</span><span class="${x[2]} num">${x[2]==="up"?"Subió ":x[2]==="down"?"Bajó ":""}${esc(x[1])}</span></div>`).join(""):`<p class="empty">Sin cambios importantes en esta categoría.</p>`;
-}
-
-function renderHist(){
-  const hs=$("hsel"),hc=$("hcat"),names=[...new Set(snaps.flatMap(s=>agsOf(s).map(a=>a.name)))].sort((a,b)=>a.localeCompare(b)),cur=hs.value;
-  hs.innerHTML=names.map(n=>`<option>${esc(n)}</option>`).join("");
-  const bn=agsOf(latest()).filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat))[0]?.name;
-  hs.value=names.includes(cur)?cur:(bn||names[0]);hc.innerHTML=CATS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");hc.value=cat;drawHist();
-}
-function drawHist(){
-  const svg=$("hsvg"),W=svg.clientWidth||600,H=280,P={l:56,r:16,t:16,b:34},name=$("hsel").value,k=$("hcat").value;
-  const pts=snaps.map(s=>{const a=agsOf(s).find(x=>x.name===name),v=price(a,k);return v!=null?{d:s.date,v,m:minOf(s)[k]}:null}).filter(Boolean);
-  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
-  if(!pts.length){svg.innerHTML=`<text x="${P.l}" y="40" fill="currentColor" opacity=".6" font-size="15">${esc(name)} no tiene precios en esta categoría.</text>`;return}
-  const me=lp(k),mx=Math.max(...pts.flatMap(p=>[p.v,p.m||0]),me||0)*1.15||1;
-  const x=i=>pts.length===1?(P.l+W-P.r)/2:P.l+i*(W-P.l-P.r)/(pts.length-1),y=v=>H-P.b-(v/mx)*(H-P.t-P.b);
-  let g="";for(let i=0;i<=4;i++){const v=mx*i/4;g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".1"/><text x="${P.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${esc(usd(Math.round(v)))}</text>`}
-  const step=Math.ceil(pts.length/7),lab=pts.map((p,i)=>i%step===0||i===pts.length-1?`<text x="${x(i)}" y="${H-10}" text-anchor="middle" font-size="12" fill="currentColor" opacity=".6">${esc(fdate(p.d))}</text>`:"").join("");
-  const line=(f,st)=>`<path d="${pts.map((p,i)=>`${i?"L":"M"}${x(i)},${y(f(p))}`).join("")}" fill="none" ${st}/>`;
-  const minL=pts.every(p=>p.m!=null)?line(p=>p.m,'stroke="var(--red)" stroke-width="2" stroke-dasharray="5 4"'):"";
-  const loopL=me?`<line x1="${P.l}" x2="${W-P.r}" y1="${y(me)}" y2="${y(me)}" stroke="currentColor" stroke-width="2"/><text x="${W-P.r}" y="${y(me)-6}" text-anchor="end" font-size="12" fill="currentColor">Loop ${esc(usd(me))}</text>`:"";
-  svg.innerHTML=g+minL+loopL+line(p=>p.v,'stroke="var(--blue)" stroke-width="2.5"')+pts.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.v)}" r="5" fill="var(--blue)"><title>${esc(fdate(p.d))}: ${esc(usd(p.v))}</title></circle>`).join("")+lab;
-}
+$("rFilter").onclick=e=>{const b=e.target.closest("button");if(b){rFilter=b.dataset.v;rAll=false;renderRank()}};
+$("rMore").onclick=()=>{rAll=!rAll;renderRank()};
 
 /* ---------- Calendario ---------- */
-const MES=["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
-const pd=d=>{const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd)};
-const iso=dt=>`${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`;
-const fshort=d=>pd(d).toLocaleDateString("es-AR",{day:"numeric",month:"short"}).replace(".","");
-let cal=[],calMonth=null,calSel=null,calKeys=[];
 const mk=d=>d.slice(0,7);
-const monthKeys=()=>{const P=cfg.calendarPlan||{},st=new Set(cal.map(e=>mk(e.search.from)));if(P.year)for(let m=1;m<=12;m++)st.add(`${P.year}-${String(m).padStart(2,"0")}`);return [...st].sort()};
-const inView=e=>calKeys.includes(mk(e.search.from));
-function buildCal(D){
+function buildCal(){
   const out=(D.calendar||[]).filter(e=>e?.search?.from).map(e=>({...e,kind:"cal"}));
-  const have=new Set(out.map(e=>e.search.from+"|"+e.search.to));
-  const L=latest();
+  const have=new Set(out.map(e=>e.search.from+"|"+e.search.to)),L=latest();
   for(const s of snaps){const k=s.search?.from+"|"+s.search?.to;if(!s.search?.from||have.has(k))continue;
-    const later=snaps.filter(x=>x.search?.from===s.search.from&&x.search?.to===s.search.to);const last=later[later.length-1];if(last!==s)continue;
-    out.push({...s,kind:"diaria",loop:s===L?{cats:cfg.loopPrices||{},incl:cfg.loopIncl||{},note:cfg.loopNote||""}:null,
-      history:later.slice(0,-1).map(x=>({date:x.date,categoryMin:x.categoryMin||{},categoryWho:x.categoryWho||{},categoryMinDirect:x.categoryMinDirect||{},loop:{}}))});have.add(k)}
+    const same=snaps.filter(x=>x.search?.from===s.search.from&&x.search?.to===s.search.to);if(same[same.length-1]!==s)continue;
+    out.push({...s,kind:"diaria",loop:s===L?{cats:cfg.loopPrices||{},incl:cfg.loopIncl||{}}:null,history:same.slice(0,-1).map(x=>({date:x.date,categoryMin:x.categoryMin||{},categoryWho:x.categoryWho||{},categoryMinDirect:x.categoryMinDirect||{}}))});have.add(k)}
   cal=out.sort((a,b)=>a.search.from.localeCompare(b.search.from));
-  const keys=monthKeys(),now=mk(iso(new Date()));
-  if(calMonth!=="all"&&!keys.includes(calMonth))calMonth=keys.includes(now)?now:(keys.find(k=>k>=now)||keys[keys.length-1]||null);
 }
-const eMin=(e,k)=>{let m=null,w=null;for(const a of agsOf(e)){const v=price(a,k);if(v!=null&&(m==null||v<m)){m=v;w=a.name}}return [m,w]};
-const eLoop=(e,k)=>{const v=+e?.loop?.cats?.[k];return v>0&&loc==="aeropuerto"?(fin?estP(v,e.loop.incl||{}):v):null};
-const hMin=(h,k)=>{const v=(useD()?h.categoryMinDirect:h.categoryMin)?.[k];return v==null?null:(fin&&!useD()?estP(v,latest()?.kayakIncl||{impuestos:true}):(fin?null:v))};
+const monthKeys=()=>{const P=cfg.calendarPlan||{},st=new Set(cal.map(e=>mk(e.search.from)));if(P.year)for(let m=1;m<=12;m++)st.add(`${P.year}-${String(m).padStart(2,"0")}`);return [...st].sort()};
 function renderCal(){
-  if(!cal.length&&!cfg.calendarPlan){$("calendario").hidden=true;return}
-  const P=cfg.calendarPlan||{},keys=monthKeys(),one=calMonth!=="all";
-  if(one&&!keys.includes(calMonth))calMonth=keys[0];
-  calKeys=one?[calMonth]:keys;
-  $("tMonth").innerHTML=keys.map((k,i)=>{const[y,m]=k.split("-").map(Number);return `<button data-v="${k}" aria-pressed="${k===calMonth}">${MES[m-1]}${i===0||m===1?" "+y:""}</button>`}).join("")+`<button class="all" data-v="all" aria-pressed="${!one}">Todos los meses</button>`;
-  const done=cal.filter(e=>inView(e)&&eMin(e,cat)[0]!=null);
-  if(one&&(calSel==null||!cal[calSel]||!inView(cal[calSel]))){const f=cal.findIndex(e=>inView(e)&&eMin(e,cat)[0]!=null);calSel=f<0?null:f}
-  const per=one?(()=>{const[y,m]=calMonth.split("-").map(Number);return `${MES[m-1].toLowerCase()} de ${y}`})():"todos los meses";
-  $("calSub").textContent=`${CN[cat]} · precio más barato por día para cada fecha de retiro (${loc==="centro"?"centro de Miami":"aeropuerto de Miami"}, ${useD()?"web de cada rentadora":"KAYAK"}${fin?", final estimado":""}). Tocá una fecha para ver el detalle. ${done.length} fecha${done.length===1?"":"s"} buscada${done.length===1?"":"s"} en ${per}.`;
-  const vals=cal.map(e=>eMin(e,cat)[0]).filter(v=>v!=null).sort((a,b)=>a-b),q1=vals[Math.floor((vals.length-1)/3)],q2=vals[Math.floor((vals.length-1)*2/3)];
-  const lvl=v=>vals.length<3||v==null?"":(v<=q1?"lo":v>q2?"hi":"md");
-  const months=calKeys.map(k=>k.split("-").map(Number));
-  const ki=keys.indexOf(calMonth),lab=k=>{if(!k)return"";const[y,m]=k.split("-").map(Number);return MES[m-1]};
-  $("mnav").hidden=!one;
-  if(one){const[y,m]=calMonth.split("-").map(Number);$("mnav").innerHTML=`<button data-d="-1" ${ki<=0?"disabled":""}>‹ ${esc(lab(keys[ki-1])||"Anterior")}</button><h3>${MES[m-1]}<small>${y}</small></h3><button data-d="1" ${ki>=keys.length-1?"disabled":""}>${esc(lab(keys[ki+1])||"Siguiente")} ›</button>`}
-  $("months").className="months"+(one?" one":"");
-  $("cchartT").hidden=one;$("csvg").style.display=one?"none":"";
-  $("months").innerHTML=months.map(([calYear,mm])=>{const m=mm-1;
-    const first=new Date(calYear,m,1),nd=new Date(calYear,m+1,0).getDate(),off=(first.getDay()+6)%7;
-    const es=cal.map((e,i)=>({e,i})).filter(({e})=>pd(e.search.from).getFullYear()===calYear&&pd(e.search.from).getMonth()===m);
-    const plan=(P.year===calYear?(P.slots||[]):[]).map(([a,b])=>[iso(new Date(calYear,m,a)),iso(new Date(calYear,m,b))]).filter(([f,t])=>!es.some(({e})=>e.search.from===f&&e.search.to===t));
-    const day={};
-    for(const {e} of es){for(let d=pd(e.search.from);d<pd(e.search.to)||iso(d)===e.search.to;d.setDate(d.getDate()+1)){if(d.getMonth()===m)day[d.getDate()]=day[d.getDate()]||"rng"}day[pd(e.search.from).getDate()]="pk "+lvl(eMin(e,cat)[0])}
-    for(const [f] of plan){const d=pd(f).getDate();if(!day[d])day[d]="plan"}
-    const grid=["L","M","M","J","V","S","D"].map(x=>`<b>${x}</b>`).join("")+Array(off).fill("<span></span>").join("")+[...Array(nd).keys()].map(i=>`<span class="${day[i+1]||""}">${i+1}</span>`).join("");
-    const items=[...es.map(({e,i})=>({f:e.search.from,html:(()=>{const[v,w]=eMin(e,cat),me=eLoop(e,cat);let t="";if(me&&v!=null){const d=me-v;t=d>0?`<span class="t up">Loop ${usd(me)} · +${(d/v*100).toFixed(0)}%</span>`:`<span class="t down">Loop ${usd(me)} · la más barata</span>`}
-        return `<button class="slot ${lvl(v)}" data-i="${i}" aria-pressed="${calSel===i}"><span class="d">${esc(fshort(e.search.from))} → ${esc(fshort(e.search.to))}</span><span class="w">${esc(w||"sin ofertas")}</span><span class="p num">${esc(usd(v))}</span>${t}</button>`})()})),
-      ...plan.map(([f,t])=>({f,html:`<div class="slot empty"><span class="d">${esc(fshort(f))} → ${esc(fshort(t))}</span><span class="w">Sin buscar todavía</span><span></span></div>`}))].sort((a,b)=>a.f.localeCompare(b.f));
-    return `<div class="mo${one?" one":""}"><h3>${MES[m]}<small>${calYear}</small></h3><div class="mini" aria-hidden="true">${grid}</div><div class="slots">${items.map(x=>x.html).join("")||'<p class="empty" style="font-size:14px;margin:0">Sin búsquedas.</p>'}</div></div>`}).join("");
-  renderMonthTab(one);drawCal();renderCalDet();
+  const keys=monthKeys(),now=mk(iso(new Date()));
+  if(!keys.includes(calMonth))calMonth=keys.includes(now)?now:(keys.find(k=>k>=now)||keys[keys.length-1]);
+  if(!calMonth){$("quin").innerHTML=`<p class="empty">Todavía no hay fechas buscadas.</p>`;return}
+  const[y,m]=calMonth.split("-").map(Number),i=keys.indexOf(calMonth);
+  $("mTitle").innerHTML=`${MES[m-1]}<small>${y}</small>`;$("mPrev").disabled=i<=0;$("mNext").disabled=i>=keys.length-1;
+  $("months").innerHTML=keys.map((k,j)=>{const[yy,mm]=k.split("-").map(Number);return `<button data-v="${k}" aria-pressed="${k===calMonth}">${MES[mm-1].slice(0,3)}${j===0||mm===1?" "+String(yy).slice(2):""}</button>`}).join("");
+  const on=$("months").querySelector("[aria-pressed=true]");on&&on.scrollIntoView({block:"nearest",inline:"center"});
+  const es=cal.map((e,idx)=>({e,idx})).filter(({e})=>mk(e.search.from)===calMonth);
+  $("cSub").textContent=es.length?`Precio por día para alquilar 1 día con retiro a las 10:00 · ${ctxText()}. Tocá "Ver detalle" para ver todas las rentadoras.`:"";
+  if(!es.length){$("quin").innerHTML=`<div class="card"><p class="empty">Todavía no se buscaron fechas en ${MES[m-1].toLowerCase()}.</p></div>`;return}
+  $("quin").innerHTML=es.map(({e,idx})=>{const sr=e.search;
+    const rows=CATS.map(([k,l])=>{const t=stats(e,k);if(!t.best)return"";const b=price(t.best,k),lv=t.me?price(t.me,k):null;
+      const lt=!t.me?`<span class="na">—</span>`:`<span class="num">${esc(usd(lv))}</span><small class="${lv<=b?"d":"u"}" style="color:${lv<=b?"var(--green)":"var(--red)"}">${lv<=b?"la más barata":t.pos+"° de "+t.n}</small>`;
+      return `<div class="qrow ${k===cat?"sel":""}"><span class="n">${l}<small>${esc(t.best.name)}${t.worst?` · más caro ${esc(usd(price(t.worst,k)))}`:""}</small></span><span class="p num">${esc(usd(b))}</span><span class="lp">${lt}</span></div>`}).join("");
+    return `<div class="card qcard"><div class="qh"><b>${esc(fshort(sr.from))} → ${esc(fshort(sr.to))}</b><span>${sr.days} día${sr.days>1?"s":""} · buscado el ${esc(fshort(e.date))}</span></div><div class="qrow" style="padding-top:8px;padding-bottom:6px;font-size:12px;color:var(--mute);font-weight:600"><span>Categoría</span><span>Más barato</span><span style="text-align:end;min-width:74px">Loop</span></div>${rows||`<p class="empty">Sin precios con estos ajustes.</p>`}<button class="qopen" data-i="${idx}" type="button">Ver detalle de esta fecha ›</button></div>`}).join("");
 }
-function renderMonthTab(one){
-  const el=$("mtab");if(!one){el.innerHTML="";return}
-  const es=cal.filter(inView);if(!es.length){el.innerHTML="";return}
-  const ks=CATS.filter(([k])=>es.some(e=>eMin(e,k)[0]!=null||eLoop(e,k)));
-  const hasLoop=es.some(e=>CATS.some(([k])=>eLoop(e,k)));
-  const head=`<thead><tr><th rowspan="2">Categoría</th>${es.map(e=>`<th class="q" colspan="${hasLoop?3:2}" style="text-align:center">Retiro ${esc(fshort(e.search.from))} → ${esc(fshort(e.search.to))}</th>`).join("")}</tr><tr>${es.map(()=>`<th class="q">Más barato</th><th>Más caro</th>${hasLoop?"<th>Loop</th>":""}`).join("")}</tr></thead>`;
-  const body=ks.map(([k,l])=>`<tr data-k="${k}" class="${k===cat?"sel":""}"><td><b>${l}</b></td>${es.map(e=>{const[v,w]=eMin(e,k),me=eLoop(e,k);
-    const A=agsOf(e),[hv,hw]=mxOf(A,k),rk=rankOf(A,k);
-    const c1=v!=null?`<td class="q num"><b class="lo">${esc(usd(v))}</b><small>${esc(w)}</small></td>`:`<td class="q" style="color:var(--mute)">sin ofertas</td>`;
-    const c0=hv!=null&&hv!==v?`<td class="num"><b class="hi">${esc(usd(hv))}</b><small>${esc(hw)}</small></td>`:`<td style="color:var(--mute)">—</td>`;
-    if(!hasLoop)return c1+c0;
-    const c2=me?`<td class="num"><b>${esc(usd(me))}</b>${rk?`<small class="${rk[0]===1?"down":rk[0]===rk[1]?"up":""}">${rk[0]===1?"la más barata":rk[0]===rk[1]?"la más cara":"puesto "+rk[0]+" de "+rk[1]}${rk[0]>1&&v?" · +"+((me-v)/v*100).toFixed(0)+"%":""}</small>`:""}</td>`:`<td style="color:var(--mute)">—</td>`;
-    return c1+c0+c2}).join("")}</tr>`).join("");
-  el.innerHTML=`<h4>Precio de cada categoría en el mes</h4><p class="s2">Precio por día del más barato y del más caro en cada quincena${hasLoop?", y la tarifa de Loop con su puesto entre todas (Loop cuenta como una rentadora más)":""}. Tocá una categoría para ver su ranking abajo.</p><div class="mtw"><table class="mt">${head}<tbody>${body}</tbody></table></div>`;
+$("months").onclick=e=>{const b=e.target.closest("button[data-v]");if(b){calMonth=b.dataset.v;renderCal()}};
+$("mPrev").onclick=()=>{const k=monthKeys(),i=k.indexOf(calMonth);if(i>0){calMonth=k[i-1];renderCal()}};
+$("mNext").onclick=()=>{const k=monthKeys(),i=k.indexOf(calMonth);if(i<k.length-1){calMonth=k[i+1];renderCal()}};
+$("quin").onclick=e=>{const b=e.target.closest("button[data-i]");if(b)openDet(+b.dataset.i)};
+const hMin=(h,k)=>{const v=(useD()?h.categoryMinDirect:h.categoryMin)?.[k];return v==null||fin?null:v};
+let detI=null;
+function openDet(i){detI=i;renderDet();$("sheet").classList.add("on");$("sheet").setAttribute("aria-hidden","false");$("sheet").scrollTop=0;document.body.style.overflow="hidden";history.pushState({det:1},"")}
+function closeDet(){$("sheet").classList.remove("on");$("sheet").setAttribute("aria-hidden","true");document.body.style.overflow="";detI=null}
+$("shX").onclick=()=>{if(history.state?.det)history.back();else closeDet()};
+addEventListener("popstate",()=>{if(detI!=null)closeDet()});
+function renderDet(){
+  const e=cal[detI];if(!e)return;const sr=e.search,st=stats(e,cat);
+  $("shT").textContent=`${fshort(sr.from)} → ${fshort(sr.to)} ${pd(sr.from).getFullYear()}`;
+  let h=`<h1>${esc(CN[cat])}</h1><p class="sub">Retiro ${esc(fdate(sr.from))}, devolución ${esc(fdate(sr.to))} · ${sr.days} día${sr.days>1?"s":""} · buscado el ${esc(fdate(e.date))} · ${esc(ctxText())}</p>`;
+  if(e.summary)h+=`<details class="sum" style="margin:0 0 14px"><summary>Ver el resumen de esta búsqueda</summary><p>${esc(e.summary)}</p></details>`;
+  h+=`<div class="hero">${st.best?`<div class="card big lo"><small>Más barato</small><b class="num">${esc(usd(price(st.best,cat)))}</b><span>${esc(st.best.name)}</span></div><div class="card big hi"><small>Más caro</small><b class="num">${esc(usd(st.worst?price(st.worst,cat):null))}</b><span>${esc(st.worst?.name||"")}</span></div>`:`<div class="card" style="grid-column:1/-1"><p class="empty">Sin ofertas en ${esc(cl(cat))}.</p></div>`}`;
+  if(st.me){const v=price(st.me,cat),b=price(st.best,cat);h+=`<div class="card loopc"><div class="pos"><b>${st.pos}°</b><span>de ${st.n}</span></div><div class="tx"><small>Loop</small><b class="num">${esc(usd(v))}</b><span>${v<=b?"Es la más barata de todas.":`+${pct(v,b)}% sobre el más barato.`}</span></div></div>`}
+  h+=`</div><h2>Ranking en ${esc(cl(cat))}</h2><div class="list">${rankRows(st.L,cat,false)||`<p class="empty">Sin ofertas.</p>`}</div>`;
+  const hs=(e.history||[]).map(x=>{const v=hMin(x,cat);if(v==null)return"";const n=st.best?price(st.best,cat):null;return `<div><span>Buscado el ${esc(fdate(x.date))}</span><span class="num">${esc(usd(v))}${n!=null?` → ahora ${esc(usd(n))} <b style="color:${n>v?"var(--red)":"var(--green)"}">(${n>v?"+":""}${pct(n,v)}%)</b>`:""}</span></div>`}).join("");
+  h+=`<h2>Cómo fue cambiando</h2><div class="card hl">${hs||`<p class="empty" style="padding:4px">Es la primera vez que se busca esta fecha.</p>`}</div>`;
+  $("shB").innerHTML=h;
 }
-function drawCal(){
-  const svg=$("csvg"),W=svg.clientWidth||600,H=260,P={l:56,r:16,t:20,b:34};
-  const pts=cal.filter(inView).map(e=>{const[v,w]=eMin(e,cat);return v!=null?{d:e.search.from,v,w,me:eLoop(e,cat),e}:null}).filter(Boolean);
-  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);$("cchartT").textContent=`Cómo cambia el más barato en ${cl(cat)} según el mes de retiro`;
-  if(!pts.length){svg.innerHTML=`<text x="${P.l}" y="40" fill="currentColor" opacity=".6" font-size="15">Todavía no hay fechas buscadas para esta categoría.</text>`;return}
-  const mx=Math.max(...pts.flatMap(p=>[p.v,p.me||0]))*1.15||1;
-  const x=i=>pts.length===1?(P.l+W-P.r)/2:P.l+i*(W-P.l-P.r)/(pts.length-1),y=v=>H-P.b-(v/mx)*(H-P.t-P.b);
-  let g="";for(let i=0;i<=4;i++){const v=mx*i/4;g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".1"/><text x="${P.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="currentColor" opacity=".6">${esc(usd(Math.round(v)))}</text>`}
-  const step=Math.ceil(pts.length/(W<500?4:8)),lab=pts.map((p,i)=>i%step===0||i===pts.length-1?`<text x="${x(i)}" y="${H-10}" text-anchor="${pts.length>1&&i===pts.length-1?"end":i===0&&pts.length>1?"start":"middle"}" font-size="12" fill="currentColor" opacity=".6">${esc(fshort(p.d))}</text>`:"").join("");
-  const line=(f,st)=>{const q=pts.map((p,i)=>[i,f(p)]).filter(z=>z[1]!=null);return q.length>1?`<path d="${q.map(([i,v],j)=>`${j?"L":"M"}${x(i)},${y(v)}`).join("")}" fill="none" ${st}/>`:""};
-  const loopPts=pts.map((p,i)=>p.me?`<circle cx="${x(i)}" cy="${y(p.me)}" r="4" fill="var(--ink)"><title>Loop ${esc(fshort(p.d))}: ${esc(usd(p.me))}</title></circle>`:"").join("");
-  svg.innerHTML=g+line(p=>p.me,'stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 4"')+loopPts+line(p=>p.v,'stroke="var(--blue)" stroke-width="2.5"')+pts.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.v)}" r="5" fill="var(--blue)"><title>${esc(fshort(p.d))}: ${esc(usd(p.v))} (${esc(p.w)})</title></circle>`).join("")+lab+(pts.some(p=>p.me)?`<text x="${W-P.r}" y="14" text-anchor="end" font-size="12" fill="currentColor" opacity=".7">— azul: más barato · puntos negros: Loop</text>`:"");
-}
-function mxAll(e){
-  const A=agsOf(e).filter(a=>CATS.some(([k])=>price(a,k)!=null)),cs=CATS.filter(([k])=>A.some(a=>price(a,k)!=null)||eLoop(e,k));
-  if(!A.length)return "";
-  const mn=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,v.length?Math.min(...v):null]}));
-  const mxv=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,v.length>1?Math.max(...v):null]}));
-  const rows=A.sort((a,b)=>((price(a,cat)??1e9)-(price(b,cat)??1e9))||a.name.localeCompare(b.name));
-  return `<h4 class="mxh">Todas las rentadoras en todas las categorías</h4><p class="s2">Precio por día. En verde el más barato y en rojo el más caro de cada categoría. Loop está marcada en celeste. Ordenado por ${esc(cl(cat))}.</p><div class="scroll"><table class="mx"><thead><tr><th>Rentadora</th>${cs.map(([k,l])=>`<th class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${rows.map(a=>`<tr class="${a.me?"me":""}"><td>${a.me?"<b>"+esc(a.name)+"</b>":esc(a.name)}</td>${cs.map(([k])=>{const v=price(a,k);return v==null?`<td style="color:var(--mute)">·</td>`:`<td class="num ${v===mn[k]?"best":v===mxv[k]?"worst":""}">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
-}
-function renderCalDet(){
-  const el=$("cdet"),e=cal[calSel];if(e==null||!inView(e)){el.hidden=true;return}
-  el.hidden=false;const sr=e.search,yr=pd(sr.from).getFullYear();
-  const EA=agsOf(e);
-  const cards=CATS.map(([k,l])=>{const[v,w]=eMin(e,k);if(v==null)return"";const me=eLoop(e,k),[hv,hw]=mxOf(EA,k),rk=rankOf(EA,k);let t="";if(me&&rk){const d=me-v;t=d>0?`<span class="tag bad">Loop ${esc(usd(me))} · puesto ${rk[0]} de ${rk[1]} · +${(d/v*100).toFixed(0)}%</span>`:`<span class="tag good">Loop es la más barata</span>`}
-    return `<div class="cat" ${k===cat?'aria-pressed="true"':""}><h3>${l}</h3><div class="p num">${esc(usd(v))}<small> /día</small></div><div class="who">Más barato: ${esc(w)}</div>${hv!=null&&hv!==v?`<div class="hiw">Más caro: <b class="num">${esc(usd(hv))}</b> ${esc(hw)}</div>`:""}${t}</div>`}).join("");
-  const all=EA.filter(a=>price(a,cat)!=null).sort((a,b)=>price(a,cat)-price(b,cat)).map((a,i,arr)=>({n:a.name,t:a.me?"me":a.type,v:price(a,cat),best:i===0,worst:arr.length>1&&i===arr.length-1}));
-  const list=all.filter((x,i)=>i<10||x.t==="me"||x.worst);
-  const vs2=list.map(x=>x.v),med2=vs2[Math.floor(vs2.length/2)]||1,MAX=Math.min(Math.max(...vs2,1),Math.max((vs2[0]||1)*3,med2*2));
-  const bars=list.map(x=>`<div class="row ${x.t==="Grande"?"big":""} ${x.best?"top1":""} ${x.worst?"last":""} ${x.t==="me"?"me":""}"><span class="n">${x.best?'<em class="bt lo">más barata</em>':x.worst?'<em class="bt hi">más cara</em>':""}${esc(x.n)}${all.length>10&&x===list[10]?"":""}</span><div class="track"><div class="fill" style="width:${Math.max(2,Math.min(x.v,MAX)/MAX*100)}%"></div></div><span class="v num">${esc(usd(x.v))}</span></div>`).join("");
-  const nowV=eMin(e,cat)[0];
-  const hs=(e.history||[]).map(h=>{const v=hMin(h,cat);return v==null?"":`<div><span>Buscado el ${esc(fdate(h.date))}</span><span class="num">${esc(usd(v))} ${esc(h.categoryWho?.[cat]&&!useD()?"("+h.categoryWho[cat]+")":"")}${nowV!=null?` → hoy ${esc(usd(nowV))} <span class="${nowV>v?"up":"down"}">(${nowV>v?"+":""}${((nowV-v)/v*100).toFixed(0)}%)</span>`:""}</span></div>`}).join("");
-  el.innerHTML=`<h3>Retiro ${esc(fdate(sr.from))} ${yr}, devolución ${esc(fdate(sr.to))}</h3><p class="meta2">${sr.days} día${sr.days>1?"s":""} · 10:00 · buscado el ${esc(fdate(e.date))} · ${esc(e.source||"KAYAK")}${e.kind==="diaria"?" · búsqueda diaria (hoy + 7 días)":""}</p>
-  ${e.summary?`<div class="summary" style="margin:0 0 18px"><b>Resumen</b><span>${esc(e.summary)}</span></div>`:""}
-  <div class="cats">${cards||'<p class="empty">Sin precios para esta vista.</p>'}</div>
-  <h4>Ranking en ${esc(cl(cat))}</h4><div class="bars">${bars||'<p class="empty">Sin ofertas en esta categoría.</p>'}${loc==="aeropuerto"&&!list.some(x=>x.t==="me")?noLoopRow(cat,e):""}</div>
-  ${mxAll(e)}
-  <h4>Cómo fue cambiando esta fecha</h4><div class="hl">${hs||'<p class="empty" style="margin:0">Es la primera vez que se busca esta fecha. Cuando la vuelvas a pedir, acá vas a ver si subió o bajó.</p>'}</div>`;
-}
-$("mtab").addEventListener("click",e=>{const r=e.target.closest("tr[data-k]");if(r&&r.dataset.k!==cat){cat=r.dataset.k;sortK=null;showAll=false;render()}});
-$("tMonth").addEventListener("click",e=>{const b=e.target.closest("button");if(b){calMonth=b.dataset.v;calSel=null;renderCal();b.scrollIntoView({block:"nearest",inline:"center"})}});
-$("mnav").addEventListener("click",e=>{const b=e.target.closest("button[data-d]");if(!b||b.disabled)return;const k=monthKeys(),i=k.indexOf(calMonth)+ +b.dataset.d;if(k[i]){calMonth=k[i];calSel=null;renderCal();document.querySelector('#tMonth [aria-pressed=true]')?.scrollIntoView({block:"nearest",inline:"center"})}});
-$("months").addEventListener("click",e=>{const b=e.target.closest("button.slot");if(!b)return;const i=+b.dataset.i;calSel=calMonth!=="all"?i:(calSel===i?null:i);renderCal();if(calSel!=null)$("cdet").scrollIntoView({behavior:"smooth",block:"nearest"})});
-let view=location.hash==="#calendario"?"cal":"hoy";
-function applyView(){
-  const c=view==="cal";
-  document.querySelectorAll("body > section").forEach(x=>{x.hidden=(x.id==="calendario")!==c});
-  if(c&&!cal.length&&!cfg.calendarPlan)$("calendario").hidden=false;
-  $("title").hidden=$("meta").hidden=c;$("ctitle").hidden=$("cmeta").hidden=!c;$("nav").style.visibility=c?"hidden":"";
-  document.querySelectorAll("#views button[data-v],#appbar button").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===view));
-  if(c)drawCal();else drawHist();
-}
-const goView=e=>{const b=e.target.closest("button[data-v]");if(!b||b.dataset.v===view)return;view=b.dataset.v;history.replaceState(null,"",view==="cal"?"#calendario":location.pathname+location.search);applyView();scrollTo({top:0})};
-$("views").addEventListener("click",goView);$("appbar").addEventListener("click",goView);
-applyView();
-new ResizeObserver(()=>cal.length&&drawCal()).observe($("csvg"));
 
-const setCat=k=>{if(!k||k===cat)return;cat=k;sortK=null;showAll=false;render()};
-$("pills").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b)setCat(b.dataset.k)});
-$("cats").addEventListener("click",e=>{const b=e.target.closest("button[data-k]");if(b){setCat(b.dataset.k);$("ranking").scrollIntoView({behavior:"smooth"})}});
-$("tLoc").addEventListener("click",e=>{const b=e.target.closest("button");if(b){loc=b.dataset.v;sortK=null;render()}});
-$("tSrc").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&!b.disabled){src=b.dataset.v;sortK=null;render()}});
-$("tFin").addEventListener("click",e=>{const b=e.target.closest("button");if(b){fin=b.dataset.v==="fin";render()}});
-$("tType").addEventListener("click",e=>{const b=e.target.closest("button");if(b){filter=b.dataset.v;render()}});
-$("tGs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){gSort=b.dataset.v;renderGoogle()}});
-$("gMore").addEventListener("click",()=>{gMore=!gMore;renderGoogle()});
-$("vsMore").addEventListener("click",()=>{vsAll=!vsAll;renderVs()});
-$("moreBtn").addEventListener("click",()=>{showAll=!showAll;render()});
-$("mx").addEventListener("click",e=>{const th=e.target.closest("th[data-s]");if(!th)return;const k=th.dataset.s;sortDir=(sortK||cat)===k?-sortDir:1;sortK=k;renderMatrix()});
-$("hsel").addEventListener("change",drawHist);$("hcat").addEventListener("change",drawHist);
-matchMedia('(min-width:701px)').addEventListener('change',()=>snaps.length&&renderVs());
-const hro=new ResizeObserver(drawHist);hro.observe($("hsvg"));
-fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(D=>{
-  snaps=(D.snaps||[]).filter(d=>d&&d.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(D.cfg||{})};window.__D=D;buildCal(D);render()
-}).catch(()=>{$("title").textContent="No se pudieron cargar los datos. Probá recargar la página."});
+/* ---------- Más ---------- */
+function renderMas(){
+  const s=latest();if(!s)return;const k=cat;
+  // KAYAK vs web
+  $("vsS").textContent=`${CN[k]} · precio en KAYAK, en su web y final estimado`;
+  if(loc==="centro"){$("vs").innerHTML=`<p class="note">En el centro solo se relevó KAYAK.</p>`}
+  else{const rows=(s.agencies||[]).filter(a=>a.direct&&(kp(a,k)!=null||dp(a,k)!=null)).sort((a,b)=>(dp(a,k)??1e9)-(dp(b,k)??1e9));
+    const me=+cfg.loopPrices?.[k]||null;
+    const card=(n,K,W,F,note,isMe)=>`<div class="vsr ${isMe?"me":""}"><div class="t"><span>${esc(n)}</span>${K!=null&&W!=null?`<span style="color:${W>K?"var(--red)":"var(--green)"}">web ${W>K?"+":""}${pct(W,K)}%</span>`:""}</div><div class="g4"><div><small>KAYAK</small><b class="num">${esc(usd(K))}</b></div><div><small>Su web</small><b class="num">${esc(usd(W))}</b></div><div><small>Final estimado</small><b class="num">${esc(usd(F))}</b></div></div>${note?`<p>${esc(note)}</p>`:""}</div>`;
+    $("vs").innerHTML=(me?card("Loop (tu web)",null,me,estP(me,cfg.loopIncl||{}),cfg.loopNote,true):"")+rows.map(a=>card(a.name,kp(a,k),dp(a,k),estP(dp(a,k),a.direct?.incl),[a.direct.note,a.direct.centro].filter(Boolean).join(" "))).join("")||`<p class="note">Sin datos de webs propias en esta categoría.</p>`}
+  // Google
+  document.querySelectorAll("#gSort button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===gSort));
+  const G=D.google||{};let L=agsOf(s).filter(a=>!a.me&&a.google?.rating).map(a=>({n:a.name,g:a.google}));
+  if(loc==="aeropuerto"&&cfg.loopGoogle)L.push({n:"Loop Rent a Car",g:cfg.loopGoogle,me:1});
+  L=L.concat((G.others||[]).filter(o=>loc==="centro"?/centro/i.test(o.name):!/centro/i.test(o.name)).map(o=>({n:o.name.replace(/\s*\(centro\)/,""),g:o,ot:1})));
+  const few=x=>x.g.reviews<20?1:0;L.sort((a,b)=>gSort==="rating"?(few(a)-few(b))||(b.g.rating-a.g.rating)||(b.g.reviews-a.g.reviews):(b.g.reviews-a.g.reviews));
+  $("gl").innerHTML=L.map(x=>`<div class="gr ${x.me?"me":""}"><span class="n">${esc(x.n)}${x.ot?`<small>sin precios relevados</small>`:""}</span><span class="r num ${x.g.rating<3.5?"lo":""}">${esc(gstar(x.g))}</span><span class="c">${esc(x.g.reviews.toLocaleString("es-AR"))} reseñas${x.g.reviews<20?" · pocas, nota poco confiable":""}</span></div>`).join("")||`<p class="note">Sin datos.</p>`;
+  // Cambios
+  const p=prev();
+  if(!p){$("chg").innerHTML=`<p class="note">Todavía hay una sola búsqueda guardada.</p>`}
+  else{$("chgS").textContent=`${CN[k]}: entre el ${fdate(p.date)} y el ${fdate(s.date)}`;
+    const pm=new Map(agsOf(p).map(a=>[a.name,a])),out=[];
+    for(const a of agsOf(s)){const v=price(a,k);if(v==null||a.me)continue;const o=price(pm.get(a.name),k);if(o==null)continue;const d=v-o;if(Math.abs(d)/o>.05)out.push([a.name,o,v,d])}
+    out.sort((a,b)=>Math.abs(b[3])-Math.abs(a[3]));
+    $("chg").innerHTML=out.map(x=>`<div><span>${esc(x[0])}</span><span class="${x[3]>0?"u":"d"} num">${x[3]>0?"Subió":"Bajó"} ${esc(usd(x[1]))} → ${esc(usd(x[2]))} (${x[3]>0?"+":""}${pct(x[2],x[1])}%)</span></div>`).join("")||`<p class="note">Sin cambios importantes. Ojo: las búsquedas son para fechas distintas, así que los precios no siempre se pueden comparar.</p>`}
+  // Matriz
+  const A=agsOf(s),cs=CATS.filter(([c])=>A.some(a=>price(a,c)!=null));
+  const mm=Object.fromEntries(cs.map(([c])=>{const v=A.map(a=>price(a,c)).filter(x=>x!=null);return [c,[Math.min(...v),Math.max(...v)]]}));
+  const rows=A.filter(a=>cs.some(([c])=>price(a,c)!=null)).sort((a,b)=>(price(a,k)??1e9)-(price(b,k)??1e9));
+  $("mx").innerHTML=`<thead><tr><th>Rentadora</th>${cs.map(([c,l])=>`<th class="${c===k?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${rows.map(a=>`<tr class="${a.me?"me":""}"><td>${a.me?"<b>"+esc(a.name)+"</b>":esc(a.name)}</td>${cs.map(([c])=>{const v=price(a,c);if(v==null)return `<td style="color:var(--mute)">·</td>`;const[mn,mx]=mm[c];return `<td class="num ${v===mn?"b":v===mx&&mx>mn?"w":""}">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")}</tbody>`;
+  $("method").textContent=[s.priceNote,s.estimate?.note].filter(Boolean).join(" ");
 }
-</script>
-<script>
+$("gSort").onclick=e=>{const b=e.target.closest("button");if(b){gSort=b.dataset.v;renderMas()}};
+
+/* ---------- Navegación ---------- */
+function setView(v,scroll){view=v;
+  document.querySelectorAll(".screen").forEach(x=>x.hidden=x.id!=="s-"+v);
+  document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===v));
+  history.replaceState(history.state,"",v==="hoy"?location.pathname:"#"+v);
+  if(scroll)scrollTo({top:0});
+}
+$("tabs").onclick=e=>{const b=e.target.closest("button[data-v]");if(b)setView(b.dataset.v,true)};
+
+function renderAll(){if(!snaps.length)return;syncSettings();renderCats();renderHoy();renderRank();renderCal();renderMas();if(detI!=null)renderDet()}
+
+fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  D=d;snaps=(d.snaps||[]).filter(x=>x&&x.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(d.cfg||{})};buildCal();setView(view);renderAll();
+}).catch(()=>{$("hTitle").textContent="No se pudieron cargar los precios";$("hSub").textContent="Revisá la conexión y volvé a abrir la app."});
+setView(view);syncSettings();
+
+/* ---------- App instalable ---------- */
 if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
-let deferredPrompt=null;
-addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;document.getElementById("instBtn").classList.add("on")});
-document.getElementById("instBtn").addEventListener("click",async()=>{if(!deferredPrompt)return;deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;document.getElementById("instBtn").classList.remove("on")});
-addEventListener("appinstalled",()=>document.getElementById("instBtn").classList.remove("on"));
-(()=>{const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),sa=navigator.standalone||matchMedia("(display-mode: standalone)").matches;let seen=false;try{seen=localStorage.getItem("iosTip")==="1"}catch(e){}
-  if(ios&&!sa&&!seen)document.getElementById("iostip").classList.add("on");
-  document.getElementById("iosx").addEventListener("click",()=>{document.getElementById("iostip").classList.remove("on");try{localStorage.setItem("iosTip","1")}catch(e){}})})();
+let deferredPrompt=null;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),standalone=navigator.standalone||matchMedia("(display-mode: standalone)").matches;
+const showInst=t=>{if(standalone||store.get("instX")==="1")return;if(t)$("instTxt").innerHTML=t;$("inst").classList.add("on")};
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;$("instBtn").hidden=false;showInst()});
+if(ios){$("instBtn").hidden=true;showInst('Para instalarla en tu iPhone: tocá <b>Compartir</b> en Safari y después <b>Agregar a inicio</b>.')}
+$("instBtn").onclick=async()=>{if(!deferredPrompt)return;deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$("inst").classList.remove("on")};
+$("instX").onclick=()=>{$("inst").classList.remove("on");store.set("instX","1")};
+addEventListener("appinstalled",()=>$("inst").classList.remove("on"));
 let hiddenAt=0;document.addEventListener("visibilitychange",()=>{if(document.hidden)hiddenAt=Date.now();else if(hiddenAt&&Date.now()-hiddenAt>30*60*1000&&navigator.onLine)location.reload()});
-const setOff=()=>document.getElementById("offl").classList.toggle("on",!navigator.onLine);addEventListener("online",setOff);addEventListener("offline",setOff);setOff();
+const setOff=()=>$("offl").classList.toggle("on",!navigator.onLine);addEventListener("online",setOff);addEventListener("offline",setOff);setOff();
 </script>
 </body>
 </html>
