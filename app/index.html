@@ -84,6 +84,20 @@ h2{font-size:18px;margin:26px 0 10px;font-weight:700}
 .colhead{display:grid;grid-template-columns:1fr auto auto;gap:12px;padding:0 16px 6px;font-size:12px;color:var(--mute);font-weight:600}
 .colhead span:nth-child(2){text-align:end}.colhead span:nth-child(3){min-width:78px;text-align:end}
 
+.tw{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tb{border-collapse:separate;border-spacing:0;font-size:14px;width:100%}
+.tb th,.tb td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:end;white-space:nowrap}
+.tb tr:last-child td{border-bottom:0}
+.tb thead th{position:sticky;top:0;background:#fafcfc;font-size:12px;color:var(--mute);font-weight:700;cursor:pointer}
+.tb thead th.sel{color:#fff;background:var(--teal)}
+.tb th:first-child,.tb td:first-child{position:sticky;left:0;z-index:1;text-align:start;background:#fff;max-width:150px;overflow:hidden;text-overflow:ellipsis;box-shadow:1px 0 0 var(--line)}
+.tb thead th:first-child{background:#fafcfc;z-index:2;cursor:default}
+.tb td:first-child b{font-weight:600}.tb td:first-child small{display:block;font-size:11px;color:var(--mute);font-weight:500}
+.tb td.sel{background:#f5fbfa;font-weight:700}
+.tb td.b{color:var(--green);font-weight:800}.tb td.w{color:var(--red);font-weight:800}
+.tb td.x{color:#c3ccd1}
+.tb tr.me td,.tb tr.me td:first-child{background:var(--teal2)}.tb tr.me td:first-child b{color:var(--teal-d);font-weight:800}
+.tb tr.mn td{background:#fafcfc;font-weight:700;font-size:13px}.tb tr.mn td:first-child{background:#fafcfc;color:var(--mute)}
 details.sum{margin-top:16px}
 details.sum summary{cursor:pointer;font-weight:600;color:var(--teal-d);list-style:none;display:flex;align-items:center;gap:6px;min-height:44px}
 details.sum summary::-webkit-details-marker{display:none}
@@ -238,7 +252,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <div class="wrap">
     <div class="hd">
       <img src="logo.png" alt="Loop Rent a Car">
-      <div class="tt"><b>Precios</b><span>Competencia en Miami</span></div>
+      <div class="tt"><b>Precios</b><span>Aeropuerto de Miami</span></div>
       <button class="ctx" id="ctxBtn" type="button" aria-label="Cambiar ajustes de precios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span id="ctxTxt">Aeropuerto · KAYAK</span></button>
     </div>
     <div class="chips" id="cats" role="group" aria-label="Categoría de auto"></div>
@@ -253,9 +267,10 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
     <h1 id="hTitle">Cargando…</h1>
     <p class="sub" id="hSub"></p>
     <div class="hero" id="hero"></div>
-    <h2>Todas las categorías</h2>
-    <div class="colhead"><span>Categoría</span><span>Más barato</span><span>Loop</span></div>
-    <div class="list" id="catList"></div>
+    <h2 id="tTitle">Todos los precios</h2>
+    <p class="sub" id="tSub" style="margin-top:-4px"></p>
+    <div class="tw"><table class="tb" id="tb"></table></div>
+    <p class="note">Precio por día. En verde el más barato y en rojo el más caro de cada categoría. La categoría elegida va primera; tocá otra arriba de la tabla para ordenar por ella. Deslizá para los costados para ver todas.</p>
     <details class="sum" id="sumBox"><summary>Ver el resumen de la búsqueda</summary><p id="sumTxt"></p></details>
   </section>
 
@@ -272,6 +287,8 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <!-- COMPARAR -->
   <section class="screen" id="s-cmp" hidden>
     <h1 id="vTitle">KAYAK contra su web</h1>
+    <p class="sub" style="margin:0 0 6px;font-weight:600">Fecha de retiro</p>
+    <div class="chips" id="vDates" role="group" aria-label="Fecha" style="padding-bottom:8px"></div>
     <p class="sub" id="vSub"></p>
     <p class="sub" style="margin:0 0 6px;font-weight:600">Ordenar por</p><div class="seg" id="vSort"><button data-v="fin" aria-pressed="true">Final estimado</button><button data-v="web">Su web</button><button data-v="dif">Diferencia</button></div>
     <div class="vs" id="vs"></div>
@@ -292,7 +309,6 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
     <p class="sub">Comparaciones y detalles de la búsqueda del día.</p>
     <details class="acc"><summary><span class="ic">★</span><div><b>Opiniones en Google</b><span>Nota y cantidad de reseñas de cada rentadora</span></div></summary><div class="in"><div class="seg" id="gSort"><button data-v="rating" aria-pressed="true">Mejor nota</button><button data-v="reviews">Más reseñas</button></div><div class="gl" id="gl"></div></div></details>
     <details class="acc"><summary><span class="ic">↕</span><div><b>Qué cambió desde la búsqueda anterior</b><span id="chgS">Subas y bajas de más del 5%</span></div></summary><div class="in"><div class="chg" id="chg"></div></div></details>
-    <details class="acc"><summary><span class="ic">▦</span><div><b>Todas las rentadoras, todas las categorías</b><span>Tabla completa (deslizá para los costados)</span></div></summary><div class="in"><div class="mxw"><table class="mx" id="mx"></table></div><p class="note">En verde el más barato y en rojo el más caro de cada categoría.</p></div></details>
     <details class="acc"><summary><span class="ic">i</span><div><b>Cómo se calculan los precios</b><span>De dónde salen y qué incluyen</span></div></summary><div class="in"><p class="note" id="method" style="margin:0"></p></div></details>
   </section>
 </main>
@@ -310,7 +326,6 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 <div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="box">
   <h3 id="dlgT">Ajustes de precios</h3>
   <p class="sub" style="margin:0">Cambian lo que muestran todas las pantallas.</p>
-  <div class="opt"><span>Retiro en</span><div class="seg" id="oLoc"><button data-v="aeropuerto">Aeropuerto</button><button data-v="centro">Centro</button></div></div>
   <div class="opt"><span>Precios de</span><div class="seg" id="oSrc"><button data-v="kayak">KAYAK</button><button data-v="directo">Web de cada rentadora</button></div><p id="oSrcP"></p></div>
   <div class="opt"><span>Mostrar</span><div class="seg" id="oFin"><button data-v="pub">Precio publicado</button><button data-v="fin">Final estimado</button></div><p>"Final estimado" le suma a cada precio los impuestos, el seguro y los peajes que no incluye.</p></div>
   <button class="done" id="dlgOk" type="button">Listo</button>
@@ -330,8 +345,8 @@ const fshort=d=>pd(d).toLocaleDateString("es-AR",{day:"numeric",month:"short"}).
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
 
 let D=null,snaps=[],cfg={loopPrices:{}},cal=[];
-let cat=store.get("cat")||"intermedio",loc=store.get("loc")||"aeropuerto",src=store.get("src")||"kayak",fin=store.get("fin")==="1";
-let vSort="fin",view=(location.hash||"").replace("#","")||"hoy",rFilter="all",rAll=false,gSort="rating",calMonth=null;
+let cat=store.get("cat")||"intermedio",loc="aeropuerto",src=store.get("src")||"kayak",fin=store.get("fin")==="1";
+let vSort="fin",cmpI=-1,view=(location.hash||"").replace("#","")||"hoy",rFilter="all",rAll=false,gSort="rating",calMonth=null;
 if(!["hoy","rank","cmp","cal","mas"].includes(view))view="hoy";
 
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
@@ -351,19 +366,17 @@ const gstar=g=>g?.rating?`★ ${g.rating.toLocaleString("es-AR",{minimumFraction
 const pct=(a,b)=>Math.round((a-b)/b*100);
 
 /* ---------- Ajustes ---------- */
-function ctxText(){return (loc==="centro"?"Centro":"Aeropuerto")+" · "+(useD()?"Webs":"KAYAK")+(fin?" · final":"")}
+function ctxText(){return (useD()?"Web de cada una":"KAYAK")+(fin?" · final":"")}
 function syncSettings(){
   const sp=(id,v)=>document.querySelectorAll("#"+id+" button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===v));
-  sp("oLoc",loc);sp("oSrc",loc==="centro"?"kayak":src);sp("oFin",fin?"fin":"pub");
-  document.querySelector('#oSrc [data-v=directo]').disabled=loc==="centro";
-  $("oSrcP").textContent=loc==="centro"?"En el centro solo hay precios de KAYAK (allí solo operan cadenas grandes).":"KAYAK incluye impuestos. En la web de cada rentadora depende de cada una: lo aclara la sección \"Más\".";
+  sp("oSrc",src);sp("oFin",fin?"fin":"pub");
+  $("oSrcP").textContent="Todo es retiro en el aeropuerto de Miami. KAYAK incluye impuestos; en la web de cada rentadora depende de cada una (lo aclara la pantalla \"Comparar\").";
   $("ctxTxt").textContent=ctxText();
-  store.set("loc",loc);store.set("src",src);store.set("fin",fin?"1":"0");
+  store.set("src",src);store.set("fin",fin?"1":"0");
 }
 $("ctxBtn").onclick=()=>{syncSettings();$("dlg").classList.add("on")};
 $("dlgOk").onclick=()=>$("dlg").classList.remove("on");
 $("dlg").onclick=e=>{if(e.target===$("dlg"))$("dlg").classList.remove("on")};
-$("oLoc").onclick=e=>{const b=e.target.closest("button");if(b){loc=b.dataset.v;renderAll()}};
 $("oSrc").onclick=e=>{const b=e.target.closest("button");if(b&&!b.disabled){src=b.dataset.v;renderAll()}};
 $("oFin").onclick=e=>{const b=e.target.closest("button");if(b){fin=b.dataset.v==="fin";renderAll()}};
 
@@ -394,13 +407,17 @@ function renderHoy(){
     h+=`<div class="card loopc none"><div class="pos"><b>—</b></div><div class="tx"><small>Loop</small><span>${loc==="centro"?"Loop no tiene sucursal en el centro.":L?`No ofrece ${esc(cl(cat))} en su web.${alt?` Su auto más chico es ${esc(cl(alt[0]))}, a ${esc(usd(price(L,alt[0])))} por día.`:""}`:"Sin tarifas de Loop cargadas."}</span></div></div>`;
   }
   $("hero").innerHTML=h;
-  $("catList").innerHTML=CATS.map(([k,l])=>{const t=stats(s,k);if(!t.best)return"";
-    const lv=t.me?price(t.me,k):null,b=price(t.best,k);
-    const tag=!t.me?`<span class="na">—</span>`:lv<=b?`<span class="ok">la más barata</span>`:`<span class="up">+${pct(lv,b)}%</span>`;
-    return `<button class="li" data-k="${k}" aria-pressed="${k===cat}"><span class="n"><b>${l}</b><span>${esc(t.best.name)}</span></span><span class="p num">${esc(usd(b))}</span><span class="lp">${t.me?`<b class="num">${esc(usd(lv))}</b>`:""}${tag}</span></button>`}).join("")||`<p class="empty">Sin precios con estos ajustes.</p>`;
+  const A=agsOf(s),cs0=CATS.filter(([k])=>A.some(a=>price(a,k)!=null)),cs=cs0.filter(([k])=>k===cat).concat(cs0.filter(([k])=>k!==cat));
+  const mm=Object.fromEntries(cs.map(([k])=>{const v=A.map(a=>price(a,k)).filter(x=>x!=null);return [k,[Math.min(...v),Math.max(...v)]]}));
+  const rows=A.filter(a=>cs.some(([k])=>price(a,k)!=null)).sort((a,b)=>(a.me?-1:0)-(b.me?-1:0)||((price(a,cat)??1e9)-(price(b,cat)??1e9))||a.name.localeCompare(b.name));
+  $("tTitle").textContent="Todos los precios";
+  $("tSub").textContent=`${rows.length} rentadoras · ordenadas por ${cl(cat)} · ${ctxText()}`;
+  $("tb").innerHTML=`<thead><tr><th>Rentadora</th>${cs.map(([k,l])=>`<th data-k="${k}" class="${k===cat?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>`+
+    `<tr class="mn"><td>Más barato</td>${cs.map(([k])=>`<td class="num">${esc(usd(mm[k][0]))}</td>`).join("")}</tr>`+
+    rows.map(a=>`<tr class="${a.me?"me":""}"><td><b>${esc(a.me?"Loop (tu web)":a.name)}</b><small>${a.me?"Tu tarifa":a.type==="Grande"?"Cadena grande":"Local"}${a.google?.rating&&!a.me?" · "+esc(gstar(a.google)):""}</small></td>${cs.map(([k])=>{const v=price(a,k);if(v==null)return `<td class="x">·</td>`;const[mn,mx]=mm[k];return `<td class="num ${v===mn?"b":v===mx&&mx>mn?"w":""} ${k===cat&&v!==mn&&v!==mx?"sel":""}">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")+`</tbody>`;
   $("sumBox").hidden=!s.summary;$("sumTxt").textContent=s.summary||"";
 }
-$("catList").onclick=e=>{const b=e.target.closest("button[data-k]");if(b){cat=b.dataset.k;store.set("cat",cat);renderAll();scrollTo({top:0,behavior:"smooth"})}};
+$("tb").onclick=e=>{const th=e.target.closest("th[data-k]");if(th&&th.dataset.k!==cat){cat=th.dataset.k;store.set("cat",cat);renderAll()}};
 
 /* ---------- Ranking ---------- */
 function rankRows(L,k,all){
@@ -473,35 +490,45 @@ function renderDet(){
   if(st.me){const v=price(st.me,cat),b=price(st.best,cat);h+=`<div class="card loopc"><div class="pos"><b>${st.pos}°</b><span>de ${st.n}</span></div><div class="tx"><small>Loop</small><b class="num">${esc(usd(v))}</b><span>${v<=b?"Es la más barata de todas.":`+${pct(v,b)}% sobre el más barato.`}</span></div></div>`}
   h+=`</div><h2>Ranking en ${esc(cl(cat))}</h2><div class="list">${rankRows(st.L,cat,false)||`<p class="empty">Sin ofertas.</p>`}</div>`;
   const hs=(e.history||[]).map(x=>{const v=hMin(x,cat);if(v==null)return"";const n=st.best?price(st.best,cat):null;return `<div><span>Buscado el ${esc(fdate(x.date))}</span><span class="num">${esc(usd(v))}${n!=null?` → ahora ${esc(usd(n))} <b style="color:${n>v?"var(--red)":"var(--green)"}">(${n>v?"+":""}${pct(n,v)}%)</b>`:""}</span></div>`}).join("");
+  if(e.kind==="cal")h+=`<button class="more" id="toCmp" type="button" style="color:var(--teal-d);border-color:var(--teal)">⇄ Ver KAYAK contra la web de cada una para esta fecha</button>`;
   h+=`<h2>Cómo fue cambiando</h2><div class="card hl">${hs||`<p class="empty" style="padding:4px">Es la primera vez que se busca esta fecha.</p>`}</div>`;
   $("shB").innerHTML=h;
+  const tc=$("toCmp");if(tc)tc.onclick=()=>{cmpI=detI;if(history.state?.det)history.back();closeDet();setView("cmp",true);renderCmp()};
 }
 
 /* ---------- Comparar ---------- */
+function cmpSrc(){return cmpI>=0&&cal[cmpI]?cal[cmpI]:latest()}
 function renderCmp(){
-  const s=latest();if(!s)return;const k=cat,E=s.estimate||{};
+  const L0=latest();if(!L0)return;const s=cmpSrc(),k=cat,E=L0.estimate||{};
   document.querySelectorAll("#vSort button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===vSort));
+  // fechas: la búsqueda del día + todas las del calendario desde hoy
+  const today=iso(new Date()),dl=[{i:-1,l:`${fshort(L0.search.from)} · del día`}].concat(cal.map((e,i)=>({e,i})).filter(({e})=>e.kind==="cal"&&e.search.from>=today).map(({e,i})=>({i,l:fshort(e.search.from)+(pd(e.search.from).getFullYear()!==pd(today).getFullYear()?" "+String(pd(e.search.from).getFullYear()).slice(2):"")})));
+  if(!dl.some(d=>d.i===cmpI))cmpI=-1;
+  $("vDates").innerHTML=dl.map(d=>`<button data-i="${d.i}" aria-pressed="${d.i===cmpI}">${esc(d.l)}</button>`).join("");
+  const on=$("vDates").querySelector("[aria-pressed=true]");on&&on.scrollIntoView({block:"nearest",inline:"center"});
+  const sr=s.search||{};
   $("vTitle").textContent=`KAYAK contra su web · ${CN[k]}`;
-  if(loc==="centro"){$("vSub").textContent="";$("vs").innerHTML=`<div class="card"><p class="empty">En el centro solo se relevó KAYAK (allí solo operan cadenas grandes). Cambiá a "Aeropuerto" en los ajustes de arriba.</p></div>`;$("vNote").textContent="";return}
-  $("vSub").textContent=`Precio por día en el aeropuerto, mismas fechas (retiro ${fdate(s.search?.from)}). El final estimado le suma a la tarifa de la web lo que no incluye.`;
-  const rows=(s.agencies||[]).filter(a=>a.direct).map(a=>{const K=kp(a,k),W=dp(a,k),F=estP(W,a.direct?.incl);return {n:a.name,K,W,F,incl:a.direct?.incl||{},g:a.google,t:a.type,note:[a.direct.note,a.direct.centro].filter(Boolean).join(" ")}});
-  const me=+cfg.loopPrices?.[k]||null;
-  if(me)rows.push({n:"Loop (tu web)",K:null,W:me,F:estP(me,cfg.loopIncl||{}),incl:cfg.loopIncl||{},g:cfg.loopGoogle,me:1,note:cfg.loopNote||""});
-  const has=rows.filter(r=>r.W!=null),none=rows.filter(r=>r.W==null);
-  none.sort((a,b)=>(a.K??1e9)-(b.K??1e9));
-  const key=r=>vSort==="web"?r.W:vSort==="dif"?-(r.K!=null?Math.abs(r.W-r.K)/r.K:-1):(r.F??1e9);
-  has.sort((a,b)=>key(a)-key(b));
-  const bf=Math.min(...has.map(r=>r.F).filter(x=>x!=null)),bw=Math.min(...has.map(r=>r.W).filter(x=>x!=null));
+  $("vSub").textContent=`Retiro ${fdate(sr.from)} → ${fdate(sr.to)} (${sr.days} día${sr.days>1?"s":""}) · buscado el ${fdate(s.date)}. Precio por día. El final estimado le suma a la tarifa de la web lo que no incluye.`;
+  const rows=(s.agencies||[]).map(a=>{const K=kp(a,k),W=dp(a,k),F=estP(W,a.direct?.incl);return {n:a.name,K,W,F,dir:!!a.direct,incl:a.direct?.incl||{},g:a.google,t:a.type,note:a.direct?.note||""}});
+  const LP=s===L0?{cats:cfg.loopPrices||{},incl:cfg.loopIncl||{},note:cfg.loopNote}:(s.loop||{});
+  const me=+LP.cats?.[k]||null;
+  rows.push({n:"Loop (tu web)",K:null,W:me,F:me?estP(me,LP.incl||{}):null,dir:true,incl:LP.incl||{},g:cfg.loopGoogle,me:1,note:LP.note||""});
+  const key=r=>vSort==="web"?r.W:vSort==="dif"?(r.K!=null&&r.W!=null?-Math.abs(r.W-r.K)/r.K:null):r.F;
+  const grp=r=>r.W!=null?0:r.K!=null?1:2;
+  rows.sort((a,b)=>{const ka=key(a),kb=key(b);if(ka!=null&&kb!=null&&ka!==kb)return ka-kb;if((ka==null)!==(kb==null))return ka==null?1:-1;return grp(a)-grp(b)||((a.K??1e9)-(b.K??1e9))||a.n.localeCompare(b.n)});
+  const fs=rows.map(r=>r.F).filter(x=>x!=null),ws=rows.map(r=>r.W).filter(x=>x!=null),ks=rows.map(r=>r.K).filter(x=>x!=null);
+  const bf=fs.length?Math.min(...fs):null,bw=ws.length?Math.min(...ws):null,bk=ks.length?Math.min(...ks):null;
   const lbl={impuestos:"impuestos",seguro:"seguro",peajes:"peajes"};
   const card=r=>{const d=r.K!=null&&r.W!=null?pct(r.W,r.K):null;
-    const dt=d==null?(r.me?`<span class="dif e">solo su web</span>`:r.W==null?`<span class="dif e">sin precio en su web</span>`:`<span class="dif e">no está en KAYAK</span>`):`<span class="dif ${d>0?"u":d<0?"d":"e"}">${d>0?`web ${d}% más cara`:d<0?`web ${-d}% más barata`:"igual"}</span>`;
+    const dt=d!=null?`<span class="dif ${d>0?"u":d<0?"d":"e"}">${d>0?`web ${d}% más cara`:d<0?`web ${-d}% más barata`:"igual en los dos"}</span>`:r.me?(r.W?`<span class="dif e">solo su web</span>`:`<span class="dif e">no ofrece ${esc(cl(k))}</span>`):r.W!=null?`<span class="dif e">no está en KAYAK</span>`:r.K!=null?`<span class="dif e">${r.dir?"sin precio en su web":"solo KAYAK"}</span>`:`<span class="dif e">sin precio</span>`;
     return `<div class="vsr ${r.me?"me":""}"><div class="t"><span class="nm">${esc(r.n)}<small>${r.me?"Tu tarifa":r.t==="Grande"?"Cadena grande":"Local"}${r.g?.rating?` · <span class="g">${esc(gstar(r.g))}</span> (${esc(r.g.reviews.toLocaleString("es-AR"))})`:""}</small></span>${dt}</div>
-    <div class="g4"><div><small>KAYAK</small><b class="num">${esc(usd(r.K))}</b></div><div class="${r.W!=null&&r.W===bw?"best":""}"><small>Su web</small><b class="num">${esc(usd(r.W))}</b></div><div class="${r.F!=null&&r.F===bf?"best":"f"}"><small>Final estimado</small><b class="num">${esc(usd(r.F))}</b></div></div>
+    <div class="g4"><div class="${r.K!=null&&r.K===bk?"best":""}"><small>KAYAK</small><b class="num">${esc(usd(r.K))}</b></div><div class="${r.W!=null&&r.W===bw?"best":""}"><small>Su web</small><b class="num">${esc(usd(r.W))}</b></div><div class="${r.F!=null&&r.F===bf?"best":"f"}"><small>Final estimado</small><b class="num">${esc(usd(r.F))}</b></div></div>
     ${r.W!=null?`<div class="inc">${Object.keys(lbl).map(x=>`<span class="${r.incl[x]?"y":""}">${r.incl[x]?"✓ incluye":"+ suma"} ${lbl[x]}</span>`).join("")}</div>`:""}
-    ${r.note?`<details><summary>Ver comentario</summary><p>${esc(r.note)}</p></details>`:""}</div>`};
-  $("vs").innerHTML=has.map(card).join("")+(none.length?`<details class="sum"><summary>Sin precio en su web para ${esc(cl(k))} (${none.length})</summary><div class="vs">${none.map(card).join("")}</div></details>`:"")||`<div class="card"><p class="empty">Sin datos de webs propias en esta categoría.</p></div>`;
-  $("vNote").textContent=`Final estimado = precio de la web${E.tax!=null?` + ${Math.round(E.tax*100)}% de impuesto y $${E.fees_day} de cargos por día (si no los incluye)`:""}${E.cdw_day!=null?` + seguro $${E.cdw_day}/día`:""}${E.tolls_day!=null?` + peajes $${E.tolls_day}/día`:""}, cuando la web no los incluye. En verde, el más barato de cada columna.`;
+    ${r.note?`<details><summary>Ver comentario</summary><p>${esc(r.note)}</p></details>`:!r.dir&&!r.me?`<p>Solo se relevó en KAYAK: no vende en su web o no se pudo cotizar ahí.</p>`:""}</div>`};
+  $("vs").innerHTML=rows.map(card).join("");
+  $("vNote").textContent=`Final estimado = precio de la web + ${Math.round((E.tax??.07)*100)}% de impuesto y $${E.fees_day??3} de cargos por día + seguro $${E.cdw_day??20}/día + peajes $${E.tolls_day??9.99}/día, solo lo que la web no incluye. En verde, el más barato de cada columna. ${cmpI>=0?"En las quincenas el alquiler es de 1 día, así que el precio por día es el total.":""}`;
 }
+$("vDates").onclick=e=>{const b=e.target.closest("button[data-i]");if(b){cmpI=+b.dataset.i;renderCmp()}};
 $("vSort").onclick=e=>{const b=e.target.closest("button");if(b){vSort=b.dataset.v;renderCmp()}};
 
 /* ---------- Más ---------- */
@@ -522,11 +549,6 @@ function renderMas(){
     for(const a of agsOf(s)){const v=price(a,k);if(v==null||a.me)continue;const o=price(pm.get(a.name),k);if(o==null)continue;const d=v-o;if(Math.abs(d)/o>.05)out.push([a.name,o,v,d])}
     out.sort((a,b)=>Math.abs(b[3])-Math.abs(a[3]));
     $("chg").innerHTML=out.map(x=>`<div><span>${esc(x[0])}</span><span class="${x[3]>0?"u":"d"} num">${x[3]>0?"Subió":"Bajó"} ${esc(usd(x[1]))} → ${esc(usd(x[2]))} (${x[3]>0?"+":""}${pct(x[2],x[1])}%)</span></div>`).join("")||`<p class="note">Sin cambios importantes. Ojo: las búsquedas son para fechas distintas, así que los precios no siempre se pueden comparar.</p>`}
-  // Matriz
-  const A=agsOf(s),cs=CATS.filter(([c])=>A.some(a=>price(a,c)!=null));
-  const mm=Object.fromEntries(cs.map(([c])=>{const v=A.map(a=>price(a,c)).filter(x=>x!=null);return [c,[Math.min(...v),Math.max(...v)]]}));
-  const rows=A.filter(a=>cs.some(([c])=>price(a,c)!=null)).sort((a,b)=>(price(a,k)??1e9)-(price(b,k)??1e9));
-  $("mx").innerHTML=`<thead><tr><th>Rentadora</th>${cs.map(([c,l])=>`<th class="${c===k?"sel":""}">${l}</th>`).join("")}</tr></thead><tbody>${rows.map(a=>`<tr class="${a.me?"me":""}"><td>${a.me?"<b>"+esc(a.name)+"</b>":esc(a.name)}</td>${cs.map(([c])=>{const v=price(a,c);if(v==null)return `<td style="color:var(--mute)">·</td>`;const[mn,mx]=mm[c];return `<td class="num ${v===mn?"b":v===mx&&mx>mn?"w":""}">${esc(usd(v))}</td>`}).join("")}</tr>`).join("")}</tbody>`;
   $("method").textContent=[s.priceNote,s.estimate?.note].filter(Boolean).join(" ");
 }
 $("gSort").onclick=e=>{const b=e.target.closest("button");if(b){gSort=b.dataset.v;renderMas()}};
