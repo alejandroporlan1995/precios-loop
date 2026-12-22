@@ -169,6 +169,23 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .acc[open] summary:after{transform:rotate(90deg)}
 .acc .in{padding:0 16px 16px}
 .vs{display:grid;gap:10px}
+.vsr{background:#fff}
+.vsr .t{align-items:flex-start}
+.vsr .t .nm{min-width:0}.vsr .t .nm small{display:block;font-weight:500;font-size:12px;color:var(--mute)}
+.vsr .t .nm .g{color:#b7791f;font-weight:700}
+.dif{flex:none;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px}
+.dif.u{background:var(--red2);color:var(--red)}.dif.d{background:var(--green2);color:var(--green)}.dif.e{background:#edf1f3;color:var(--mute)}
+.vsr .g4 div{background:var(--bg);border-radius:10px;padding:8px 10px}
+.vsr .g4 div.f{background:var(--teal2)}.vsr .g4 div.f b{color:var(--teal-d)}
+.vsr .g4 div.best{background:var(--green2)}.vsr .g4 div.best b{color:var(--green)}
+.vsr .g4 div b{display:block;font-size:17px;font-weight:800}
+.vsr .inc{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.vsr .inc span{font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;background:#edf1f3;color:var(--mute)}
+.vsr .inc span.y{background:var(--green2);color:var(--green)}
+.vsr details{margin-top:8px}.vsr details summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--teal-d);min-height:32px;display:flex;align-items:center}
+.vsr details p{margin:4px 0 0}
+#s-cmp .seg{display:flex;overflow-x:auto;max-width:100%}#s-cmp .seg button{flex:1;white-space:nowrap}
+.tabbar button{font-size:11px}
 .vsr{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .vsr.me{background:var(--teal2);border-color:transparent}
 .vsr .t{display:flex;justify-content:space-between;gap:8px;font-weight:700}
@@ -252,6 +269,15 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
     <p class="note" id="rNote"></p>
   </section>
 
+  <!-- COMPARAR -->
+  <section class="screen" id="s-cmp" hidden>
+    <h1 id="vTitle">KAYAK contra su web</h1>
+    <p class="sub" id="vSub"></p>
+    <p class="sub" style="margin:0 0 6px;font-weight:600">Ordenar por</p><div class="seg" id="vSort"><button data-v="fin" aria-pressed="true">Final estimado</button><button data-v="web">Su web</button><button data-v="dif">Diferencia</button></div>
+    <div class="vs" id="vs"></div>
+    <p class="note" id="vNote"></p>
+  </section>
+
   <!-- CALENDARIO -->
   <section class="screen" id="s-cal" hidden>
     <div class="mnav"><button id="mPrev" type="button" aria-label="Mes anterior">‹</button><h1 id="mTitle"></h1><button id="mNext" type="button" aria-label="Mes siguiente">›</button></div>
@@ -264,7 +290,6 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <section class="screen" id="s-mas" hidden>
     <h1>Más información</h1>
     <p class="sub">Comparaciones y detalles de la búsqueda del día.</p>
-    <details class="acc"><summary><span class="ic">⇄</span><div><b>KAYAK contra la web de cada una</b><span id="vsS">Precio en KAYAK, en su web y final estimado</span></div></summary><div class="in"><div class="vs" id="vs"></div></div></details>
     <details class="acc"><summary><span class="ic">★</span><div><b>Opiniones en Google</b><span>Nota y cantidad de reseñas de cada rentadora</span></div></summary><div class="in"><div class="seg" id="gSort"><button data-v="rating" aria-pressed="true">Mejor nota</button><button data-v="reviews">Más reseñas</button></div><div class="gl" id="gl"></div></div></details>
     <details class="acc"><summary><span class="ic">↕</span><div><b>Qué cambió desde la búsqueda anterior</b><span id="chgS">Subas y bajas de más del 5%</span></div></summary><div class="in"><div class="chg" id="chg"></div></div></details>
     <details class="acc"><summary><span class="ic">▦</span><div><b>Todas las rentadoras, todas las categorías</b><span>Tabla completa (deslizá para los costados)</span></div></summary><div class="in"><div class="mxw"><table class="mx" id="mx"></table></div><p class="note">En verde el más barato y en rojo el más caro de cada categoría.</p></div></details>
@@ -275,6 +300,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 <nav class="tabbar" aria-label="Secciones"><div class="wrap" id="tabs">
   <button data-v="hoy" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoy</button>
   <button data-v="rank" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Ranking</button>
+  <button data-v="cmp" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4M3 8h13M17 20l4-4-4-4M21 16H8"/></svg>Comparar</button>
   <button data-v="cal" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendario</button>
   <button data-v="mas" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>Más</button>
 </div></nav>
@@ -305,8 +331,8 @@ const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s
 
 let D=null,snaps=[],cfg={loopPrices:{}},cal=[];
 let cat=store.get("cat")||"intermedio",loc=store.get("loc")||"aeropuerto",src=store.get("src")||"kayak",fin=store.get("fin")==="1";
-let view=(location.hash||"").replace("#","")||"hoy",rFilter="all",rAll=false,gSort="rating",calMonth=null;
-if(!["hoy","rank","cal","mas"].includes(view))view="hoy";
+let vSort="fin",view=(location.hash||"").replace("#","")||"hoy",rFilter="all",rAll=false,gSort="rating",calMonth=null;
+if(!["hoy","rank","cmp","cal","mas"].includes(view))view="hoy";
 
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
 const useD=()=>src==="directo"&&loc==="aeropuerto";
@@ -451,16 +477,36 @@ function renderDet(){
   $("shB").innerHTML=h;
 }
 
+/* ---------- Comparar ---------- */
+function renderCmp(){
+  const s=latest();if(!s)return;const k=cat,E=s.estimate||{};
+  document.querySelectorAll("#vSort button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===vSort));
+  $("vTitle").textContent=`KAYAK contra su web · ${CN[k]}`;
+  if(loc==="centro"){$("vSub").textContent="";$("vs").innerHTML=`<div class="card"><p class="empty">En el centro solo se relevó KAYAK (allí solo operan cadenas grandes). Cambiá a "Aeropuerto" en los ajustes de arriba.</p></div>`;$("vNote").textContent="";return}
+  $("vSub").textContent=`Precio por día en el aeropuerto, mismas fechas (retiro ${fdate(s.search?.from)}). El final estimado le suma a la tarifa de la web lo que no incluye.`;
+  const rows=(s.agencies||[]).filter(a=>a.direct).map(a=>{const K=kp(a,k),W=dp(a,k),F=estP(W,a.direct?.incl);return {n:a.name,K,W,F,incl:a.direct?.incl||{},g:a.google,t:a.type,note:[a.direct.note,a.direct.centro].filter(Boolean).join(" ")}});
+  const me=+cfg.loopPrices?.[k]||null;
+  if(me)rows.push({n:"Loop (tu web)",K:null,W:me,F:estP(me,cfg.loopIncl||{}),incl:cfg.loopIncl||{},g:cfg.loopGoogle,me:1,note:cfg.loopNote||""});
+  const has=rows.filter(r=>r.W!=null),none=rows.filter(r=>r.W==null);
+  none.sort((a,b)=>(a.K??1e9)-(b.K??1e9));
+  const key=r=>vSort==="web"?r.W:vSort==="dif"?-(r.K!=null?Math.abs(r.W-r.K)/r.K:-1):(r.F??1e9);
+  has.sort((a,b)=>key(a)-key(b));
+  const bf=Math.min(...has.map(r=>r.F).filter(x=>x!=null)),bw=Math.min(...has.map(r=>r.W).filter(x=>x!=null));
+  const lbl={impuestos:"impuestos",seguro:"seguro",peajes:"peajes"};
+  const card=r=>{const d=r.K!=null&&r.W!=null?pct(r.W,r.K):null;
+    const dt=d==null?(r.me?`<span class="dif e">solo su web</span>`:r.W==null?`<span class="dif e">sin precio en su web</span>`:`<span class="dif e">no está en KAYAK</span>`):`<span class="dif ${d>0?"u":d<0?"d":"e"}">${d>0?`web ${d}% más cara`:d<0?`web ${-d}% más barata`:"igual"}</span>`;
+    return `<div class="vsr ${r.me?"me":""}"><div class="t"><span class="nm">${esc(r.n)}<small>${r.me?"Tu tarifa":r.t==="Grande"?"Cadena grande":"Local"}${r.g?.rating?` · <span class="g">${esc(gstar(r.g))}</span> (${esc(r.g.reviews.toLocaleString("es-AR"))})`:""}</small></span>${dt}</div>
+    <div class="g4"><div><small>KAYAK</small><b class="num">${esc(usd(r.K))}</b></div><div class="${r.W!=null&&r.W===bw?"best":""}"><small>Su web</small><b class="num">${esc(usd(r.W))}</b></div><div class="${r.F!=null&&r.F===bf?"best":"f"}"><small>Final estimado</small><b class="num">${esc(usd(r.F))}</b></div></div>
+    ${r.W!=null?`<div class="inc">${Object.keys(lbl).map(x=>`<span class="${r.incl[x]?"y":""}">${r.incl[x]?"✓ incluye":"+ suma"} ${lbl[x]}</span>`).join("")}</div>`:""}
+    ${r.note?`<details><summary>Ver comentario</summary><p>${esc(r.note)}</p></details>`:""}</div>`};
+  $("vs").innerHTML=has.map(card).join("")+(none.length?`<details class="sum"><summary>Sin precio en su web para ${esc(cl(k))} (${none.length})</summary><div class="vs">${none.map(card).join("")}</div></details>`:"")||`<div class="card"><p class="empty">Sin datos de webs propias en esta categoría.</p></div>`;
+  $("vNote").textContent=`Final estimado = precio de la web${E.tax!=null?` + ${Math.round(E.tax*100)}% de impuesto y $${E.fees_day} de cargos por día (si no los incluye)`:""}${E.cdw_day!=null?` + seguro $${E.cdw_day}/día`:""}${E.tolls_day!=null?` + peajes $${E.tolls_day}/día`:""}, cuando la web no los incluye. En verde, el más barato de cada columna.`;
+}
+$("vSort").onclick=e=>{const b=e.target.closest("button");if(b){vSort=b.dataset.v;renderCmp()}};
+
 /* ---------- Más ---------- */
 function renderMas(){
   const s=latest();if(!s)return;const k=cat;
-  // KAYAK vs web
-  $("vsS").textContent=`${CN[k]} · precio en KAYAK, en su web y final estimado`;
-  if(loc==="centro"){$("vs").innerHTML=`<p class="note">En el centro solo se relevó KAYAK.</p>`}
-  else{const rows=(s.agencies||[]).filter(a=>a.direct&&(kp(a,k)!=null||dp(a,k)!=null)).sort((a,b)=>(dp(a,k)??1e9)-(dp(b,k)??1e9));
-    const me=+cfg.loopPrices?.[k]||null;
-    const card=(n,K,W,F,note,isMe)=>`<div class="vsr ${isMe?"me":""}"><div class="t"><span>${esc(n)}</span>${K!=null&&W!=null?`<span style="color:${W>K?"var(--red)":"var(--green)"}">web ${W>K?"+":""}${pct(W,K)}%</span>`:""}</div><div class="g4"><div><small>KAYAK</small><b class="num">${esc(usd(K))}</b></div><div><small>Su web</small><b class="num">${esc(usd(W))}</b></div><div><small>Final estimado</small><b class="num">${esc(usd(F))}</b></div></div>${note?`<p>${esc(note)}</p>`:""}</div>`;
-    $("vs").innerHTML=(me?card("Loop (tu web)",null,me,estP(me,cfg.loopIncl||{}),cfg.loopNote,true):"")+rows.map(a=>card(a.name,kp(a,k),dp(a,k),estP(dp(a,k),a.direct?.incl),[a.direct.note,a.direct.centro].filter(Boolean).join(" "))).join("")||`<p class="note">Sin datos de webs propias en esta categoría.</p>`}
   // Google
   document.querySelectorAll("#gSort button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===gSort));
   const G=D.google||{};let L=agsOf(s).filter(a=>!a.me&&a.google?.rating).map(a=>({n:a.name,g:a.google}));
@@ -494,7 +540,7 @@ function setView(v,scroll){view=v;
 }
 $("tabs").onclick=e=>{const b=e.target.closest("button[data-v]");if(b)setView(b.dataset.v,true)};
 
-function renderAll(){if(!snaps.length)return;syncSettings();renderCats();renderHoy();renderRank();renderCal();renderMas();if(detI!=null)renderDet()}
+function renderAll(){if(!snaps.length)return;syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(detI!=null)renderDet()}
 
 fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;snaps=(d.snaps||[]).filter(x=>x&&x.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(d.cfg||{})};buildCal();setView(view);renderAll();
