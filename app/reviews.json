@@ -1,101 +1,47 @@
 {
  "date": "2026-12-22",
- "note": "Resumen propio de las reseñas de 1 y 2 estrellas más recientes de su ficha de Google Maps en Miami, consultadas el 22 de diciembre de 2026. Son opiniones de clientes, no hechos comprobados.",
+ "base": "2026-12-16",
+ "note": "Resumen propio de las reseñas de 1 y 2 estrellas más recientes de su ficha de Google Maps, consultadas el 22 de diciembre de 2026. Son opiniones de clientes, no hechos comprobados.",
  "agencies": {
+  "Drive Rental Cars": {
+   "items": [
+    "El auto reservado no está el día del retiro, o te avisan esa misma mañana.",
+    "Te dan otro modelo (por ejemplo, un sedán en lugar del convertible) o te cobran $280 extra por el que querías.",
+    "Depósitos de $650 que tardan más de un mes en volver.",
+    "No atienden el teléfono, ni siquiera cuando estás esperando en la puerta."
+   ],
+   "rating": 4.3,
+   "reviews": 136,
+   "address": "829 NW 21st St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.3,
+     "reviews": 136
+    }
+   ]
+  },
   "NU Car": {
    "items": [
     "Te hacen comprar su seguro aunque tengas el tuyo o el de la tarjeta (piden coberturas muy altas, de hasta $500.000), y el total termina siendo varias veces lo reservado.",
     "Se atiende por pantalla o kiosco virtual: esperas de 40 minutos a 2 horas, y el shuttle tarda.",
     "Autos sucios, gastados o con daños, cobros por daños al devolver y depósitos de $500 a $1.000.",
     "El local está fuera del aeropuerto, en una zona que a muchos no les da confianza."
-   ]
-  },
-  "NextCar": {
-   "items": [
-    "En el mostrador suman depósitos de $500 a $1.000 y un seguro de responsabilidad obligatorio, aunque ya hayas pagado o tengas tu propio seguro.",
-    "El precio final queda muy por encima del de Expedia u otras webs; a veces el auto reservado \"no está\" o te dan uno más chico.",
-    "Atención por agente virtual en una cabina, con esperas de más de una hora.",
-    "Cobran el telepeaje por día (unos $18) aunque tengas el tuyo."
-   ]
-  },
-  "Green Motion": {
-   "items": [
-    "Cargos que no figuraban al reservar: seguro obligatorio aunque la tarjeta de crédito te cubra.",
-    "Lo reservado por Expedia u Orbitz no se respeta; por ejemplo, millas \"ilimitadas\" que en el mostrador son 25 por día.",
-    "Filas largas y mala atención del personal.",
-    "Autos con fallas (luz de motor, olor a cigarrillo) y local fuera del aeropuerto."
-   ]
-  },
-  "Fox": {
-   "items": [
-    "Presionan con seguros diciendo que son \"obligatorios por ley en Florida\" y suman extras que aparecen después en la tarjeta.",
-    "Cargos por peajes muy altos comparados con el peaje real.",
-    "Autos gastados, con mal olor o con fallas (bocina, parte eléctrica, vibraciones).",
-    "Está fuera del aeropuerto: hay que tomar el MIA Mover y después un van que tarda; cuesta comunicarse después del alquiler."
-   ]
-  },
-  "U-Save": {
-   "items": [
-    "Seguro obligatorio y caro: piden coberturas propias muy altas (unos $300.000) y si no, te venden el suyo.",
-    "Depósitos de hasta $2.000 y cargos de peajes que la gente considera abusivos.",
-    "Esperas de hasta 2 horas en el mostrador; a veces no tienen el auto reservado.",
-    "Cierran antes aunque tengas la reserva confirmada para esa hora."
-   ]
-  },
-  "AddCar": {
-   "items": [
-    "Precio de Expedia muy bajo (hasta $7 por día) y en el mostrador suman $270 a $600 de seguro obligatorio.",
-    "No avisan bien las restricciones, por ejemplo, que no se puede salir del estado.",
-    "El auto reservado no está o te dan uno con daños.",
-    "Personal maleducado o insistente, y el van que llega tarde o con la oficina ya cerrada."
-   ]
-  },
-  "Stride": {
-   "items": [
-    "El total termina muy por encima de lo cotizado (hasta 3 veces) porque no aceptan la cobertura de la tarjeta o suman cargos.",
-    "Está fuera del Rental Car Center: el shuttle es difícil de encontrar y hay demoras largas.",
-    "Oficina cerrada a la hora del retiro y teléfono que no atiende o corta.",
-    "Autos sucios y multas por fumar que los clientes discuten."
-   ]
-  },
-  "Zezgo": {
-   "items": [
-    "Cobran un seguro de \"pérdida de uso\" ($28 a $38 por día) aunque tengas cobertura completa.",
-    "Hay que alquilarles el SunPass o pagar un cargo diario.",
-    "La tarifa de Expedia no se respeta (por ejemplo, de $15 pasa a $75 por día).",
-    "Cargos después de devolver (nafta, peajes), demoras para devolver el depósito y devoluciones de noche sin nadie."
-   ]
-  },
-  "Capital Rent A Car": {
-   "items": [
-    "A veces no hay nadie en el mostrador (atienden por video) y la espera llega a una hora.",
-    "Cancelan la reserva si llegás tarde o dicen que no la tienen registrada.",
-    "Se quedan con el depósito o reclaman daños que el cliente niega.",
-    "No aceptan tu seguro y cobran extra por día; millas \"ilimitadas\" que después no lo son."
-   ]
-  },
-  "Budget": {
-   "items": [
-    "Filas de 2 horas o más en el aeropuerto, incluso con Fastbreak o la reserva prepaga, por falta de personal.",
-    "Reclamos por daños después de devolver el auto (de cientos a miles de dólares).",
-    "Discusiones por nafta o carga y cobros de más.",
-    "Atención telefónica y en el mostrador poco amable."
-   ]
-  },
-  "SIXT": {
-   "items": [
-    "Cargos después de devolver: \"limpieza especial\" ($75 a $150) y daños que los clientes discuten.",
-    "Upgrades o extras que te ofrecen en el mostrador y después aparecen cobrados.",
-    "Muy difícil comunicarse por teléfono (por ejemplo, para recuperar objetos olvidados).",
-    "Algunos casos de autos con fallas y trato poco amable del personal."
-   ]
-  },
-  "Clubs Car Rental": {
-   "items": [
-    "El precio final es el doble o hasta 4 veces lo reservado.",
-    "Telepeaje obligatorio (unos $20 por día) y no dejan usar tu SunPass.",
-    "Check-in por videollamada en cabinas, lento; a veces te dan otro auto o uno con daños.",
-    "No devuelven el depósito o reclaman nafta y cargos después de devolver."
+   ],
+   "rating": 1.5,
+   "reviews": 1366,
+   "address": "2185 NW 34th Ave",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 1.5,
+     "reviews": 1366
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 1.5,
+     "reviews": 1366
+    }
    ]
   },
   "Americars": {
@@ -104,38 +50,264 @@
     "No reconocen el seguro comprado en Expedia u otras webs: te hacen comprar el suyo o dejar un depósito alto.",
     "Terminás pagando más de lo pactado.",
     "Varias quejas son viejas o de otras sucursales (Orlando, Austin); las de Miami recientes son pocas."
+   ],
+   "rating": 4.3,
+   "reviews": 1440,
+   "address": "4101 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.3,
+     "reviews": 1440
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.3,
+     "reviews": 1440
+    }
    ]
   },
-  "Drive A Rent a Car": {
-   "items": [
-    "Depósitos que no devuelven completos, con descuentos por peajes, \"activación del telepeaje\" o limpieza.",
-    "Límite de millas por día que no se avisa bien.",
-    "Figura como si estuviera en el aeropuerto pero no está, y cuesta que atiendan el teléfono al llegar.",
-    "Algunos clientes cuentan que les pidieron la reseña en Google al retirar el auto. Las quejas recientes son pocas."
+  "Via Rent a Car Miami": {
+   "items": [],
+   "note": "No tiene reseñas de 1 ni 2 estrellas.",
+   "rating": 5.0,
+   "reviews": 278,
+   "address": "3921 NW 26th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 5.0,
+     "reviews": 277
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 278
+    }
    ]
   },
-  "Senda": {
-   "items": [
-    "Autos viejos o con problemas: patente vencida, luces o sensores que no andan.",
-    "Te dan un auto distinto o de categoría más baja que el reservado.",
-    "Esperas largas en el aeropuerto, nadie que atienda, o reservas canceladas a último momento.",
-    "Cargos después de devolver (por ejemplo, estacionamiento) que cuesta reclamar."
+  "Stars Car Rental": {
+   "items": [],
+   "note": "No tiene reseñas de 1 ni 2 estrellas.",
+   "rating": 5.0,
+   "reviews": 46,
+   "address": "4101 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 5.0,
+     "reviews": 46
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 46
+    }
    ]
   },
-  "Rent Smart": {
+  "Loop Rent a Car": {
    "items": [
-    "Cargos por daños que llegan semanas después de devolver el auto (por ejemplo, $700).",
-    "Demoras para devolver el depósito.",
-    "No dejan usar el SunPass: cobran los peajes después, a veces montos altos.",
-    "Cargos extra por limpieza, gestión de multas o un día más por pocas horas de demora."
+    "Tiene una sola reseña de 1 estrella, de hace 2 años: la persona la consideró cara y sobrevalorada, y dijo que presionan para que no se dejen malas reseñas."
+   ],
+   "note": "Es la única reseña de 1 a 3 estrellas: todas las demás son de 4 o 5. Resumen propio de su ficha de Google Maps, consultada el 22 de diciembre de 2026.",
+   "rating": 5.0,
+   "reviews": 1393,
+   "address": "3976 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 5.0,
+     "reviews": 1390
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 1393
+    }
    ]
   },
-  "Super Nice Rent a Car": {
+  "SKY auto rental": {
    "items": [
-    "La entrega en el aeropuerto falla: el chofer llega tarde o no aparece.",
-    "Solo se comunican por WhatsApp o un bot, y cuesta que atiendan.",
-    "Autos viejos o con fallas (batería, cubiertas bajas, luces).",
-    "Depósito que tarda en volver, multas que se cobran a la tarjeta y recargos por devolver tarde."
+    "Depósitos que tardan semanas en volver o que descuentan al devolver el auto.",
+    "Recargos no avisados por devolver el auto después de cierta hora (por ejemplo, $80).",
+    "Web confusa para reservar."
+   ],
+   "note": "Muchas de sus quejas son viejas (de hace 3 a 9 años).",
+   "rating": 4.7,
+   "reviews": 129,
+   "address": "4121 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.7,
+     "reviews": 130
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.7,
+     "reviews": 129
+    }
+   ]
+  },
+  "Auto Rental 504 Miami": {
+   "items": [
+    "Hay casos de clientes que se quedaron sin el auto reservado al llegar.",
+    "Depósitos que se cobran en lugar de retenerse, y que cuesta recuperar.",
+    "Cobros después de devolver el auto (por ejemplo, estacionamientos).",
+    "El teléfono no se atiende bien."
+   ],
+   "note": "Muchas de sus quejas son de hace 1 a 3 años.",
+   "rating": 4.3,
+   "reviews": 126,
+   "address": "Days Inn, 4767 NW 36th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.3,
+     "reviews": 125
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.3,
+     "reviews": 126
+    }
+   ]
+  },
+  "FlexWays": {
+   "items": [
+    "Aunque hayas pagado todo en Expedia o Priceline, en el mostrador dicen que falta y amenazan con cancelar si no pagás.",
+    "Seguro de choque obligatorio y cargos extra de último momento.",
+    "El shuttle desde el aeropuerto tarda una hora y el local parece abandonado.",
+    "Problemas con el auto al poco tiempo, y cobros por fumar que los clientes discuten."
+   ],
+   "rating": 2.1,
+   "reviews": 89,
+   "address": "2175 NW 34th Ave",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 2.1,
+     "reviews": 89
+    }
+   ]
+  },
+  "U-Save": {
+   "items": [
+    "Seguro obligatorio y caro: piden coberturas propias muy altas (unos $300.000) y si no, te venden el suyo.",
+    "Depósitos de hasta $2.000 y cargos de peajes que la gente considera abusivos.",
+    "Esperas de hasta 2 horas en el mostrador; a veces no tienen el auto reservado.",
+    "Cierran antes aunque tengas la reserva confirmada para esa hora."
+   ],
+   "rating": 3.1,
+   "reviews": 3508,
+   "address": "4111 NW 27th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 3.1,
+     "reviews": 3502
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 3.1,
+     "reviews": 3508
+    }
+   ]
+  },
+  "Hub Rent a Car": {
+   "items": [],
+   "note": "Tiene solo 6 reseñas en Google (comparte dirección con AddCar), así que no hay suficientes para resumir quejas.",
+   "rating": 1.7,
+   "reviews": 6,
+   "address": "2301 NW 33rd Ave",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 1.7,
+     "reviews": 6
+    }
+   ]
+  },
+  "Troy Rent a Car": {
+   "items": [
+    "Una persona contó que se quedaron con su depósito reclamando marcas que el auto ya tenía."
+   ],
+   "note": "Tiene una sola reseña negativa.",
+   "rating": 4.9,
+   "reviews": 60,
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.9,
+     "reviews": 62
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 60
+    }
+   ]
+  },
+  "American Luxury Rentals": {
+   "items": [
+    "Hay un caso de cobro alto por un detalle del auto que no se había visto al retirarlo.",
+    "Alguna queja suelta por trato poco amable."
+   ],
+   "note": "Solo tiene 3 reseñas negativas.",
+   "rating": 4.9,
+   "reviews": 161,
+   "address": "4019 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.9,
+     "reviews": 161
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 161
+    }
+   ]
+  },
+  "Easirent": {
+   "items": [
+    "Seguro obligatorio y cargos extra en el mostrador aunque la reserva decía que estaba todo incluido.",
+    "El shuttle desde el aeropuerto tarda (45 minutos o más) y cuesta comunicarse.",
+    "El auto reservado (por ejemplo, un convertible o una SUV grande) no está.",
+    "Te venden el SunPass diciendo que es necesario, y hay quejas de trato maleducado de un encargado."
+   ],
+   "note": "En Google Maps la ficha aparece con un nombre cambiado (\"Dejar el auto acá\"), pero las reseñas son de Easirent / Drivemore.",
+   "rating": 4.0,
+   "reviews": 4211,
+   "address": "2101 NW 34th Ave",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.0,
+     "reviews": 4211
+    }
+   ]
+  },
+  "Dynasty Luxury Rentals": {
+   "items": [
+    "Cargos extra que no estaban en la cotización (reseñas de hace muchos años)."
+   ],
+   "note": "Solo tiene 2 reseñas negativas y son muy viejas (de hace 7 y 12 años).",
+   "rating": 4.9,
+   "reviews": 205,
+   "address": "2185 NW 34th Ave",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.9,
+     "reviews": 205
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 205
+    }
    ]
   },
   "OC Car Rental": {
@@ -144,13 +316,1194 @@
     "Cobran peajes sin detalle y un seguro extra de unos $50 por día.",
     "Si el vuelo se atrasa y llegás tarde, cancelan la reserva.",
     "En Expedia y Priceline aparece con otros nombres y te derivan a ellos sin aviso."
+   ],
+   "rating": 4.5,
+   "reviews": 920,
+   "address": "3992 NW 27th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.5,
+     "reviews": 918
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.5,
+     "reviews": 920
+    }
    ]
   },
-  "Loop Rent a Car": {
+  "Prestige Luxury Rentals": {
    "items": [
-    "Tiene una sola reseña de 1 estrella, de hace 2 años: la persona la consideró cara y sobrevalorada, y dijo que presionan para que no se dejen malas reseñas."
+    "Precios altos comparados con otras rentadoras para el mismo modelo.",
+    "Cancelaciones de último momento y respuestas lentas para cotizar.",
+    "Reintegros que tardan y teléfono que no atienden."
    ],
-   "note": "Es la única reseña de 1 a 3 estrellas: todas las demás son de 4 o 5. Resumen propio de su ficha de Google Maps, consultada el 22 de diciembre de 2026."
+   "note": "Alquila autos de lujo. Tiene pocas quejas y casi todas son de hace 3 a 6 años.",
+   "rating": 4.9,
+   "reviews": 330,
+   "address": "4019 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.9,
+     "reviews": 329
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 330
+    }
+   ]
+  },
+  "Drivus": {
+   "items": [],
+   "note": "Tiene una sola reseña en Google, así que la nota no es representativa. Comparte dirección con Capital, Routes y America Car Rental.",
+   "rating": 5.0,
+   "reviews": 1,
+   "address": "3256 NW 24th Street Rd",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 1
+    }
+   ]
+  },
+  "Rent-A-Wreck": {
+   "items": [
+    "El precio barato de la web termina mucho más caro por cargos ocultos y seguros obligatorios.",
+    "Millas que dicen ser ilimitadas y no lo son, y cobros de nafta discutidos.",
+    "Reintegros y depósitos que tardan más de un mes.",
+    "Está fuera del aeropuerto y algunas reservas se derivan a otros locales (por ejemplo, NextCar)."
+   ],
+   "rating": 3.6,
+   "reviews": 485,
+   "address": "2875 NW 42nd Ave",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 3.6,
+     "reviews": 485
+    }
+   ]
+  },
+  "MIA Auto Rental": {
+   "items": [],
+   "note": "No tiene reseñas de 1 ni 2 estrellas.",
+   "rating": 5.0,
+   "reviews": 50,
+   "address": "3450 NW 36th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 5.0,
+     "reviews": 50
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 50
+    }
+   ]
+  },
+  "United Rent A Car": {
+   "items": [],
+   "note": "Tiene solo 11 reseñas en Google, así que no hay suficientes para resumir quejas.",
+   "rating": 1.4,
+   "reviews": 11,
+   "address": "3995 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 1.4,
+     "reviews": 11
+    }
+   ]
+  },
+  "Senda": {
+   "items": [
+    "Autos viejos o con problemas: patente vencida, luces o sensores que no andan.",
+    "Te dan un auto distinto o de categoría más baja que el reservado.",
+    "Esperas largas en el aeropuerto, nadie que atienda, o reservas canceladas a último momento.",
+    "Cargos después de devolver (por ejemplo, estacionamiento) que cuesta reclamar."
+   ],
+   "rating": 4.8,
+   "reviews": 1156,
+   "address": "2270 NW 36th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.8,
+     "reviews": 1154
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.8,
+     "reviews": 1156
+    }
+   ]
+  },
+  "Enterprise": {
+   "items": [
+    "Cuando el auto se rompe, la asistencia y el reemplazo tardan muchísimo (hay casos de horas o de un día entero).",
+    "Autos con problemas: clavos en las cubiertas, asientos flojos, suciedad.",
+    "Rechazan algunas licencias extranjeras (por ejemplo, mexicanas) al retirar.",
+    "Filas largas en el aeropuerto y oficinas cerradas los fines de semana para devolver."
+   ],
+   "rating": 4.4,
+   "reviews": 7775,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.4,
+     "reviews": 7775
+    }
+   ]
+  },
+  "Florida Premium Rentacar": {
+   "items": [
+    "Depósitos que tardan más de 30 días hábiles en volver, o descuentos al devolver el auto.",
+    "Cobros diarios que no estaban en la reserva (por ejemplo, $35 por día).",
+    "Esperas de más de una hora aunque hayas reservado online.",
+    "Opera con distintas marcas en la misma dirección, y los clientes dicen que la atención empeoró."
+   ],
+   "rating": 4.4,
+   "reviews": 748,
+   "address": "3961 NW 26th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.4,
+     "reviews": 748
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.4,
+     "reviews": 748
+    }
+   ]
+  },
+  "PY Rentals": {
+   "items": [
+    "Una persona se quejó de un depósito muy alto ($2.500) y de mala atención."
+   ],
+   "note": "Tiene una sola reseña negativa, de hace 3 años.",
+   "rating": 4.9,
+   "reviews": 110,
+   "address": "2470 NW 33rd Ave",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.9,
+     "reviews": 110
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 110
+    }
+   ]
+  },
+  "Todo Auto Rental": {
+   "items": [
+    "Por WhatsApp te pasan un precio más alto que el de su web.",
+    "Hay un caso de auto que no estaba listo al llegar."
+   ],
+   "note": "Solo tiene 3 reseñas negativas.",
+   "rating": 4.8,
+   "reviews": 75,
+   "address": "4005 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.8,
+     "reviews": 76
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.8,
+     "reviews": 75
+    }
+   ]
+  },
+  "Priceless": {
+   "items": [
+    "El shuttle prometido no aparece y dejan a la gente varada en el aeropuerto, con el teléfono que corta.",
+    "Aunque hayas prepagado en Priceline o Travelocity, cobran hasta 3 veces más en el mostrador.",
+    "Depósitos de $500 que no vuelven a tiempo.",
+    "Oficina cerrada o difícil de encontrar, y autos con problemas de seguridad."
+   ],
+   "rating": 1.7,
+   "reviews": 1165,
+   "address": "3994 NW 27th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 1.7,
+     "reviews": 1165
+    }
+   ]
+  },
+  "National": {
+   "items": [
+    "Esperas de más de una hora o falta de autos aunque haya reserva.",
+    "Te dan otro modelo (por ejemplo, sin el convertible reservado) o una categoría más baja.",
+    "El precio final no coincide con el cotizado en la app, sobre todo en alquileres de ida.",
+    "Cuesta comunicarse por teléfono y los objetos olvidados son difíciles de recuperar."
+   ],
+   "rating": 4.5,
+   "reviews": 2387,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.5,
+     "reviews": 2387
+    }
+   ]
+  },
+  "Elite Rent a Car": {
+   "items": [
+    "Trato maleducado de un encargado ante un error de cobro.",
+    "Hay un caso de auto entregado distinto del reservado."
+   ],
+   "note": "Solo tiene 2 reseñas negativas.",
+   "rating": 4.9,
+   "reviews": 176,
+   "address": "3990 NW 26th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.9,
+     "reviews": 172
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 176
+    }
+   ]
+  },
+  "Autounion": {
+   "items": [],
+   "note": "Google Maps no muestra una ficha propia: al buscarla aparece la de Clubs Car Rental (2185 NW 34th Ave), que parece ser el mismo local."
+  },
+  "Alamo": {
+   "items": [
+    "El modelo reservado (por ejemplo, un convertible) no está o te cobran extra por otro.",
+    "Autos con fallas (batería muerta, cubiertas pinchadas) y esperas de horas para el reemplazo.",
+    "Mala atención de algunos encargados ante los reclamos.",
+    "Cobros de más o duplicados en la tarjeta."
+   ],
+   "rating": 4.3,
+   "reviews": 10091,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.3,
+     "reviews": 10091
+    }
+   ]
+  },
+  "Stride": {
+   "items": [
+    "El total termina muy por encima de lo cotizado (hasta 3 veces) porque no aceptan la cobertura de la tarjeta o suman cargos.",
+    "Está fuera del Rental Car Center: el shuttle es difícil de encontrar y hay demoras largas.",
+    "Oficina cerrada a la hora del retiro y teléfono que no atiende o corta.",
+    "Autos sucios y multas por fumar que los clientes discuten."
+   ],
+   "rating": 4.3,
+   "reviews": 2232,
+   "address": "4101 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.3,
+     "reviews": 2219
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.3,
+     "reviews": 2232
+    }
+   ]
+  },
+  "Carwiz": {
+   "items": [
+    "Atención por agente virtual y muy lenta.",
+    "Exigen coberturas de unos $300.000 a $390.000 y si no tenés, te venden su seguro caro.",
+    "Está fuera del aeropuerto, en un edificio compartido con otras rentadoras chicas.",
+    "Autos viejos o con fallas, y reclamos o cobros duplicados después."
+   ],
+   "note": "No tiene ficha propia en Miami: los datos son de su sucursal del aeropuerto de Fort Lauderdale.",
+   "rating": 3.6,
+   "reviews": 1167,
+   "address": "350 SW 25th St, Fort Lauderdale",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 3.6,
+     "reviews": 1167
+    }
+   ]
+  },
+  "Surprice": {
+   "items": [],
+   "note": "No tiene ficha propia en Google Maps en Miami."
+  },
+  "Global Rent A Car": {
+   "items": [],
+   "note": "Tiene solo 5 reseñas en Google, así que no hay suficientes para resumir quejas.",
+   "rating": 3.0,
+   "reviews": 5,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 3.0,
+     "reviews": 5
+    }
+   ]
+  },
+  "Europcar": {
+   "items": [
+    "Con reservas de Booking o Expedia te cobran mucho más en el mostrador (hay casos de $700 extra) con seguros y peajes \"obligatorios\".",
+    "Está fuera del aeropuerto: el bus tarda y hay filas de horas con un solo empleado.",
+    "Autos sucios o con problemas, y distintos del reservado.",
+    "Upgrades y extras que te empujan a comprar."
+   ],
+   "note": "Tiene pocas reseñas en Miami, así que la nota cambia mucho con cada una.",
+   "rating": 1.8,
+   "reviews": 56,
+   "address": "3289 NW 24th Street Rd",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 1.8,
+     "reviews": 56
+    }
+   ]
+  },
+  "Ecovia": {
+   "items": [],
+   "note": "No tiene ficha propia en Google Maps en Miami."
+  },
+  "Drive A Rent a Car": {
+   "items": [
+    "Depósitos que no devuelven completos, con descuentos por peajes, \"activación del telepeaje\" o limpieza.",
+    "Límite de millas por día que no se avisa bien.",
+    "Figura como si estuviera en el aeropuerto pero no está, y cuesta que atiendan el teléfono al llegar.",
+    "Algunos clientes cuentan que les pidieron la reseña en Google al retirar el auto. Las quejas recientes son pocas."
+   ],
+   "rating": 4.8,
+   "reviews": 660,
+   "address": "3990 NW 26th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.8,
+     "reviews": 660
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.8,
+     "reviews": 660
+    }
+   ]
+  },
+  "Inter cars rentals": {
+   "items": [
+    "Una persona se quejó de que no atienden el teléfono."
+   ],
+   "note": "Tiene una sola reseña negativa.",
+   "rating": 5.0,
+   "reviews": 126,
+   "address": "4101 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 5.0,
+     "reviews": 126
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 126
+    }
+   ]
+  },
+  "Capital Rent A Car": {
+   "items": [
+    "A veces no hay nadie en el mostrador (atienden por video) y la espera llega a una hora.",
+    "Cancelan la reserva si llegás tarde o dicen que no la tienen registrada.",
+    "Se quedan con el depósito o reclaman daños que el cliente niega.",
+    "No aceptan tu seguro y cobran extra por día; millas \"ilimitadas\" que después no lo son."
+   ],
+   "rating": 3.3,
+   "reviews": 298,
+   "address": "3256 NW 24th Street Rd",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 3.3,
+     "reviews": 298
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 3.3,
+     "reviews": 298
+    }
+   ]
+  },
+  "Rent Smart": {
+   "items": [
+    "Cargos por daños que llegan semanas después de devolver el auto (por ejemplo, $700).",
+    "Demoras para devolver el depósito.",
+    "No dejan usar el SunPass: cobran los peajes después, a veces montos altos.",
+    "Cargos extra por limpieza, gestión de multas o un día más por pocas horas de demora."
+   ],
+   "rating": 4.9,
+   "reviews": 3333,
+   "address": "3930 NW 27th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.9,
+     "reviews": 3322
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 3333
+    }
+   ]
+  },
+  "Advantage": {
+   "items": [
+    "El precio de Priceline u otras webs no se respeta: en el mostrador dicen que hubo un error y te cobran el doble o más.",
+    "Depósitos de $500 que no devuelven o que tardan más de un mes, y teléfono que corta.",
+    "Peajes cobrados por adelantado y extras que no reintegran si devolvés antes.",
+    "Flota en mal estado: hay clientes que tuvieron que cambiar varias veces de auto."
+   ],
+   "rating": 3.1,
+   "reviews": 914,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 3.1,
+     "reviews": 914
+    }
+   ]
+  },
+  "Florida Rental Car": {
+   "items": [
+    "Autos viejos y sucios, o con cubiertas gastadas (hay casos de pinchaduras).",
+    "Te pasa a buscar otra empresa que cobra costos que no se avisaron.",
+    "Lo de Expedia no se respeta: suman depósito y seguros en el mostrador.",
+    "Cargos inesperados que llegan semanas después."
+   ],
+   "rating": 4.1,
+   "reviews": 109,
+   "address": "4121 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.1,
+     "reviews": 105
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.1,
+     "reviews": 109
+    }
+   ]
+  },
+  "Mundocar Rental": {
+   "items": [
+    "Hay un caso de auto entregado más viejo y con más millas que el acordado.",
+    "Hay un caso de reserva cancelada un día antes del viaje.",
+    "Algunas fallas menores (pantalla, luces) sin respuesta."
+   ],
+   "note": "Tiene muy pocas reseñas negativas (3 de 406).",
+   "rating": 5.0,
+   "reviews": 406,
+   "address": "3911 NW 26th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 5.0,
+     "reviews": 406
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 406
+    }
+   ]
+  },
+  "Super Nice Rent a Car": {
+   "items": [
+    "La entrega en el aeropuerto falla: el chofer llega tarde o no aparece.",
+    "Solo se comunican por WhatsApp o un bot, y cuesta que atiendan.",
+    "Autos viejos o con fallas (batería, cubiertas bajas, luces).",
+    "Depósito que tarda en volver, multas que se cobran a la tarjeta y recargos por devolver tarde."
+   ],
+   "rating": 4.6,
+   "reviews": 1498,
+   "address": "2607 NW 39th Ave",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.6,
+     "reviews": 1494
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.6,
+     "reviews": 1498
+    }
+   ]
+  },
+  "Dollar": {
+   "items": [
+    "El total termina siendo el doble o el triple de lo reservado, con servicios agregados que no pediste (por ejemplo, asistencia premium).",
+    "La factura final llega por mail después y recién ahí ves los cobros.",
+    "Filas largas y pocos empleados en el mostrador.",
+    "Reservas de Priceline o Booking que no respetan, licencias extranjeras rechazadas o un auto distinto al reservado."
+   ],
+   "rating": 2.8,
+   "reviews": 1682,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 2.8,
+     "reviews": 1682
+    }
+   ]
+  },
+  "Fox": {
+   "items": [
+    "Presionan con seguros diciendo que son \"obligatorios por ley en Florida\" y suman extras que aparecen después en la tarjeta.",
+    "Cargos por peajes muy altos comparados con el peaje real.",
+    "Autos gastados, con mal olor o con fallas (bocina, parte eléctrica, vibraciones).",
+    "Está fuera del aeropuerto: hay que tomar el MIA Mover y después un van que tarda; cuesta comunicarse después del alquiler."
+   ],
+   "rating": 2.9,
+   "reviews": 6455,
+   "address": "3275 NW 24th Street Rd",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 2.9,
+     "reviews": 6455
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 2.9,
+     "reviews": 6455
+    }
+   ]
+  },
+  "Budget": {
+   "items": [
+    "Filas de 2 horas o más en el aeropuerto, incluso con Fastbreak o la reserva prepaga, por falta de personal.",
+    "Reclamos por daños después de devolver el auto (de cientos a miles de dólares).",
+    "Discusiones por nafta o carga y cobros de más.",
+    "Atención telefónica y en el mostrador poco amable."
+   ],
+   "rating": 3.4,
+   "reviews": 771,
+   "address": "3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 3.3,
+     "reviews": 739
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 3.4,
+     "reviews": 771
+    }
+   ]
+  },
+  "Green Motion": {
+   "items": [
+    "Cargos que no figuraban al reservar: seguro obligatorio aunque la tarjeta de crédito te cubra.",
+    "Lo reservado por Expedia u Orbitz no se respeta; por ejemplo, millas \"ilimitadas\" que en el mostrador son 25 por día.",
+    "Filas largas y mala atención del personal.",
+    "Autos con fallas (luz de motor, olor a cigarrillo) y local fuera del aeropuerto."
+   ],
+   "rating": 2.9,
+   "reviews": 3791,
+   "address": "4111 NW 27th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 3.0,
+     "reviews": 3782
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 2.9,
+     "reviews": 3791
+    }
+   ]
+  },
+  "NextCar": {
+   "items": [
+    "En el mostrador suman depósitos de $500 a $1.000 y un seguro de responsabilidad obligatorio, aunque ya hayas pagado o tengas tu propio seguro.",
+    "El precio final queda muy por encima del de Expedia u otras webs; a veces el auto reservado \"no está\" o te dan uno más chico.",
+    "Atención por agente virtual en una cabina, con esperas de más de una hora.",
+    "Cobran el telepeaje por día (unos $18) aunque tengas el tuyo."
+   ],
+   "rating": 4.5,
+   "reviews": 4419,
+   "address": "4101 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.5,
+     "reviews": 4413
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.5,
+     "reviews": 4419
+    }
+   ]
+  },
+  "Blue Auto Trading": {
+   "items": [
+    "No respetan los vouchers de Stress Free u otras webs y te obligan a pagar cargos.",
+    "Cobros después de devolver el auto sin explicación (hay casos de $400).",
+    "La misma persona maneja el shuttle y el mostrador, así que hay que esperar mucho.",
+    "Reservas confirmadas que no se cumplen a la hora indicada."
+   ],
+   "rating": 3.6,
+   "reviews": 464,
+   "address": "4100 NW 26th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 3.6,
+     "reviews": 464
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 3.6,
+     "reviews": 464
+    }
+   ]
+  },
+  "Clubs Car Rental": {
+   "items": [
+    "El precio final es el doble o hasta 4 veces lo reservado.",
+    "Telepeaje obligatorio (unos $20 por día) y no dejan usar tu SunPass.",
+    "Check-in por videollamada en cabinas, lento; a veces te dan otro auto o uno con daños.",
+    "No devuelven el depósito o reclaman nafta y cargos después de devolver."
+   ],
+   "rating": 3.9,
+   "reviews": 1341,
+   "address": "2185 NW 34th Ave",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 3.9,
+     "reviews": 1340
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 3.9,
+     "reviews": 1341
+    }
+   ]
+  },
+  "Family Auto Rental": {
+   "items": [
+    "Los clientes dicen que es el mismo negocio que Flex o Victory Rent a Car, con otras páginas.",
+    "Depósitos que no devuelven a tiempo y cobros después de devolver el auto.",
+    "Autos con mal olor o problemas que hubo que cambiar.",
+    "Reservas que piden confirmar por teléfono y después no se respetan."
+   ],
+   "note": "La mayoría de sus quejas son de hace 2 a 6 años.",
+   "rating": 4.2,
+   "reviews": 318,
+   "address": "2175 NW 34th Ave",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.2,
+     "reviews": 318
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.2,
+     "reviews": 318
+    }
+   ]
+  },
+  "One Rental - Miami": {
+   "items": [],
+   "note": "No tiene reseñas de 1 ni 2 estrellas.",
+   "rating": 5.0,
+   "reviews": 44,
+   "address": "3921 NW 26th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 5.0,
+     "reviews": 43
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 44
+    }
+   ]
+  },
+  "Ace": {
+   "items": [
+    "Venta agresiva de extras en el mostrador: el total termina siendo el doble o hasta 4 veces lo cotizado.",
+    "Autos con daños al retirar, que después discuten o intentan cobrar.",
+    "Autos con la patente vencida que terminan remolcados, y nadie que atienda para resolverlo.",
+    "Cargos por limpieza o por devolución fuera de hora que el cliente no esperaba."
+   ],
+   "rating": 4.0,
+   "reviews": 4700,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.0,
+     "reviews": 4700
+    }
+   ]
+  },
+  "Street Rent a Car": {
+   "items": [],
+   "note": "No tiene ficha propia en Google Maps en Miami."
+  },
+  "Economy Rent a Car": {
+   "items": [
+    "El precio publicado (por ejemplo, $12,95) es engañoso: en el mostrador suman cargos y su seguro.",
+    "Si no comprás su seguro piden depósitos de $1.000 a $2.000.",
+    "Está fuera del aeropuerto, el shuttle tarda y hay filas de hasta una hora y media.",
+    "Casos de falta de autos reservados y de autos sucios."
+   ],
+   "note": "No tiene ficha propia en Miami: los datos son de su sucursal de Fort Lauderdale.",
+   "rating": 4.1,
+   "reviews": 11869,
+   "address": "3318 SW 2nd Ave, Fort Lauderdale",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.1,
+     "reviews": 11869
+    }
+   ]
+  },
+  "York Car Rental": {
+   "items": [],
+   "note": "No tiene ficha propia en Google Maps en Miami."
+  },
+  "Payless": {
+   "items": [
+    "El mostrador suele estar cerrado y te mandan a Avis (son la misma empresa), con idas y vueltas.",
+    "Esperas largas y falta del auto reservado (por ejemplo, sin SUV aunque la hayas reservado).",
+    "Autos en mal estado o con luces de alerta que hay que cambiar.",
+    "El total prepago no coincide con lo que se termina cobrando."
+   ],
+   "note": "Muchas de sus reseñas negativas son de hace 1 a 5 años.",
+   "rating": 3.3,
+   "reviews": 280,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 3.3,
+     "reviews": 280
+    }
+   ]
+  },
+  "RightCars": {
+   "items": [
+    "Te obligan a comprar un seguro extra aunque la reserva ya lo incluía; si no, no te dan el auto.",
+    "No dejan usar tu telepeaje ni tu seguro: cobran unos $15 por día o $25 por peaje.",
+    "Descuentan parte del depósito (por ejemplo, $250 por \"asientos sucios\").",
+    "En reservas de noche no hay nadie, y la dirección de devolución o los papeles no llegan bien."
+   ],
+   "note": "Comparte dirección con AddCar y Hub Rent a Car.",
+   "rating": 4.1,
+   "reviews": 760,
+   "address": "2301 NW 33rd Ave",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.1,
+     "reviews": 760
+    }
+   ]
+  },
+  "Drivemore by Easirent": {
+   "items": [
+    "Seguro obligatorio y cargos extra en el mostrador aunque la reserva decía que estaba todo incluido.",
+    "El shuttle desde el aeropuerto tarda (45 minutos o más) y cuesta comunicarse.",
+    "El auto reservado (por ejemplo, un convertible o una SUV grande) no está.",
+    "Te venden el SunPass diciendo que es necesario, y hay quejas de trato maleducado de un encargado."
+   ],
+   "note": "En Google Maps la ficha aparece con un nombre cambiado (\"Dejar el auto acá\"), pero las reseñas son de Easirent / Drivemore.",
+   "rating": 4.0,
+   "reviews": 4211,
+   "address": "2101 NW 34th Ave",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.0,
+     "reviews": 4211
+    }
+   ]
+  },
+  "Drive365": {
+   "items": [],
+   "note": "No tiene ficha propia en Google Maps en Miami."
+  },
+  "TB Florida Car Rental": {
+   "items": [
+    "Captan clientes adentro del aeropuerto con ofertas que después no se cumplen.",
+    "Depósitos que no vuelven (más de 15 días) y débitos que el cliente no reconoce.",
+    "Peajes que dicen estar incluidos y después se cobran.",
+    "Trato amable al principio y ninguna ayuda cuando hay un problema."
+   ],
+   "rating": 4.6,
+   "reviews": 275,
+   "address": "3939 NW 26th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.6,
+     "reviews": 274
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.6,
+     "reviews": 275
+    }
+   ]
+  },
+  "CAR2GO Rent a Car": {
+   "items": [],
+   "note": "No tiene reseñas de 1 ni 2 estrellas.",
+   "rating": 5.0,
+   "reviews": 122,
+   "address": "5001 NW 36th St, Miami Springs",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 5.0,
+     "reviews": 122
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 122
+    }
+   ]
+  },
+  "Mex Rent A Car": {
+   "items": [
+    "Está fuera del aeropuerto: hay que tomar un shuttle y a veces no hay nadie en el mostrador (se atiende por kiosco o videollamada).",
+    "Esperas de una a dos horas para retirar el auto.",
+    "Cargos ocultos al llegar: extras, su seguro y depósitos de hasta $1.000 que tardan en volver.",
+    "Autos sucios, con olor a cigarrillo o sin nafta."
+   ],
+   "note": "No tiene ficha propia en Miami: los datos son de su sucursal de Fort Lauderdale.",
+   "rating": 4.2,
+   "reviews": 2297,
+   "address": "222 SW 33rd Ct, Fort Lauderdale",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.2,
+     "reviews": 2297
+    }
+   ]
+  },
+  "Routes": {
+   "items": [
+    "El precio de Expedia o Trivago no se respeta: por ejemplo, $66 por 3 días terminan en $270.",
+    "Seguro \"obligatorio\" aunque hayas comprado cobertura en Expedia o tengas la tuya.",
+    "Está fuera del aeropuerto, el shuttle no llega y la oficina tiene un solo empleado (esperas de hasta 2 horas).",
+    "Autos dañados, y para cambiarlos te ofrecen uno más caro."
+   ],
+   "note": "En Google Maps la ficha aparece con otro nombre (\"Rente Carros\"), pero las reseñas hablan de Routes. Comparte dirección con Capital Rent A Car.",
+   "rating": 1.2,
+   "reviews": 132,
+   "address": "3256 NW 24th Street Rd",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 1.2,
+     "reviews": 132
+    }
+   ]
+  },
+  "Avis": {
+   "items": [
+    "Cargos extra que no te consultan: seguro obligatorio y telepeaje por día, más impuestos.",
+    "Coberturas ya pagadas o rechazadas en la reserva que igual aparecen cobradas.",
+    "De noche a veces no tienen autos y no dan solución; otros reciben un auto distinto o sucio.",
+    "Autos con fallas mecánicas o desgaste, y atención desorganizada."
+   ],
+   "rating": 4.1,
+   "reviews": 12897,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 4.1,
+     "reviews": 12897
+    }
+   ]
+  },
+  "Hertz": {
+   "items": [
+    "Filas largas con pocos empleados atendiendo, y autos que no están listos aunque los hayas prepagado.",
+    "Presión en el mostrador para pagar coberturas: el total llega casi al doble de lo reservado en Expedia.",
+    "Cobros de nafta o carga aunque hayas devuelto el auto lleno.",
+    "Autos con muchos kilómetros, sucios o con daños (por ejemplo, el parabrisas rajado)."
+   ],
+   "rating": 3.5,
+   "reviews": 4799,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 3.5,
+     "reviews": 4799
+    }
+   ]
+  },
+  "AddCar": {
+   "items": [
+    "Precio de Expedia muy bajo (hasta $7 por día) y en el mostrador suman $270 a $600 de seguro obligatorio.",
+    "No avisan bien las restricciones, por ejemplo, que no se puede salir del estado.",
+    "El auto reservado no está o te dan uno con daños.",
+    "Personal maleducado o insistente, y el van que llega tarde o con la oficina ya cerrada."
+   ],
+   "rating": 4.1,
+   "reviews": 479,
+   "address": "2301 NW 33rd Ave",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.1,
+     "reviews": 482
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.1,
+     "reviews": 479
+    }
+   ]
+  },
+  "Zoom Rent A Car": {
+   "items": [
+    "Seguros propios carísimos (más de $100 por día) aunque hayas pagado cobertura online.",
+    "Coberturas que exigen y que casi nadie tiene, para obligarte a comprar las suyas.",
+    "Autos con golpes o fallas, y cobros por daños que el cliente niega.",
+    "Clientes que se van sin auto después de esperar."
+   ],
+   "note": "Su ficha en Google es la de Miami Beach.",
+   "rating": 1.8,
+   "reviews": 63,
+   "address": "2609 Collins Ave, Miami Beach",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 1.8,
+     "reviews": 63
+    }
+   ]
+  },
+  "Miami Life Cars": {
+   "items": [
+    "Te ofrecen un precio en el aeropuerto y en el local te cobran otro.",
+    "Cargos por peajes muy altos (por ejemplo, $110).",
+    "Autos con fallas: hay casos de varios cambios de auto en un mismo alquiler.",
+    "No respetan los vouchers de agencias o webs."
+   ],
+   "rating": 3.4,
+   "reviews": 673,
+   "address": "4111 NW 27th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 3.4,
+     "reviews": 673
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 3.4,
+     "reviews": 673
+    }
+   ]
+  },
+  "Thrifty": {
+   "items": [
+    "Esperas de hasta 2 horas y media, con muy poco personal (comparte el mostrador con Dollar).",
+    "Reservas sin autos disponibles: te dan lo que haya (por ejemplo, un eléctrico que no querías).",
+    "Autos con muchos kilómetros o con fallas y alertas en el tablero.",
+    "Trato poco amable y reservas de terceros (Travelocity) que no aceptan."
+   ],
+   "rating": 2.7,
+   "reviews": 1574,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 2.7,
+     "reviews": 1574
+    }
+   ]
+  },
+  "Zezgo": {
+   "items": [
+    "Cobran un seguro de \"pérdida de uso\" ($28 a $38 por día) aunque tengas cobertura completa.",
+    "Hay que alquilarles el SunPass o pagar un cargo diario.",
+    "La tarifa de Expedia no se respeta (por ejemplo, de $15 pasa a $75 por día).",
+    "Cargos después de devolver (nafta, peajes), demoras para devolver el depósito y devoluciones de noche sin nadie."
+   ],
+   "rating": 3.8,
+   "reviews": 3798,
+   "address": "4101 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 3.8,
+     "reviews": 3794
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 3.8,
+     "reviews": 3798
+    }
+   ]
+  },
+  "SIXT": {
+   "items": [
+    "Cargos después de devolver: \"limpieza especial\" ($75 a $150) y daños que los clientes discuten.",
+    "Upgrades o extras que te ofrecen en el mostrador y después aparecen cobrados.",
+    "Muy difícil comunicarse por teléfono (por ejemplo, para recuperar objetos olvidados).",
+    "Algunos casos de autos con fallas y trato poco amable del personal."
+   ],
+   "rating": 4.3,
+   "reviews": 12886,
+   "address": "Rental Car Center, 3900 NW 25th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.3,
+     "reviews": 12842
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.3,
+     "reviews": 12886
+    }
+   ]
+  },
+  "Car Rental Airport": {
+   "items": [
+    "Autos entregados con fallas mecánicas (por ejemplo, en la dirección).",
+    "Cargos inesperados y un recargo de $20 por pagar con tarjeta.",
+    "Reclamos por daños o cobros después de devolver el auto en buen estado.",
+    "Atención decepcionante ante los problemas."
+   ],
+   "rating": 4.8,
+   "reviews": 821,
+   "address": "3936 NW 27th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.8,
+     "reviews": 819
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.8,
+     "reviews": 821
+    }
+   ]
+  },
+  "Boutique Rent a Car": {
+   "items": [
+    "Te obligan a comprar seguros y extras: por ejemplo, una reserva de $350 terminó en $1.800.",
+    "Depósitos más altos que los avisados (de $1.000 o más).",
+    "El auto reservado (por ejemplo, un convertible) no está.",
+    "Demoras para retirar el auto de noche."
+   ],
+   "rating": 4.0,
+   "reviews": 873,
+   "address": "4005 NW 28th St",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.0,
+     "reviews": 867
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.0,
+     "reviews": 873
+    }
+   ]
+  },
+  "America Car Rental": {
+   "items": [
+    "El precio de Priceline no se respeta: aparecen cargos extra y un seguro caro.",
+    "No aceptan tu seguro aunque lleves la póliza: piden coberturas propias de unos $300.000.",
+    "Depósito de $1.000 retenido durante semanas.",
+    "El shuttle tarda mucho, tanto a la ida como a la vuelta, y el lugar está muy lleno."
+   ],
+   "note": "Comparte dirección con Capital Rent A Car y Routes. Hay otra ficha con el mismo nombre en 2801 NW 42nd Ave (★ 4,2, 304 reseñas).",
+   "rating": 3.6,
+   "reviews": 101,
+   "address": "3256 NW 24th Street Rd",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "rating": 3.6,
+     "reviews": 101
+    }
+   ]
+  },
+  "Bsafe Miami Auto Rental": {
+   "items": [
+    "Hay un caso de auto distinto del reservado (una minivan en lugar de una SUV).",
+    "Alguna queja por mala atención telefónica."
+   ],
+   "note": "Solo tiene 2 reseñas negativas y son viejas (de hace 3 y 4 años).",
+   "rating": 4.9,
+   "reviews": 76,
+   "address": "2600 NW 39th Ave",
+   "history": [
+    {
+     "date": "2026-12-16",
+     "rating": 4.9,
+     "reviews": 76
+    },
+    {
+     "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 76
+    }
+   ]
   }
  }
 }

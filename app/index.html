@@ -272,6 +272,8 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .cpl li:last-child{border-bottom:0}
 .cpl li:before{content:"!";position:absolute;left:0;top:11px;width:18px;height:18px;border-radius:50%;background:var(--red2);color:var(--red);font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
 .gscore{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}.gscore b{font-size:30px;font-weight:800}.gscore span{color:var(--mute);font-size:14px}
+.dlt{margin:0 0 8px;font-size:13px;color:var(--mute);font-weight:600}.dlt.gup{color:var(--green)}.dlt.gdn{color:var(--red)}
+.gr .c b{font-weight:600;color:var(--ink)}.gr .c b.gup{color:var(--green)}.gr .c b.gdn{color:var(--red)}
 .gr .cbtn{grid-column:1/-1;justify-self:start;border:0;background:none;color:var(--teal-d);font-weight:600;padding:2px 0 0;cursor:pointer;font-size:13px}
 @media(min-width:721px){h1{font-size:28px}}
 /* Computadora: más ancho y más grande */
@@ -372,7 +374,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <section class="screen" id="s-mas" hidden>
     <h1>Más información</h1>
     <p class="sub">Comparaciones y detalles de la búsqueda del día.</p>
-    <details class="acc"><summary><span class="ic">★</span><div><b>Opiniones en Google</b><span>Nota, cantidad de reseñas y quejas más comunes</span></div></summary><div class="in"><div class="seg" id="gSort"><button data-v="rating" aria-pressed="true">Mejor nota</button><button data-v="reviews">Más reseñas</button></div><div class="gl" id="gl"></div></div></details>
+    <details class="acc"><summary><span class="ic">★</span><div><b>Opiniones en Google</b><span>Nota, cantidad de reseñas y quejas más comunes</span></div></summary><div class="in"><div class="seg" id="gSort"><button data-v="rating" aria-pressed="true">Mejor nota</button><button data-v="reviews">Más reseñas</button><button data-v="new">Más nuevas</button></div><div class="gl" id="gl"></div></div></details>
     <details class="acc"><summary><span class="ic">↕</span><div><b>Qué cambió desde la búsqueda anterior</b><span id="chgS">Subas y bajas de más del 5%</span></div></summary><div class="in"><div class="chg" id="chg"></div></div></details>
     <details class="acc"><summary><span class="ic">i</span><div><b>Cómo se calculan los precios</b><span>De dónde salen y qué incluyen</span></div></summary><div class="in"><p class="note" id="method" style="margin:0"></p></div></details>
   </section>
@@ -604,11 +606,13 @@ function renderMas(){
   const s=latest();if(!s)return;const k=cat;
   // Google
   document.querySelectorAll("#gSort button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===gSort));
-  const G=D.google||{};let L=agsOf(s).filter(a=>!a.me&&a.google?.rating).map(a=>({n:a.name,g:a.google}));
+  const G=D.google||{};const seen=new Set();let L=allAgs().filter(a=>!a.me&&!a.other&&a.google?.rating&&!seen.has(a.name)&&seen.add(a.name)).map(a=>({n:a.name,g:a.google}));
   if(loc==="aeropuerto"&&cfg.loopGoogle)L.push({n:"Loop Rent a Car",g:cfg.loopGoogle,me:1});
   L=L.concat((G.others||[]).filter(o=>loc==="centro"?/centro/i.test(o.name):!/centro/i.test(o.name)).map(o=>({n:o.name.replace(/\s*\(centro\)/,""),g:o,ot:1})));
-  const few=x=>x.g.reviews<20?1:0;L.sort((a,b)=>gSort==="rating"?(few(a)-few(b))||(b.g.rating-a.g.rating)||(b.g.reviews-a.g.reviews):(b.g.reviews-a.g.reviews));
-  $("gl").innerHTML=L.map(x=>`<div class="gr ${x.me?"me":""}"><span class="n">${esc(x.n)}${x.ot?`<small>sin precios relevados</small>`:""}</span><span class="r num ${x.g.rating<3.5?"lo":""}">${esc(gstar(x.g))}</span><span class="c">${esc(x.g.reviews.toLocaleString("es-AR"))} reseñas${x.g.reviews<20?" · pocas, nota poco confiable":""}</span>${!x.ot&&cmpOf(x.me?LOOPN:x.n)?`<button class="cbtn" data-ag="${esc(x.me?LOOPN:x.n)}" type="button">Ver quejas más comunes ›</button>`:""}</div>`).join("")||`<p class="note">Sin datos.</p>`;
+  const few=x=>x.g.reviews<20?1:0,key=x=>x.me?LOOPN:x.n,dc=x=>gDelta(key(x))?.dc??-1e9;
+  L.sort((a,b)=>gSort==="rating"?(few(a)-few(b))||(b.g.rating-a.g.rating)||(b.g.reviews-a.g.reviews):gSort==="new"?(dc(b)-dc(a))||(b.g.reviews-a.g.reviews):(b.g.reviews-a.g.reviews));
+  const nog=allAgs().filter(a=>!a.me&&!a.other&&!a.google?.rating).map(a=>a.name).sort((a,b)=>a.localeCompare(b));
+  $("gl").innerHTML=L.map(x=>{const k=key(x),C=cmpOf(k),dt=dTxt(k),d=gDelta(k);return `<div class="gr ${x.me?"me":""}"><span class="n">${esc(x.n)}${x.ot?`<small>sin precios relevados</small>`:""}</span><span class="r num ${x.g.rating<3.5?"lo":""}">${esc(gstar(x.g))}</span><span class="c">${esc(x.g.reviews.toLocaleString("es-AR"))} reseñas${x.g.reviews<20?" · pocas, nota poco confiable":""}${dt?` · <b class="${d&&d.dr<0?"gdn":d&&d.dr>0?"gup":""}">${esc(dt)}</b>`:""}</span><button class="cbtn" data-ag="${esc(k)}" type="button">${C?.items?.length?"Ver quejas más comunes ›":"Ver ficha ›"}</button></div>`}).join("")+(nog.length?`<div class="gr"><span class="n">Sin ficha en Google<small>${esc(nog.join(", "))}</small></span></div>`:"")||`<p class="note">Sin datos.</p>`;
   // Cambios
   const p=prev();
   if(!p){$("chg").innerHTML=`<p class="note">Todavía hay una sola búsqueda guardada.</p>`}
@@ -636,8 +640,20 @@ function renderAll(){if(!snaps.length)return;syncSettings();renderCats();renderH
 /* ---------- Buscador y ficha de rentadora ---------- */
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
 const cmpOf=n=>REV.agencies?.[n===LOOPN?"Loop Rent a Car":n]||null;
+function applyRev(){if(!D||!REV.agencies)return;const G=r=>({rating:r.rating,reviews:r.reviews,address:r.address||""});
+  for(const e of [...(D.snaps||[]),...(D.calendar||[])])for(const a of e.agencies||[]){const r=REV.agencies[a.name];if(r?.rating)a.google=G(r)}
+  const l=REV.agencies["Loop Rent a Car"];if(l?.rating)cfg.loopGoogle=G(l);
+  for(const o of D.google?.others||[]){const r=REV.agencies[o.name];if(r?.rating){o.rating=r.rating;o.reviews=r.reviews}}}
+const fsh=d=>pd(d).toLocaleDateString("es-AR",{day:"numeric",month:"short"}).replace(".","");
+function gDelta(n){const h=cmpOf(n)?.history;if(!h||h.length<2)return null;const a=h[0],b=h[h.length-1];return {dc:b.reviews-a.reviews,dr:Math.round((b.rating-a.rating)*10)/10,a,b}}
+function dTxt(n,long){const d=gDelta(n);if(!d)return "";const p=[];
+  if(d.dc)p.push(`${d.dc>0?"+":""}${d.dc.toLocaleString("es-AR")} reseña${Math.abs(d.dc)===1?"":"s"}`);
+  if(d.dr)p.push(long?`la nota ${d.dr>0?"subió":"bajó"} de ${d.a.rating.toLocaleString("es-AR",{minimumFractionDigits:1})} a ${d.b.rating.toLocaleString("es-AR",{minimumFractionDigits:1})}`:`nota ${d.dr>0?"+":""}${d.dr.toLocaleString("es-AR")}`);
+  if(!p.length)return long?`Sin cambios en la nota ni en la cantidad de reseñas desde el ${fsh(d.a.date)}.`:"sin cambios";
+  return long?`Desde el ${fsh(d.a.date)}: ${p.join(" y ")}.`:p.join(" · ")+` desde el ${fsh(d.a.date)}`}
 function allAgs(){const m=new Map(),add=a=>{if(a&&!m.has(a.name))m.set(a.name,a)};
-  add(loopAg(latest()));for(const a of latest()?.agencies||[])add(a);for(const e of cal)for(const a of e.agencies||[])add(a);return [...m.values()]}
+  add(loopAg(latest()));for(const a of latest()?.agencies||[])add(a);for(const e of cal)for(const a of e.agencies||[])add(a);
+  for(const o of D?.google?.others||[])if(!/centro/i.test(o.name))add({name:o.name,type:"Local",google:o,other:1});return [...m.values()]}
 function findAg(s,n){return agsOf(s).find(a=>a.name===n)||null}
 function search(t){const q=norm(t);if(!q)return [];const A=allAgs();
   const sc=a=>{const n=norm(a.me?"loop rent a car tu web":a.name);return n.startsWith(q)?0:n.includes(q)?1:9};
@@ -645,7 +661,7 @@ function search(t){const q=norm(t);if(!q)return [];const A=allAgs();
 let sugK=0;
 function renderSug(){const t=$("q").value,L=search(t).slice(0,8);sugK=Math.min(sugK,Math.max(0,L.length-1));
   if(!t.trim()){$("sug").classList.remove("on");return}
-  $("sug").innerHTML=L.length?L.map((a,i)=>{const g=a.me?cfg.loopGoogle:a.google;return `<button type="button" data-ag="${esc(a.name)}" class="${i===sugK?"k":""}"><b style="font-weight:600">${esc(a.name)}</b><span>${a.me?"Tu tarifa":a.type==="Grande"?"Cadena grande":"Local"}${g?.rating?" · "+esc(gstar(g)):""}</span></button>`}).join(""):`<p>No hay ninguna rentadora con "${esc(t)}".</p>`;
+  $("sug").innerHTML=L.length?L.map((a,i)=>{const g=a.me?cfg.loopGoogle:a.google;return `<button type="button" data-ag="${esc(a.name)}" class="${i===sugK?"k":""}"><b style="font-weight:600">${esc(a.name)}</b><span>${a.me?"Tu tarifa":a.other?"Sin precios":a.type==="Grande"?"Cadena grande":"Local"}${g?.rating?" · "+esc(gstar(g)):""}</span></button>`}).join(""):`<p>No hay ninguna rentadora con "${esc(t)}".</p>`;
   $("sug").classList.add("on")}
 const closeSearch=()=>{$("sug").classList.remove("on");document.querySelector(".hd").classList.remove("sopen");$("q").blur()};
 $("qBtn").onclick=()=>{document.querySelector(".hd").classList.add("sopen");$("q").focus();renderSug()};
@@ -667,6 +683,8 @@ function renderAg(){
   const me=!!A.me,g=me?cfg.loopGoogle:A.google,a=findAg(s,n),C=cmpOf(n);
   $("shT").textContent=me?"Loop Rent a Car":n;
   let h=`<h1>${esc(me?"Loop Rent a Car":n)}</h1><p class="sub">${me?"Tu rentadora":A.type==="Grande"?"Cadena grande":"Rentadora local"}${g?.rating?` · ${esc(gstar(g))} en Google (${esc(g.reviews.toLocaleString("es-AR"))} reseñas)`:""}${g?.address?` · ${esc(g.address)}`:""}</p>`;
+  if(A.other){h+=`<div class="card"><p class="note" style="margin:0">No tiene precios relevados: figura solo por su ficha de Google Maps.</p></div>`}
+  else{
   // precios del día
   const sr=s.search||{};
   h+=`<h2>Precios de la búsqueda del día</h2><p class="sub" style="margin-top:-6px">Retiro ${esc(fdate(sr.from))} → ${esc(fdate(sr.to))} · buscado el ${esc(fdate(s.date))} · precio por día · ${esc(ctxText())}</p>`;
@@ -675,12 +693,14 @@ function renderAg(){
     return `<div class="card ${k===cat?"sel":""}"><small>${l}</small><b class="num ${lo?"lo":hi?"hi":""}">${esc(usd(v))}</b><div class="pp"><i class="${lo?"lo":hi?"hi":""}">${lo?"la más barata":hi?"la más cara":i+"° de "+st.n}</i>${ex&&!useD()&&!fin&&dp(a,k)!=null?`<br>${esc(ex)}`:useD()&&kp(a,k)!=null&&!fin?`<br>KAYAK ${esc(usd(kp(a,k)))}`:""}</div></div>`}).join("");
   h+=cells?`<div class="agp">${cells}</div>`:`<div class="card"><p class="empty">Sin precios en la búsqueda del día${useD()?" en su web. Probá con \"KAYAK\" en los ajustes.":" con estos ajustes."}</p></div>`;
   const note=me?cfg.loopNote:a?.direct?.note;if(note)h+=`<details class="sum" style="margin:12px 0 0"><summary>Ver comentario de su web</summary><p>${esc(note)}</p></details>`;
+  }
   // Google
   h+=`<h2 id="agRev">Opiniones en Google</h2><div class="card">`;
-  if(g?.rating)h+=`<div class="gscore"><b class="num" style="color:${g.rating<3.5?"var(--red)":g.rating>=4.5?"var(--green)":"inherit"}">${esc(gstar(g))}</b><span>${esc(g.reviews.toLocaleString("es-AR"))} reseñas</span></div>`;
+  if(g?.rating)h+=`<div class="gscore"><b class="num" style="color:${g.rating<3.5?"var(--red)":g.rating>=4.5?"var(--green)":"inherit"}">${esc(gstar(g))}</b><span>${esc(g.reviews.toLocaleString("es-AR"))} reseñas</span></div>`+(gDelta(n)?`<p class="dlt ${gDelta(n).dr<0?"gdn":gDelta(n).dr>0?"gup":""}">${esc(dTxt(n,1))}</p>`:"");
   if(C?.items?.length)h+=`<p class="sub" style="margin:4px 0 4px;font-weight:600;color:var(--ink)">Lo que más se repite en las reseñas negativas</p><ul class="cpl">${C.items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${C.note||REV.note?`<p class="note">${esc(C.note||REV.note)}</p>`:""}`;
-  else h+=`<p class="note" style="margin:0">${g?.rating?"Todavía no se resumieron sus reseñas negativas.":"No tiene ficha propia en Google Maps para Miami o no se pudo identificar cuál es."}</p>`;
+  else h+=`<p class="note" style="margin:0">${C?.note?esc(C.note):g?.rating?"Todavía no se resumieron sus reseñas negativas.":"No tiene ficha propia en Google Maps para Miami o no se pudo identificar cuál es."}</p>`;
   h+=`</div>`;
+  if(A.other){$("shB").innerHTML=h;return}
   // calendario
   const today=iso(new Date()),es=cal.filter(e=>e.kind==="cal"&&e.search.from>=today);
   const cs=CATS.filter(([k])=>es.some(e=>{const x=findAg(e,n);return x&&price(x,k)!=null}));
@@ -693,8 +713,8 @@ function renderAg(){
 }
 
 fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  fetch("reviews.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{REV=j||{};renderAll()}).catch(()=>{});
-  D=d;snaps=(d.snaps||[]).filter(x=>x&&x.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(d.cfg||{})};buildCal();setView(view);renderAll();
+  fetch("reviews.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{REV=j||{};applyRev();renderAll()}).catch(()=>{});
+  D=d;snaps=(d.snaps||[]).filter(x=>x&&x.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(d.cfg||{})};applyRev();buildCal();setView(view);renderAll();
 }).catch(()=>{$("hTitle").textContent="No se pudieron cargar los precios";$("hSub").textContent="Revisá la conexión y volvé a abrir la app."});
 setView(view);syncSettings();
 
