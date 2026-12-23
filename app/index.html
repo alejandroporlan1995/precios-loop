@@ -251,6 +251,12 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 @media(max-width:430px){.hd .tt{display:none}}@media(max-width:380px){.big b{font-size:28px}}
 /* Buscador */
 .hd{position:relative}
+.abadge{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:99px;background:var(--red);color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
+.al{display:flex;gap:10px;padding:10px 12px;border-radius:12px;background:var(--red2);margin:0 0 8px;font-size:14px;line-height:1.4}
+.al b{display:block}.al small{color:var(--mute);font-size:12px}
+.al .t{flex:none;font-size:16px}
+.alok{padding:10px 12px;border-radius:12px;background:var(--teal2);color:var(--teal-d);font-size:14px;margin:0 0 8px}
+.allr{font-size:13px;color:var(--mute);margin:0 0 8px}
 .qb{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;flex:none;color:var(--ink)}
 .qb svg,.sbox svg{width:20px;height:20px}
 .ctx{margin-left:0}.sp{flex:1}
@@ -326,7 +332,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
       <span class="sp"></span>
       <button class="qb" id="qBtn" type="button" aria-label="Buscar rentadora"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
       <div class="sbox" id="sbox" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="color:var(--mute);flex:none"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Buscar rentadora (ej: NU Car)" autocomplete="off" aria-label="Buscar rentadora"><button class="cx" id="qX" type="button">Cerrar</button><div class="sug" id="sug" role="listbox"></div></div>
-      <button class="ctx" id="ctxBtn" type="button" aria-label="Cambiar ajustes de precios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span id="ctxTxt">Aeropuerto · KAYAK</span></button>
+      <button class="ctx" id="ctxBtn" style="position:relative" type="button" aria-label="Cambiar ajustes de precios"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span id="ctxTxt">Aeropuerto · KAYAK</span></button>
     </div>
     <div class="chips" id="cats" role="group" aria-label="Categoría de auto"></div>
   </div>
@@ -382,6 +388,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
     <p class="sub">Comparaciones y detalles de la búsqueda del día.</p>
     <details class="acc"><summary><span class="ic">★</span><div><b>Opiniones en Google</b><span>Nota, cantidad de reseñas y quejas más comunes</span></div></summary><div class="in"><div class="seg" id="gSort"><button data-v="rating" aria-pressed="true">Mejor nota</button><button data-v="reviews">Más reseñas</button><button data-v="new">Más nuevas</button></div><div class="gl" id="gl"></div></div></details>
     <details class="acc"><summary><span class="ic">↕</span><div><b>Qué cambió desde la búsqueda anterior</b><span id="chgS">Subas y bajas de más del 5%</span></div></summary><div class="in"><div class="chg" id="chg"></div></div></details>
+    <details class="acc" id="alAcc"><summary><span class="ic">!</span><div><b>Actualización y alertas</b><span id="alS">Última actualización automática</span></div></summary><div class="in" id="alBox2"></div></details>
     <div class="acc instc"><div class="row"><span class="ic">⬇</span><div><b>Instalar la app</b><span class="instP">Queda como un ícono más, en el celular o en la compu.</span></div><button class="ibtn sm" data-inst type="button">Instalar</button></div></div>
     <details class="acc"><summary><span class="ic">i</span><div><b>Cómo se calculan los precios</b><span>De dónde salen y qué incluyen</span></div></summary><div class="in"><p class="note" id="method" style="margin:0"></p></div></details>
   </section>
@@ -398,10 +405,11 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 <div class="sheet" id="sheet" aria-hidden="true"><div class="sh"><div class="wrap"><b id="shT"></b><button id="shX" type="button">Cerrar</button></div></div><div class="wrap body" id="shB"></div></div>
 
 <div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="box">
-  <h3 id="dlgT">Ajustes de precios</h3>
+  <h3 id="dlgT">Ajustes</h3>
   <p class="sub" style="margin:0">Cambian lo que muestran todas las pantallas.</p>
   <div class="opt"><span>Precios de</span><div class="seg" id="oSrc"><button data-v="kayak">KAYAK</button><button data-v="directo">Web de cada rentadora</button></div><p id="oSrcP"></p></div>
   <div class="opt"><span>Mostrar</span><div class="seg" id="oFin"><button data-v="pub">Precio publicado</button><button data-v="fin">Final estimado</button></div><p>"Final estimado" le suma a cada precio los impuestos, el seguro y los peajes que no incluye.</p></div>
+  <div class="opt" id="alOpt"><span>Alertas</span><div id="alBox"></div></div>
   <div class="opt"><span>App</span><button class="ibtn" data-inst type="button">⬇ Instalar la app en este dispositivo</button><p class="instP">Queda como un ícono más, en el celular o en la compu, y se abre sin buscar el link.</p></div>
   <button class="done" id="dlgOk" type="button">Listo</button>
 </div></div>
@@ -553,7 +561,7 @@ $("mPrev").onclick=()=>{const k=monthKeys(),i=k.indexOf(calMonth);if(i>0){calMon
 $("mNext").onclick=()=>{const k=monthKeys(),i=k.indexOf(calMonth);if(i<k.length-1){calMonth=k[i+1];renderCal()}};
 $("quin").onclick=e=>{const b=e.target.closest("button[data-i]");if(b)openDet(+b.dataset.i)};
 const hMin=(h,k)=>{const v=(useD()?h.categoryMinDirect:h.categoryMin)?.[k];return v==null||fin?null:v};
-let detI=null,agN=null,REV={};
+let detI=null,agN=null,REV={},ALR={items:[],lastRun:null};
 function openDet(i){detI=i;renderDet();$("sheet").classList.add("on");$("sheet").setAttribute("aria-hidden","false");$("sheet").scrollTop=0;document.body.style.overflow="hidden";history.pushState({det:1},"")}
 function closeDet(){$("sheet").classList.remove("on");$("sheet").setAttribute("aria-hidden","true");document.body.style.overflow="";detI=null;agN=null}
 $("shX").onclick=()=>{if(history.state?.det)history.back();else closeDet()};
@@ -643,7 +651,20 @@ function setView(v,scroll){view=v;
 }
 $("tabs").onclick=e=>{const b=e.target.closest("button[data-v]");if(b)setView(b.dataset.v,true)};
 
-function renderAll(){if(!snaps.length)return;syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(agN!=null)renderAg();else if(detI!=null)renderDet()}
+function renderAlerts(){
+  const P=(ALR.items||[]).filter(x=>x.estado==="pendiente"),lr=ALR.lastRun;
+  const TT={captcha:"Captcha",error:"Error",sin_datos:"Sin datos"};
+  const bq=x=>x.busqueda==="diaria"?"Búsqueda del día":/^\d{4}-\d{2}-\d{2}$/.test(x.busqueda)?"Quincena del "+fsh(x.busqueda)+" "+x.busqueda.slice(2,4):x.busqueda;
+  const fe=d=>{if(!d)return"";const [a,b]=d.split(" ");return fsh(a)+(b?" a las "+b:"")};
+  let h=lr?`<p class="allr">Última actualización automática: ${esc(fe(lr.end||lr.start))}${lr.end?"":" (en curso o interrumpida)"}${lr.summary&&lr.end?` · ${esc(lr.summary)}`:""}</p>`:`<p class="allr">Todavía no corrió ninguna actualización automática. Está programada para los lunes.</p>`;
+  h+=P.length?P.map(x=>`<div class="al"><span class="t">${x.tipo==="captcha"?"🧩":"⚠️"}</span><div><b>${esc(TT[x.tipo]||x.tipo)} · ${esc(bq(x))} · ${esc(x.fuente)}${x.rentadora&&x.rentadora!=="-"?" · "+esc(x.rentadora):""}</b>${esc(x.detalle||"")}<br><small>Desde el ${esc(fsh(x.fecha))}. Se muestra el último dato que había.</small></div></div>`).join("")+`<p class="note" style="margin:4px 0 0">Para reintentarlas, cuando estés en la compu pedile a Claude: <b>"reintentá las búsquedas con alertas"</b>. Si aparece un captcha, te avisa para que lo resuelvas.</p>`
+    :`<div class="alok">✓ No hay alertas pendientes: todas las búsquedas salieron bien.</div>`;
+  $("alBox").innerHTML=h;$("alBox2").innerHTML=h;
+  $("alS").textContent=P.length?`${P.length} búsqueda${P.length>1?"s":""} pendiente${P.length>1?"s":""} de reintentar`:lr?.end?`Última: ${fe(lr.end)} · sin alertas`:"Última actualización automática";
+  let bd=$("ctxBtn").querySelector(".abadge");if(P.length){if(!bd){bd=document.createElement("span");bd.className="abadge";$("ctxBtn").appendChild(bd)}bd.textContent=P.length;$("ctxBtn").setAttribute("aria-label","Ajustes · "+P.length+" alertas")}else if(bd)bd.remove();
+  $("alAcc").querySelector(".ic").style.cssText=P.length?"background:var(--red2);color:var(--red)":"";
+}
+function renderAll(){if(!snaps.length)return;renderAlerts();syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(agN!=null)renderAg();else if(detI!=null)renderDet()}
 
 /* ---------- Buscador y ficha de rentadora ---------- */
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
@@ -740,6 +761,7 @@ function renderAg(){
 }
 
 fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  fetch("alerts.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){ALR=j;renderAlerts()}}).catch(()=>{});
   fetch("reviews.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{REV=j||{};applyRev();renderAll()}).catch(()=>{});
   D=d;snaps=(d.snaps||[]).filter(x=>x&&x.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(d.cfg||{})};applyRev();buildCal();setView(view);renderAll();
 }).catch(()=>{$("hTitle").textContent="No se pudieron cargar los precios";$("hSub").textContent="Revisá la conexión y volvé a abrir la app."});

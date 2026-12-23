@@ -1,0 +1,79 @@
+# Actualización semanal (todos los lunes)
+
+Instrucciones para la tarea programada que renueva **toda** la información de la app
+(https://alejandroporlan1995.github.io/precios-loop/app/). Se hace sin el dueño presente: nunca hay que esperar
+respuestas. Escribir siempre en español rioplatense.
+
+## Reglas que no se rompen
+
+- Nunca reservar, pagar, crear cuentas ni cargar datos personales: solo cotizar hasta la pantalla de precios.
+- En los avisos de cookies, rechazar las opcionales.
+- HDC Rent a Car está excluida.
+- **Captcha o verificación humana: no resolverla nunca.** Registrar la alerta (ver abajo), dejar esa rentadora o esa
+  búsqueda con el último dato que haya y seguir con lo demás. El dueño la va a repetir cuando esté presente.
+- Si una web no carga o falla 2 veces, registrar una alerta "error" y seguir.
+- No subir al repositorio los archivos de trabajo (.txt, d-*.json, google.json): trabajar en `/home/claude/semana/`.
+
+## 0. Preparación
+
+1. Repositorio en `/home/claude/precios-loop` (si no está: herramienta `add_repo` con owner `alejandroporlan1995`,
+   repo `precios-loop`, access `push`, y clonar como indique). `git pull`.
+2. Navegador: Claude in Chrome (cargar sus herramientas con ToolSearch en una sola llamada; `tabs_context_mcp` con
+   `createIfEmpty: true`). Si la extensión no responde, registrar `alertas.py agregar HOY error diaria web - "Chrome no
+   disponible"`, ejecutar `alertas.py fin`, hacer commit y push, avisar y terminar.
+3. `HOY` = fecha de hoy en Buenos Aires (AAAA-MM-DD). `python3 scripts/alertas.py inicio HOY`.
+4. Revisar `python3 scripts/alertas.py pendientes`: si hay pendientes de semanas anteriores, se reintentan dentro de
+   la búsqueda correspondiente; si salen bien, `alertas.py resolver ID`.
+
+## 1. Búsqueda del día (retiro = HOY+7, devolución = HOY+10, 10:00)
+
+- **KAYAK aeropuerto**: `https://www.kayak.com/cars/MIA/RETIRO-10h/DEVOLUCION-10h?sort=price_a`.
+  Patrón que funciona: un `browser_batch` con [navigate, computer wait 10 s] y después, aparte, `javascript_tool` con
+  el contenido de `scripts/kayak_extract.js`. Guardar la salida en `k.txt`. Si empieza con `CAPTCHA` → alerta
+  `captcha diaria KAYAK -` y usar `-` como archivo de KAYAK.
+- **Webs propias** (una rentadora por batch; precio por día = total ÷ días). Cómo y con qué enlace se cotiza cada una
+  está en `scripts/sitios.json → cotizacion`. Siempre: **Loop, Senda, NU Car, Capital, Stride, Street, Clubs,
+  Americars**, y además las demás de `sitios.json` que ese día se puedan cotizar.
+  - Loop y Americars usan HQ Rentals: abrir directamente la URL del iframe de reservas, esperar 9 s antes de leer; si
+    el primer javascript en el dominio nuevo falla, repetirlo una vez igual.
+  - Senda (sendarent.com): buscar retiro en Miami aeropuerto con esas fechas y anotar cómo se cotizó en
+    `sitios.json` para la próxima vez.
+  - Guardar cada una con `python3 scripts/directo.py HOY "Nombre" '{"modelo":precio_dia,...}' MAPA "nota" '{"impuestos":..,"seguro":..,"peajes":..}'`
+    (desde `/home/claude/semana/`, deja `d-HOY.json`). "Loop Rent a Car" actualiza las tarifas de Loop.
+- Guardar: `python3 scripts/add_snapshot.py HOY RETIRO DEVOLUCION /home/claude/semana/k.txt "resumen corto" --directo /home/claude/semana/d-HOY.json`
+  (no usar `--centro`: la app es solo aeropuerto).
+
+## 2. Calendario (próximos 6 meses)
+
+- Fechas: `python3 scripts/quincenas.py HOY 6` (retiro el 5 y el 18, devolución al día siguiente, 10:00).
+- Para cada fecha: KAYAK igual que arriba → `k-FECHA.txt`, y después
+  `python3 scripts/filtrar_kayak.py k-FECHA.txt f/k-FECHA.txt` (saca ofertas irreales de menos de $15).
+- Webs propias para alquiler de 1 día: **Loop, Senda, Stride, Street, Clubs**. (NU Car no alquila 1 día, Capital
+  muestra la flota sin tarifas y Americars bloquea con tarifas de más de $1.000: anotarlo como nota, sin precio.)
+  Guardar con `directo.py FECHA_RETIRO ...` → `d-FECHA.json`.
+- Guardar cada fecha: `python3 scripts/add_calendar.py HOY RETIRO DEVOLUCION f/k-FECHA.txt --directo d-FECHA.json --resumen "texto"`
+  (`-` si KAYAK falló).
+- Captcha en KAYAK de una fecha → alerta `captcha FECHA_RETIRO KAYAK -`; en una web → `captcha FECHA_RETIRO web NOMBRE`.
+
+## 3. Google Maps (todas las rentadoras)
+
+- Lista y direcciones: `scripts/sitios.json → google_maps` (las de `google_sin_ficha` se saltean).
+- Para cada una: abrir `https://www.google.com/maps/search/NOMBRE+DIRECCION+Miami` (batch: navigate + wait 5 s +
+  `javascript_tool` con `scripts/google_maps.js`, cambiando `W`). Se pueden encadenar 2 o 3 rentadoras por batch.
+- Anotar en `/home/claude/semana/google.json`: `{"Nombre": {"rating": 4.3, "reviews": 1234}}`. Si aparecen quejas
+  nuevas que cambian el resumen, agregar `"items": [...]` con 3-4 frases propias (nunca copiar reseñas textuales).
+- Guardar: `python3 scripts/add_google.py HOY /home/claude/semana/google.json`.
+
+## 4. Cerrar
+
+1. `python3 scripts/alertas.py fin HOY "Actualizado: búsqueda del día, N quincenas y Google de M rentadoras. X alertas."`
+2. Verificar que `data.json`, `app/reviews.json` y `app/alerts.json` sean JSON válidos.
+3. `git add data.json app/reviews.json app/alerts.json scripts/sitios.json && git commit -m "Actualización semanal HOY" && git push`.
+4. Mensaje final corto para el dueño: qué se actualizó, lo más llamativo de los precios (más barato y más caro por
+   categoría, dónde quedó Loop) y la lista de alertas pendientes. Si hay alertas, aclarar que quedan en la app,
+   en **Ajustes → Alertas**, y que cuando esté presente le pida a Claude "reintentá las búsquedas con alertas".
+
+## Reintento con el dueño presente
+
+Cuando el dueño pida reintentar: `alertas.py pendientes`, rehacer solo esas búsquedas; si aparece un captcha,
+**pedirle que lo resuelva** y seguir; guardar con los mismos scripts, `alertas.py resolver ID`, commit y push.

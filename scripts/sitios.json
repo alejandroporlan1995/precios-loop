@@ -144,5 +144,303 @@
  },
  "excluidas": {
   "HDC Rent a Car": "Excluida por pedido del dueño: publica tarifas sin impuestos ni cargos, así que no son comparables."
- }
+ },
+ "google_maps": {
+  "Ace": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "AddCar": {
+   "direccion": "2301 NW 33rd Ave",
+   "nota": ""
+  },
+  "Advantage": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "Alamo": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "America Car Rental": {
+   "direccion": "3256 NW 24th Street Rd",
+   "nota": "Comparte dirección con Capital Rent A Car y Routes. Hay otra ficha con el mismo nombre en 2801 NW 42nd Ave (★ 4,2, 304 reseñas)."
+  },
+  "American Luxury Rentals": {
+   "direccion": "4019 NW 28th St",
+   "nota": "Solo tiene 3 reseñas negativas."
+  },
+  "Americars": {
+   "direccion": "4101 NW 28th St",
+   "nota": ""
+  },
+  "Auto Rental 504 Miami": {
+   "direccion": "Days Inn, 4767 NW 36th St",
+   "nota": "Muchas de sus quejas son de hace 1 a 3 años."
+  },
+  "Avis": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "Blue Auto Trading": {
+   "direccion": "4100 NW 26th St",
+   "nota": ""
+  },
+  "Boutique Rent a Car": {
+   "direccion": "4005 NW 28th St",
+   "nota": ""
+  },
+  "Bsafe Miami Auto Rental": {
+   "direccion": "2600 NW 39th Ave",
+   "nota": "Solo tiene 2 reseñas negativas y son viejas (de hace 3 y 4 años)."
+  },
+  "Budget": {
+   "direccion": "3900 NW 25th St",
+   "nota": ""
+  },
+  "CAR2GO Rent a Car": {
+   "direccion": "5001 NW 36th St, Miami Springs",
+   "nota": "No tiene reseñas de 1 ni 2 estrellas."
+  },
+  "Capital Rent A Car": {
+   "direccion": "3256 NW 24th Street Rd",
+   "nota": ""
+  },
+  "Car Rental Airport": {
+   "direccion": "3936 NW 27th St",
+   "nota": ""
+  },
+  "Carwiz": {
+   "direccion": "350 SW 25th St, Fort Lauderdale",
+   "nota": "No tiene ficha propia en Miami: los datos son de su sucursal del aeropuerto de Fort Lauderdale."
+  },
+  "Clubs Car Rental": {
+   "direccion": "2185 NW 34th Ave",
+   "nota": ""
+  },
+  "Dollar": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "Drive A Rent a Car": {
+   "direccion": "3990 NW 26th St",
+   "nota": ""
+  },
+  "Drive Rental Cars": {
+   "direccion": "829 NW 21st St",
+   "nota": ""
+  },
+  "Drivemore by Easirent": {
+   "direccion": "2101 NW 34th Ave",
+   "nota": "En Google Maps la ficha aparece con un nombre cambiado (\"Dejar el auto acá\"), pero las reseñas son de Easirent / Drivemore."
+  },
+  "Drivus": {
+   "direccion": "3256 NW 24th Street Rd",
+   "nota": "Tiene una sola reseña en Google, así que la nota no es representativa. Comparte dirección con Capital, Routes y America Car Rental."
+  },
+  "Dynasty Luxury Rentals": {
+   "direccion": "2185 NW 34th Ave",
+   "nota": "Solo tiene 2 reseñas negativas y son muy viejas (de hace 7 y 12 años)."
+  },
+  "Easirent": {
+   "direccion": "2101 NW 34th Ave",
+   "nota": "En Google Maps la ficha aparece con un nombre cambiado (\"Dejar el auto acá\"), pero las reseñas son de Easirent / Drivemore."
+  },
+  "Economy Rent a Car": {
+   "direccion": "3318 SW 2nd Ave, Fort Lauderdale",
+   "nota": "No tiene ficha propia en Miami: los datos son de su sucursal de Fort Lauderdale."
+  },
+  "Elite Rent a Car": {
+   "direccion": "3990 NW 26th St",
+   "nota": "Solo tiene 2 reseñas negativas."
+  },
+  "Enterprise": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "Europcar": {
+   "direccion": "3289 NW 24th Street Rd",
+   "nota": "Tiene pocas reseñas en Miami, así que la nota cambia mucho con cada una."
+  },
+  "Family Auto Rental": {
+   "direccion": "2175 NW 34th Ave",
+   "nota": "La mayoría de sus quejas son de hace 2 a 6 años."
+  },
+  "FlexWays": {
+   "direccion": "2175 NW 34th Ave",
+   "nota": ""
+  },
+  "Florida Premium Rentacar": {
+   "direccion": "3961 NW 26th St",
+   "nota": ""
+  },
+  "Florida Rental Car": {
+   "direccion": "4121 NW 25th St",
+   "nota": ""
+  },
+  "Fox": {
+   "direccion": "3275 NW 24th Street Rd",
+   "nota": ""
+  },
+  "Global Rent A Car": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": "Tiene solo 5 reseñas en Google, así que no hay suficientes para resumir quejas."
+  },
+  "Green Motion": {
+   "direccion": "4111 NW 27th St",
+   "nota": ""
+  },
+  "Hertz": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "Hub Rent a Car": {
+   "direccion": "2301 NW 33rd Ave",
+   "nota": "Tiene solo 6 reseñas en Google (comparte dirección con AddCar), así que no hay suficientes para resumir quejas."
+  },
+  "Inter cars rentals": {
+   "direccion": "4101 NW 28th St",
+   "nota": "Tiene una sola reseña negativa."
+  },
+  "Loop Rent a Car": {
+   "direccion": "3976 NW 28th St",
+   "nota": "Es la única reseña de 1 a 3 estrellas: todas las demás son de 4 o 5. Resumen propio de su ficha de Google Maps, consultada el 22 de diciembre de 2026."
+  },
+  "MIA Auto Rental": {
+   "direccion": "3450 NW 36th St",
+   "nota": "No tiene reseñas de 1 ni 2 estrellas."
+  },
+  "Mex Rent A Car": {
+   "direccion": "222 SW 33rd Ct, Fort Lauderdale",
+   "nota": "No tiene ficha propia en Miami: los datos son de su sucursal de Fort Lauderdale."
+  },
+  "Miami Life Cars": {
+   "direccion": "4111 NW 27th St",
+   "nota": ""
+  },
+  "Mundocar Rental": {
+   "direccion": "3911 NW 26th St",
+   "nota": "Tiene muy pocas reseñas negativas (3 de 406)."
+  },
+  "NU Car": {
+   "direccion": "2185 NW 34th Ave",
+   "nota": ""
+  },
+  "National": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "NextCar": {
+   "direccion": "4101 NW 28th St",
+   "nota": ""
+  },
+  "OC Car Rental": {
+   "direccion": "3992 NW 27th St",
+   "nota": ""
+  },
+  "One Rental - Miami": {
+   "direccion": "3921 NW 26th St",
+   "nota": "No tiene reseñas de 1 ni 2 estrellas."
+  },
+  "PY Rentals": {
+   "direccion": "2470 NW 33rd Ave",
+   "nota": "Tiene una sola reseña negativa, de hace 3 años."
+  },
+  "Payless": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": "Muchas de sus reseñas negativas son de hace 1 a 5 años."
+  },
+  "Prestige Luxury Rentals": {
+   "direccion": "4019 NW 25th St",
+   "nota": "Alquila autos de lujo. Tiene pocas quejas y casi todas son de hace 3 a 6 años."
+  },
+  "Priceless": {
+   "direccion": "3994 NW 27th St",
+   "nota": ""
+  },
+  "Rent Smart": {
+   "direccion": "3930 NW 27th St",
+   "nota": ""
+  },
+  "Rent-A-Wreck": {
+   "direccion": "2875 NW 42nd Ave",
+   "nota": ""
+  },
+  "RightCars": {
+   "direccion": "2301 NW 33rd Ave",
+   "nota": "Comparte dirección con AddCar y Hub Rent a Car."
+  },
+  "Routes": {
+   "direccion": "3256 NW 24th Street Rd",
+   "nota": "En Google Maps la ficha aparece con otro nombre (\"Rente Carros\"), pero las reseñas hablan de Routes. Comparte dirección con Capital Rent A Car."
+  },
+  "SIXT": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "SKY auto rental": {
+   "direccion": "4121 NW 25th St",
+   "nota": "Muchas de sus quejas son viejas (de hace 3 a 9 años)."
+  },
+  "Senda": {
+   "direccion": "2270 NW 36th St",
+   "nota": ""
+  },
+  "Stars Car Rental": {
+   "direccion": "4101 NW 28th St",
+   "nota": "No tiene reseñas de 1 ni 2 estrellas."
+  },
+  "Stride": {
+   "direccion": "4101 NW 28th St",
+   "nota": ""
+  },
+  "Super Nice Rent a Car": {
+   "direccion": "2607 NW 39th Ave",
+   "nota": ""
+  },
+  "TB Florida Car Rental": {
+   "direccion": "3939 NW 26th St",
+   "nota": ""
+  },
+  "Thrifty": {
+   "direccion": "Rental Car Center, 3900 NW 25th St",
+   "nota": ""
+  },
+  "Todo Auto Rental": {
+   "direccion": "4005 NW 28th St",
+   "nota": "Solo tiene 3 reseñas negativas."
+  },
+  "Troy Rent a Car": {
+   "direccion": "",
+   "nota": "Tiene una sola reseña negativa."
+  },
+  "U-Save": {
+   "direccion": "4111 NW 27th St",
+   "nota": ""
+  },
+  "United Rent A Car": {
+   "direccion": "3995 NW 25th St",
+   "nota": "Tiene solo 11 reseñas en Google, así que no hay suficientes para resumir quejas."
+  },
+  "Via Rent a Car Miami": {
+   "direccion": "3921 NW 26th St",
+   "nota": "No tiene reseñas de 1 ni 2 estrellas."
+  },
+  "Zezgo": {
+   "direccion": "4101 NW 28th St",
+   "nota": ""
+  },
+  "Zoom Rent A Car": {
+   "direccion": "2609 Collins Ave, Miami Beach",
+   "nota": "Su ficha en Google es la de Miami Beach."
+  }
+ },
+ "google_sin_ficha": [
+  "Autounion",
+  "Drive365",
+  "Ecovia",
+  "Street Rent a Car",
+  "Surprice",
+  "York Car Rental"
+ ]
 }

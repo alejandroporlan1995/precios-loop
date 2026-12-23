@@ -29,6 +29,8 @@ ratings = {a['name']: a.get('rating') for s in data['snaps'] for a in s['agencie
 
 
 def leer_kayak(path):
+    if path == '-':
+        return []
     txt = open(path, encoding='utf-8').read().split('###', 1)[-1]
     out = []
     for part in txt.split(' ; '):
