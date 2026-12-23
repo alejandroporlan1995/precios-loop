@@ -257,6 +257,49 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .al .t{flex:none;font-size:16px}
 .alok{padding:10px 12px;border-radius:12px;background:var(--teal2);color:var(--teal-d);font-size:14px;margin:0 0 8px}
 .allr{font-size:13px;color:var(--mute);margin:0 0 8px}
+.tabbar .tL{display:none}
+.rsec{margin:26px 0 0}.rsec>h2{margin:0 0 4px}.rsec>.sub{margin:0 0 12px}
+.rgrid{display:grid;gap:12px;grid-template-columns:1fr}
+.rc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}
+.rc h3{margin:0 0 6px;font-size:16px}.rc p{margin:0;font-size:14px;line-height:1.5;color:var(--ink)}
+.rc .m{color:var(--mute);font-size:13px}
+.strat{display:grid;gap:10px;grid-template-columns:1fr}
+.strat .rc{border-width:2px}
+.strat .q{border-color:#cfe9e6}.strat .e{border-color:#e6e2cf}.strat .p{border-color:#f3d6c8}
+.strat .rc b.big{display:block;font-size:13px;letter-spacing:.03em;text-transform:uppercase;margin-bottom:4px}
+.strat .q b.big{color:var(--teal-d)}.strat .e b.big{color:#8a6d00}.strat .p b.big{color:var(--orange)}
+.rt{width:100%;border-collapse:collapse;font-size:14px}
+.rt th{font-size:11px;text-transform:uppercase;letter-spacing:.03em;color:var(--mute);text-align:right;padding:8px 6px;border-bottom:1px solid var(--line);font-weight:700}
+.rt th:first-child,.rt td:first-child{text-align:left}
+.rt td{padding:10px 6px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.rt td small{display:block;font-size:11px;color:var(--mute);font-weight:600}
+.rt tr:last-child td{border-bottom:0}
+.rt .q{color:var(--teal-d);font-weight:700}.rt .e{color:#8a6d00;font-weight:700}.rt .p{color:var(--orange);font-weight:700}
+.vd{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:2px 8px;margin-top:3px}
+.vd.lo{background:var(--teal2);color:var(--teal-d)}.vd.ok{background:#f1f1ec;color:#6b6b55}.vd.hi{background:var(--red2);color:var(--red)}
+.mon{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.mon .rc{padding:14px}
+.mon .hd2{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.mon .hd2 b{font-size:16px}
+.lv{display:flex;gap:3px}.lv i{width:9px;height:14px;border-radius:3px;background:#e7ecea}.lv i.on{background:var(--orange)}
+.mon .rc.now{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal) inset}
+.mon ul{margin:8px 0 6px;padding-left:18px;font-size:13px;color:var(--ink)}
+.mon .tip{margin-top:8px;font-size:13px;background:var(--bg);border-radius:10px;padding:8px 10px}
+.mk{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.mk .f{font-size:22px;margin-right:6px}
+.mk .s{margin-top:8px;font-size:13px;font-weight:600;color:var(--teal-d)}
+.bars{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+.bars div{display:flex;align-items:center;gap:8px;font-size:13px}
+.bars span.l{width:90px;flex:none;color:var(--mute)}
+.bars span.b{height:12px;border-radius:6px;background:var(--teal)}
+.bars span.v{font-weight:700}
+.lst{margin:0;padding:0;list-style:none}
+.lst li{padding:10px 0 10px 28px;position:relative;border-bottom:1px solid var(--line);font-size:14px;line-height:1.5}
+.lst li:last-child{border-bottom:0}
+.lst li:before{content:"✓";position:absolute;left:0;top:10px;width:20px;height:20px;border-radius:50%;background:var(--teal2);color:var(--teal-d);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
+.lst.q li:before{content:"?";background:#fff3e8;color:var(--orange)}
+.lst li b{display:block}
+@media(min-width:900px){.tabbar .tl{display:none}.tabbar .tL{display:inline}.strat{grid-template-columns:repeat(3,1fr)}.rgrid.two{grid-template-columns:1fr 1fr}.tabbar .wrap{max-width:900px}}
 .qb{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;flex:none;color:var(--ink)}
 .qb svg,.sbox svg{width:20px;height:20px}
 .ctx{margin-left:0}.sp{flex:1}
@@ -382,6 +425,13 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
     <div class="stack" id="quin"></div>
   </section>
 
+  <!-- RECOMENDACIONES -->
+  <section class="screen" id="s-rec" hidden>
+    <h1>Recomendaciones</h1>
+    <p class="sub">Cómo poner precio según lo que busques, qué pasa en Miami cada mes y a qué clientes todavía no estás llegando. Los precios se recalculan solos con cada actualización.</p>
+    <div id="recBox"></div>
+  </section>
+
   <!-- MÁS -->
   <section class="screen" id="s-mas" hidden>
     <h1>Más información</h1>
@@ -399,6 +449,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <button data-v="rank" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Ranking</button>
   <button data-v="cmp" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4M3 8h13M17 20l4-4-4-4M21 16H8"/></svg>Comparar</button>
   <button data-v="cal" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendario</button>
+  <button data-v="rec" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span class="tl">Consejos</span><span class="tL">Recomendaciones</span></button>
   <button data-v="mas" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>Más</button>
 </div></nav>
 
@@ -430,7 +481,7 @@ const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s
 let D=null,snaps=[],cfg={loopPrices:{}},cal=[];
 let cat=store.get("cat")||"intermedio",loc="aeropuerto",src=store.get("src")||"kayak",fin=store.get("fin")==="1";
 let vSort="fin",cmpI=-1,view=(location.hash||"").replace("#","")||"hoy",rFilter="all",rAll=false,gSort="rating",calMonth=null;
-if(!["hoy","rank","cmp","cal","mas"].includes(view))view="hoy";
+if(!["hoy","rank","cmp","cal","rec","mas"].includes(view))view="hoy";
 
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
 const useD=()=>src==="directo"&&loc==="aeropuerto";
@@ -664,7 +715,54 @@ function renderAlerts(){
   let bd=$("ctxBtn").querySelector(".abadge");if(P.length){if(!bd){bd=document.createElement("span");bd.className="abadge";$("ctxBtn").appendChild(bd)}bd.textContent=P.length;$("ctxBtn").setAttribute("aria-label","Ajustes · "+P.length+" alertas")}else if(bd)bd.remove();
   $("alAcc").querySelector(".ic").style.cssText=P.length?"background:var(--red2);color:var(--red)":"";
 }
-function renderAll(){if(!snaps.length)return;renderAlerts();syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(agN!=null)renderAg();else if(detI!=null)renderDet()}
+/* ---------- Recomendaciones ---------- */
+let RECO=null,recI=-1;
+const qtl=(A,q)=>{if(!A.length)return null;const a=[...A].sort((x,y)=>x-y),i=(a.length-1)*q,lo=Math.floor(i),hi=Math.ceil(i);return a[lo]+(a[hi]-a[lo])*(i-lo)};
+const toWeb=x=>x==null?null:Math.max(5,Math.round((x-3)/1.07*100)/100); // precio con impuestos (como KAYAK) -> tarifa web sin impuestos
+const withTax=x=>x==null?null:Math.round((x*1.07+3)*100)/100;
+function recoEntries(){const today=iso(new Date()),ld=latest()?.date;return cal.filter(e=>e.search.from>=today&&(e.kind!=="diaria"||e.date===ld)).sort((a,b)=>a.search.from.localeCompare(b.search.from))}
+function recoCalc(e){
+  const L=loopAg(e)||{cats:{}};
+  return CATS.map(([k,l])=>{const all=[],good=[];
+    for(const a of agsOf(e)){if(a.me)continue;const p=kp(a,k);if(p==null)continue;all.push(p);const g=a.google;if(g&&g.rating>=4&&g.reviews>=100)good.push(p)}
+    const base=good.length>=3?good:all;if(!base.length)return null;
+    const q=qtl(base,.25),m=qtl(base,.5),p=qtl(base,.75),lw=L.cats?.[k]??null,lt=withTax(lw);
+    let v=null;if(lt!=null)v=lt<q*0.9?"lo":lt>p*1.1?"hi":"ok";
+    return {k,l,n:all.length,ng:good.length,q,m,p,lw,lt,v,min:Math.min(...all),useGood:base===good}}).filter(Boolean)}
+function renderRec(){
+  if(!RECO){$("recBox").innerHTML=`<p class="empty">Cargando…</p>`;return}
+  const E=recoEntries();if(recI>=E.length)recI=-1;const lf=latest()?.search?.from,d0=Math.max(0,E.findIndex(x=>x.kind==="diaria"||x.search.from===lf));const e=recI<0?(E[d0]||cal[cal.length-1]):E[recI];const rows=e?recoCalc(e):[];
+  const d=e?pd(e.search.from):new Date(),mo=d.getMonth()+1,M=RECO.months.find(x=>x.m===mo);
+  let h="";
+  // 1. Estrategias
+  h+=`<div class="rsec" style="margin-top:8px"><h2>¿Precio o cantidad?</h2><p class="sub">Elegí una fecha. Comparo tu tarifa con las rentadoras de KAYAK de buena reputación (★ 4,0 o más y al menos 100 reseñas), con impuestos incluidos para que sea parejo. Las tarifas sugeridas son las de tu web, sin impuestos.</p>
+  <div class="chips" id="recDates" style="margin:0 0 12px;padding:2px 0">${E.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${(recI<0?d0:recI)===i}">${esc(fsh(x.search.from))}${x.kind==="diaria"||x.search.from===lf?" · del día":""}</button>`).join("")}</div>
+  ${M?`<div class="rc" style="margin-bottom:12px;background:var(--teal2);border-color:transparent"><p><b>${esc(MES[mo-1][0].toUpperCase()+MES[mo-1].slice(1))}: demanda ${esc(M.t.toLowerCase())}.</b> ${esc(M.tip)}</p></div>`:""}
+  <div class="strat">
+    <div class="rc q"><b class="big">Si buscás cantidad</b><p>Llenar la flota. Ponete en el <b>cuarto más barato</b> de las rentadoras con buena reputación. Las que están más abajo suelen ser las que después cobran seguros y cargos en el mostrador, así que no hace falta perseguirlas.</p></div>
+    <div class="rc e"><b class="big">Equilibrio</b><p>Ponete en el <b>medio</b> de las rentadoras con buena reputación. Con tu ★ 5,0 deberías llenar igual que ellas y ganar más por auto que yendo a cantidad.</p></div>
+    <div class="rc p"><b class="big">Si buscás precio</b><p>Ganar más por auto, aunque alquiles menos. Ponete en el <b>cuarto más caro</b> de las bien calificadas. Tiene sentido en temporada alta, con eventos o cuando te queda poca flota.</p></div>
+  </div>
+  <div class="rc" style="margin-top:12px;overflow-x:auto"><table class="rt"><thead><tr><th>Categoría</th><th>Hoy cobrás</th><th class="q">Cantidad</th><th class="e">Equilibrio</th><th class="p">Precio</th></tr></thead><tbody>${rows.map(r=>`<tr><td><b>${esc(r.l)}</b><small>${r.useGood?r.ng+" bien calificadas":r.n+(r.n===1?" rentadora":" rentadoras")+" (pocas bien calificadas)"}</small></td><td>${r.lw!=null?esc(usd(r.lw)):"·"}${r.v?`<br><span class="vd ${r.v}">${r.v==="lo"?"muy barato":r.v==="hi"?"caro":"en rango"}</span>`:""}</td><td class="q">${esc(usd(toWeb(r.q)))}</td><td class="e">${esc(usd(toWeb(r.m)))}</td><td class="p">${esc(usd(toWeb(r.p)))}</td></tr>`).join("")}</tbody></table>
+  <p class="note" style="margin:10px 0 0">${e?`Búsqueda: retiro ${esc(fdate(e.search.from))} → ${esc(fdate(e.search.to))}${(()=>{const n=Math.round((pd(e.search.to)-pd(e.search.from))/864e5);return ` (alquiler de ${n} día${n===1?"":"s"})`})()}. `:""}"Hoy cobrás" es tu tarifa web sin impuestos. "Muy barato" = estás más de 10% por debajo del cuarto más barato; "caro" = más de 10% por encima del cuarto más caro. Son referencias para decidir: vos conocés tu ocupación y tus costos.</p></div>
+  ${(()=>{const cand=rows.filter(r=>r.lw!=null&&toWeb(r.m)>r.lw*1.1),ex=(cand.filter(r=>r.useGood).length?cand.filter(r=>r.useGood):cand).sort((a,b)=>(toWeb(b.m)-b.lw)-(toWeb(a.m)-a.lw))[0];return ex?`<div class="rc" style="margin-top:12px"><h3>Ejemplo con esta fecha</h3><p>En <b>${esc(ex.l)}</b> cobrás ${esc(usd(ex.lw))}, y la mitad de las rentadoras ${ex.useGood?"bien calificadas ":""}cobra más de ${esc(usd(toWeb(ex.m)))} (en tarifa equivalente sin impuestos). Si tu flota de ${esc(ex.l.toLowerCase())} suele llenarse, subir a ${esc(usd(toWeb(ex.m)))} te deja ${esc(usd(toWeb(ex.m)-ex.lw))} más por auto y por día, y seguís en el medio del mercado. Si te sobran autos, quedate cerca de ${esc(usd(toWeb(ex.q)))}.</p></div>`:""})()}
+  </div>`;
+  // 2. Temporadas
+  const cm=new Date().getMonth()+1;
+  h+=`<div class="rsec"><h2>Temporadas en Miami ${new Date().getFullYear()+(cm===12?1:0)}</h2><p class="sub">Qué mueve la demanda cada mes y qué conviene hacer. Barras: nivel de demanda de 1 a 5.</p><div class="mon">${RECO.months.map(x=>`<div class="rc ${x.m===cm?"now":""}"><div class="hd2"><b>${esc(MES[x.m-1][0].toUpperCase()+MES[x.m-1].slice(1))}</b><span class="lv" title="Demanda ${x.lvl} de 5">${[1,2,3,4,5].map(i=>`<i class="${i<=x.lvl?"on":""}"></i>`).join("")}</span></div><p class="m">${esc(x.t)}</p>${x.ev?`<ul>${x.ev.map(v=>`<li>${esc(v)}</li>`).join("")}</ul>`:""}<p style="font-size:13px;margin-top:6px">${esc(x.why)}</p><div class="tip">💡 ${esc(x.tip)}</div></div>`).join("")}</div></div>`;
+  // 3. Clientes y plazas
+  const LR=RECO.loopReviews,mx=Math.max(LR.es,1);
+  h+=`<div class="rsec"><h2>Tus clientes hoy</h2><p class="sub">${esc(LR.note)}</p><div class="rc"><div class="bars">${[["Español",LR.es],["Inglés",LR.en],["Portugués",LR.pt],["Mencionan crucero",LR.cruise]].map(([t,v])=>`<div><span class="l">${t}</span><span class="b" style="width:${Math.max(1,v/mx*70)}%"></span><span class="v">${v}</span></div>`).join("")}</div><p>Casi todos tus clientes son hispanohablantes. Las plazas más grandes de Miami (Estados Unidos, Brasil, Reino Unido y los cruceristas) casi no aparecen en tus reseñas: ahí está el mayor potencial para crecer.</p></div></div>`;
+  h+=`<div class="rsec"><h2>Plazas para crecer</h2><p class="sub">De dónde vienen los visitantes de Miami y qué haría falta para captarlos.</p><div class="mk">${RECO.markets.map(x=>`<div class="rc"><h3><span class="f">${x.f}</span>${esc(x.n)}</h3><p class="m">${esc(x.d)}</p><p class="s">→ ${esc(x.s)}</p></div>`).join("")}</div></div>`;
+  // 4. Diferenciales
+  h+=`<div class="rsec"><h2>Lo que te diferencia</h2><p class="sub">Sale de las quejas más repetidas contra la competencia en Google: es lo que el cliente valora y conviene comunicar.</p><div class="rc"><ul class="lst">${RECO.strengths.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>`;
+  // 5. Lo que falta
+  h+=`<div class="rsec"><h2>Información que nos falta</h2><p class="sub">Con esto las recomendaciones pueden ser mucho más precisas.</p><div class="rc"><ul class="lst q">${RECO.missing.map(x=>`<li><b>${esc(x.t)}</b>${esc(x.d)}</li>`).join("")}</ul></div></div>`;
+  h+=`<p class="note" style="margin-top:18px">Fuentes: Greater Miami Convention & Visitors Bureau (visitantes 2025), aeropuerto y puerto de Miami, sitios oficiales de cada evento, calendarios escolares y reseñas de Google Maps. Actualizado el ${esc(fdate(RECO.updated))}.</p>`;
+  $("recBox").innerHTML=h;
+  $("recDates").onclick=ev=>{const b=ev.target.closest("[data-i]");if(!b)return;recI=+b.dataset.i;renderRec()};
+}
+function renderAll(){if(!snaps.length)return;renderAlerts();renderRec();syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(agN!=null)renderAg();else if(detI!=null)renderDet()}
 
 /* ---------- Buscador y ficha de rentadora ---------- */
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
@@ -761,6 +859,7 @@ function renderAg(){
 }
 
 fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  fetch("recos.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){RECO=j;if(snaps.length)renderRec()}}).catch(()=>{});
   fetch("alerts.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){ALR=j;renderAlerts()}}).catch(()=>{});
   fetch("reviews.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{REV=j||{};applyRev();renderAll()}).catch(()=>{});
   D=d;snaps=(d.snaps||[]).filter(x=>x&&x.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(d.cfg||{})};applyRev();buildCal();setView(view);renderAll();

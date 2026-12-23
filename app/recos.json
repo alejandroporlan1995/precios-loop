@@ -1,0 +1,225 @@
+{
+ "updated": "2026-12-23",
+ "months": [
+  {
+   "m": 1,
+   "lvl": 4,
+   "t": "Alta",
+   "why": "Verano en Sudamérica (Argentina, Brasil, Chile, Uruguay), escapadas de frío de EE.UU. y Canadá y plena temporada de cruceros. Los primeros días del mes suelen tener muchísimo movimiento en el aeropuerto por la vuelta de las fiestas.",
+   "tip": "Las semanas del 1 al 10 se venden solas: no hace falta bajar precio. Después del 10 conviene vigilar la ocupación."
+  },
+  {
+   "m": 2,
+   "lvl": 4,
+   "t": "Alta",
+   "ev": [
+    "Boat Show: 10 al 14 de febrero",
+    "Carnaval de Brasil: 6 al 9 de febrero",
+    "Presidents' Day (EE.UU.): lunes 15 de febrero"
+   ],
+   "why": "Sigue la temporada de invierno de EE.UU. y Canadá. El Boat Show trae compradores con alto poder adquisitivo y el Carnaval mueve brasileños.",
+   "tip": "Buen mes para SUV y Premium: la demanda de autos grandes y convertibles sube."
+  },
+  {
+   "m": 3,
+   "lvl": 5,
+   "t": "Muy alta",
+   "ev": [
+    "Miami Open (tenis): 14 al 28 de marzo",
+    "Ultra Music Festival: 26 al 28 de marzo",
+    "Semana Santa: 21 al 28 de marzo (Pascua el 28)",
+    "Spring break de universidades de EE.UU."
+   ],
+   "why": "Es el mes más fuerte del año: se juntan el spring break, dos eventos enormes y la Semana Santa, que es la semana más viajera para Latinoamérica.",
+   "tip": "Hoy las tarifas de Loop para marzo están muy por debajo del mercado: es el mes con más margen para subir."
+  },
+  {
+   "m": 4,
+   "lvl": 4,
+   "t": "Alta, bajando",
+   "ev": [
+    "Fórmula 1 Miami: 30 de abril al 2 de mayo"
+   ],
+   "why": "La primera semana después de Pascua sigue fuerte; a mitad de mes empieza a aflojar hasta que llega la Fórmula 1 a fin de mes.",
+   "tip": "Subí precios para el fin de semana de la F1 (retiros del 28 al 30 de abril)."
+  },
+  {
+   "m": 5,
+   "lvl": 3,
+   "t": "Media",
+   "ev": [
+    "Fórmula 1 Miami: hasta el 2 de mayo",
+    "Memorial Day (EE.UU.): lunes 31 de mayo"
+   ],
+   "why": "Después de la F1 baja el turismo internacional. Quedan los fines de semana largos de EE.UU. y los cruceros.",
+   "tip": "Buen momento para ofertas por cantidad de días (semana o más) y para el público de Florida."
+  },
+  {
+   "m": 6,
+   "lvl": 2,
+   "t": "Media-baja",
+   "ev": [
+    "Empieza la temporada de huracanes (1 de junio)",
+    "Fin de clases en EE.UU."
+   ],
+   "why": "Calor, lluvias y arranque de la temporada de huracanes. Sube algo el turismo familiar de EE.UU. a fin de mes.",
+   "tip": "Priorizá cantidad: precios competitivos y Minivan/SUV para familias."
+  },
+  {
+   "m": 7,
+   "lvl": 4,
+   "t": "Media-alta",
+   "ev": [
+    "Vacaciones de invierno en Argentina (escalonadas durante julio)",
+    "Vacaciones de julio en Brasil",
+    "4 de julio (EE.UU.)"
+   ],
+   "why": "Es la temporada fuerte de Sudamérica: familias argentinas y brasileñas que vienen de vacaciones y de compras.",
+   "tip": "Es tu público natural (hispanohablante): buen mes para cobrar algo más en SUV y Minivan."
+  },
+  {
+   "m": 8,
+   "lvl": 3,
+   "t": "Media",
+   "ev": [
+    "Miami Spice (promociones en restaurantes, agosto y septiembre)"
+   ],
+   "why": "Terminan las vacaciones de Sudamérica a principios de mes y empieza a bajar.",
+   "tip": "Semana a semana: la primera quincena todavía rinde, la segunda conviene salir a buscar clientes."
+  },
+  {
+   "m": 9,
+   "lvl": 1,
+   "t": "Baja",
+   "ev": [
+    "Pico de la temporada de huracanes"
+   ],
+   "why": "Es el mes más flojo del año: termina el verano, los chicos vuelven a clases y es el momento de más huracanes.",
+   "tip": "Priorizá cantidad y alquileres largos (residentes, reemplazos por taller o seguro). Buen mes para mantenimiento de la flota."
+  },
+  {
+   "m": 10,
+   "lvl": 2,
+   "t": "Baja-media",
+   "why": "Sigue flojo, pero empieza la temporada de cruceros y algunos eventos y congresos.",
+   "tip": "Precio competitivo y foco en cruceristas: retiro en el puerto y devolución en el aeropuerto."
+  },
+  {
+   "m": 11,
+   "lvl": 4,
+   "t": "Media-alta",
+   "ev": [
+    "Thanksgiving (EE.UU.): jueves 25 de noviembre",
+    "Black Friday: viernes 26 de noviembre",
+    "Termina la temporada de huracanes (30 de noviembre)"
+   ],
+   "why": "Thanksgiving es de los días con más pasajeros del año en el aeropuerto, y el Black Friday atrae latinoamericanos que vienen de compras.",
+   "tip": "Subí precios para la semana de Thanksgiving y ofrecé autos con baúl grande para compras."
+  },
+  {
+   "m": 12,
+   "lvl": 5,
+   "t": "Muy alta",
+   "ev": [
+    "Art Basel y Miami Art Week: primera semana de diciembre",
+    "Navidad y Año Nuevo"
+   ],
+   "why": "Del 15 de diciembre al 5 de enero es el pico del año en el aeropuerto, con días récord de pasajeros.",
+   "tip": "Precio antes que cantidad: la flota se llena igual. Cuidá la disponibilidad online."
+  }
+ ],
+ "markets": [
+  {
+   "n": "Colombia",
+   "f": "🇨🇴",
+   "d": "Primer mercado internacional de Miami (unas 409.000 visitas en 2025).",
+   "s": "Ya te encuentran en español: reforzá WhatsApp y reseñas."
+  },
+  {
+   "n": "Brasil",
+   "f": "🇧🇷",
+   "d": "Segundo mercado internacional (unas 354.000 visitas). Viajan en Carnaval, en julio y para el Black Friday.",
+   "s": "Casi no tenés reseñas en portugués: hay lugar para crecer con web y atención en portugués."
+  },
+  {
+   "n": "Reino Unido",
+   "f": "🇬🇧",
+   "d": "Tercer mercado internacional (unas 274.000 visitas) y de los que más crecieron (+12%). Alquilan por más días para recorrer Florida.",
+   "s": "Necesita web en inglés y precio total claro."
+  },
+  {
+   "n": "Canadá",
+   "f": "🇨🇦",
+   "d": "Cuarto mercado (unas 259.000), aunque bajó 8% en 2025. Vienen en invierno y por semanas largas.",
+   "s": "Tarifa semanal o mensual de enero a marzo."
+  },
+  {
+   "n": "México",
+   "f": "🇲🇽",
+   "d": "Quinto mercado (unas 226.000 visitas).",
+   "s": "Mismo idioma: misma estrategia que Colombia."
+  },
+  {
+   "n": "Argentina",
+   "f": "🇦🇷",
+   "d": "Unas 202.000 visitas y el que más creció (+15%). Viajan en enero, julio y en las fiestas.",
+   "s": "Ofertas para julio y paquetes de compras."
+  },
+  {
+   "n": "EE.UU. (doméstico)",
+   "f": "🇺🇸",
+   "d": "La gran mayoría de los visitantes de Miami son de EE.UU.: Nueva York solo manda más de 2 millones por año, y le siguen Boston, Atlanta, Washington y Chicago.",
+   "s": "Casi no tenés reseñas en inglés: es la plaza más grande que hoy casi no estás tocando."
+  },
+  {
+   "n": "Cruceristas",
+   "f": "🚢",
+   "d": "PortMiami superó los 10 millones de pasajeros en el año fiscal 2026 (23% más que el año anterior).",
+   "s": "Loop ya ofrece retiro en el puerto, pero casi ninguna reseña lo menciona: promocioná 'retiro en el puerto, devolución en el aeropuerto'."
+  },
+  {
+   "n": "Residentes de Florida",
+   "f": "🌴",
+   "d": "Cerca de un tercio de los visitantes de Miami-Dade vienen del mismo estado.",
+   "s": "Alquileres de fin de semana y reemplazo de auto por taller o seguro, sobre todo en temporada baja."
+  }
+ ],
+ "loopReviews": {
+  "n": 153,
+  "es": 143,
+  "en": 4,
+  "pt": 2,
+  "cruise": 2,
+  "note": "Análisis de las 153 reseñas más recientes de Loop en Google (últimos 3 meses): idioma y temas mencionados."
+ },
+ "strengths": [
+  "Precio total claro desde el principio: es la queja número uno contra la competencia (en el mostrador les suman seguros y cargos que no esperaban).",
+  "Que no obliguen a comprar el seguro propio o que la política esté explicada antes de reservar: si Loop lo hace bien, conviene decirlo bien grande.",
+  "Depósitos razonables y devolución rápida: en la competencia hay muchas quejas de depósitos de $500 a $2.000 que tardan semanas en volver.",
+  "Atención con personas reales: muchas rentadoras atienden por kiosco o videollamada y la gente lo odia.",
+  "Sin cobros sorpresa después de devolver el auto (limpieza, daños, peajes): es la tercera queja más común.",
+  "Tu nota en Google (★ 5,0 con más de 1.390 reseñas) es la más alta de la zona, y ninguna otra con 5,0 tiene ni la mitad de reseñas: usala en la web, en WhatsApp y en los avisos."
+ ],
+ "missing": [
+  {
+   "t": "Tus reservas",
+   "d": "Con un resumen de tus reservas (país del cliente, canal, con cuánta anticipación reservan, cuántos días, qué categoría y la ocupación por semana) se pueden armar recomendaciones mucho más precisas que con estimaciones generales."
+  },
+  {
+   "t": "Reservas online",
+   "d": "En la búsqueda del día, en la mayoría de las categorías tu web dice 'Contáctenos' en lugar de dejar reservar. El que compara precios a la noche probablemente no escribe: se va a otra."
+  },
+  {
+   "t": "Loop no aparece en KAYAK",
+   "d": "La mayoría de las rentadoras de la zona venden por KAYAK, Expedia y similares. Para el público de EE.UU. y Europa es el primer lugar donde buscan."
+  },
+  {
+   "t": "Alquileres largos",
+   "d": "Hoy comparamos alquileres de 1 y 3 días. Conviene sumar una búsqueda de 7 días, que es lo que hacen canadienses, europeos y familias."
+  },
+  {
+   "t": "Otros aeropuertos",
+   "d": "Loop también trabaja en Fort Lauderdale (FLL) y Orlando (MCO). Se puede sumar la competencia de esos aeropuertos y los alquileres de ida Miami ↔ Orlando."
+  }
+ ]
+}
