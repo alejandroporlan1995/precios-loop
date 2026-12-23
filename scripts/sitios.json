@@ -42,7 +42,7 @@
    "centro": "Sin oficina en el centro; ofrece entrega a domicilio (no cotizada)."
   },
   "Loop Rent a Car": {
-   "note": "Tarifas de looprentacar.com sin impuestos ni seguros. Solo la Minivan se puede reservar online; las demás categorías dicen 'Contáctenos'. El 'Economy Sedan' es un Toyota Corolla, así que lo cuento como intermedio."
+   "note": "Tarifas de looprentacar.com sin impuestos ni seguros (reservas en el iframe de loop-rent-a-car.us5.hqrentals.app). Varias categorías dicen 'Contáctenos'. El 'Economy Sedan' (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio (directo.py lo hace solo con el mapa hq)."
   },
   "NU Car": {
    "note": "Precio con impuestos y cargos incluidos (pago anticipado; pagando después sale 10-11% más). Se puede buscar por enlace directo.",

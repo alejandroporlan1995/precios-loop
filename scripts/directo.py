@@ -11,10 +11,13 @@ MAPS={
 "clubs":{"midsize":"intermedio","midsize_c":"compacto","midsize_g":"grande","suv":"suv","minivan":"van"},
 "raw":{}}
 fecha,name,raw,mp,note,incl=sys.argv[1:7]
+# El "Economy Sedan" de Loop (Toyota Corolla) es su auto más barato: cuenta como Económico y como Intermedio.
+EXTRA={"hq":{"Economy Sedan":["economico"]}}
 raw=json.loads(raw);M=MAPS[mp];cats={}
 for k,v in raw.items():
-    c=k if mp=="raw" else M.get(k)
-    if c and v is not None and (c not in cats or v<cats[c]): cats[c]=round(float(v),2)
+    cs=[k] if mp=="raw" else [M.get(k)]+EXTRA.get(mp,{}).get(k,[])
+    for c in cs:
+        if c and v is not None and (c not in cats or v<cats[c]): cats[c]=round(float(v),2)
 f=f"d-{fecha}.json";d=json.load(open(f)) if os.path.exists(f) else {}
 d[name]={"cats":cats,"note":note,"incl":json.loads(incl)}
 json.dump(d,open(f,'w'),ensure_ascii=False,indent=1);print(name,cats)

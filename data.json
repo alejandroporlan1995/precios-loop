@@ -2987,9 +2987,10 @@
    "suv": 48.84,
    "suv_grande": 92.58,
    "van": 127.34,
-   "premium": 95.84
+   "premium": 95.84,
+   "economico": 36.5
   },
-  "loopNote": "Tarifa por día de looprentacar.com, sin impuestos ni seguro. Solo el Convertible se puede reservar online; el resto figura 'Contáctenos' para esas fechas.",
+  "loopNote": "Tarifa por día de looprentacar.com, sin impuestos ni seguro. Solo el Convertible se puede reservar online; el resto figura 'Contáctenos' para esas fechas. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
   "loopGoogle": {
    "rating": 5.0,
    "reviews": 1390,
@@ -3827,9 +3828,10 @@
      "suv_grande": 82.29,
      "grande": 42.11,
      "suv": 48.84,
-     "premium": 115.01
+     "premium": 115.01,
+     "economico": 36.5
     },
-    "note": "Tarifa por día de looprentacar.com, sin impuestos ni seguro. Todas las categorías figuran 'Contáctenos' (sin reserva online) para esas fechas.",
+    "note": "Tarifa por día de looprentacar.com, sin impuestos ni seguro. Todas las categorías figuran 'Contáctenos' (sin reserva online) para esas fechas. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "centro": {
@@ -4528,9 +4530,10 @@
      "suv": 48.84,
      "suv_grande": 92.58,
      "van": 127.34,
-     "premium": 95.84
+     "premium": 95.84,
+     "economico": 36.5
     },
-    "note": "Tarifa por día de looprentacar.com, sin impuestos ni seguro. Solo el Convertible se puede reservar online; el resto figura 'Contáctenos' para esas fechas.",
+    "note": "Tarifa por día de looprentacar.com, sin impuestos ni seguro. Solo el Convertible se puede reservar online; el resto figura 'Contáctenos' para esas fechas. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "centro": {
@@ -5096,9 +5099,10 @@
      "suv": 42.11,
      "van": 104.92,
      "suv_grande": 58.94,
-     "premium": 81.37
+     "premium": 81.37,
+     "economico": 25.3
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV, Convertible.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV, Convertible. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -5278,7 +5282,8 @@
       "suv": 42.11,
       "van": 104.92,
       "suv_grande": 58.94,
-      "premium": 81.37
+      "premium": 81.37,
+      "economico": 25.3
      }
     }
    ]
@@ -5745,9 +5750,10 @@
      "suv": 35.09,
      "suv_grande": 58.94,
      "van": 87.43,
-     "premium": 81.37
+     "premium": 81.37,
+     "economico": 21.08
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Convertible.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Convertible. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -5932,7 +5938,8 @@
       "suv": 35.09,
       "suv_grande": 58.94,
       "van": 87.43,
-      "premium": 81.37
+      "premium": 81.37,
+      "economico": 21.08
      }
     }
    ]
@@ -6441,9 +6448,10 @@
      "suv": 35.09,
      "suv_grande": 49.12,
      "van": 87.43,
-     "premium": 67.81
+     "premium": 67.81,
+     "economico": 21.08
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -6616,7 +6624,8 @@
       "suv": 35.09,
       "suv_grande": 49.12,
       "van": 87.43,
-      "premium": 67.81
+      "premium": 67.81,
+      "economico": 21.08
      }
     }
    ]
@@ -7101,9 +7110,10 @@
      "suv": 35.09,
      "van": 87.43,
      "premium": 67.81,
-     "suv_grande": 58.94
+     "suv_grande": 58.94,
+     "economico": 21.08
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -7267,7 +7277,8 @@
       "suv": 35.09,
       "van": 87.43,
       "premium": 67.81,
-      "suv_grande": 58.94
+      "suv_grande": 58.94,
+      "economico": 21.08
      }
     }
    ]
@@ -7790,9 +7801,10 @@
      "suv": 21.08,
      "van": 35.09,
      "premium": 49.12,
-     "suv_grande": 39.77
+     "suv_grande": 39.77,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Figuran 'Contáctenos' (sin reserva online): Large SUV. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -7969,7 +7981,8 @@
       "suv": 21.08,
       "van": 35.09,
       "premium": 49.12,
-      "suv_grande": 39.77
+      "suv_grande": 39.77,
+      "economico": 11.73
      }
     }
    ]
@@ -8482,9 +8495,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -8658,7 +8672,8 @@
       "suv": 21.08,
       "suv_grande": 35.09,
       "van": 35.09,
-      "premium": 49.12
+      "premium": 49.12,
+      "economico": 11.73
      }
     }
    ]
@@ -9148,9 +9163,10 @@
      "suv": 22.77,
      "suv_grande": 37.9,
      "van": 37.9,
-     "premium": 53.05
+     "premium": 53.05,
+     "economico": 12.67
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -9313,7 +9329,8 @@
       "suv": 22.77,
       "suv_grande": 37.9,
       "van": 37.9,
-      "premium": 53.05
+      "premium": 53.05,
+      "economico": 12.67
      }
     }
    ]
@@ -9821,9 +9838,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -9986,7 +10004,8 @@
       "suv": 21.08,
       "suv_grande": 35.09,
       "van": 35.09,
-      "premium": 49.12
+      "premium": 49.12,
+      "economico": 11.73
      }
     }
    ]
@@ -10488,9 +10507,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -10653,7 +10673,8 @@
       "suv": 21.08,
       "suv_grande": 35.09,
       "van": 35.09,
-      "premium": 49.12
+      "premium": 49.12,
+      "economico": 11.73
      }
     }
    ]
@@ -11170,9 +11191,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -11335,7 +11357,8 @@
       "suv": 21.08,
       "suv_grande": 35.09,
       "van": 35.09,
-      "premium": 49.12
+      "premium": 49.12,
+      "economico": 11.73
      }
     }
    ]
@@ -11855,9 +11878,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -12020,7 +12044,8 @@
       "suv": 21.08,
       "suv_grande": 35.09,
       "van": 35.09,
-      "premium": 49.12
+      "premium": 49.12,
+      "economico": 11.73
      }
     }
    ]
@@ -12518,9 +12543,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Mex, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -12681,7 +12707,8 @@
       "suv": 21.08,
       "suv_grande": 35.09,
       "van": 35.09,
-      "premium": 49.12
+      "premium": 49.12,
+      "economico": 11.73
      }
     }
    ]
@@ -13176,9 +13203,10 @@
      "suv": 35.09,
      "suv_grande": 49.12,
      "van": 87.43,
-     "premium": 67.81
+     "premium": 67.81,
+     "economico": 21.08
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -13788,9 +13816,10 @@
      "suv": 35.09,
      "suv_grande": 49.12,
      "van": 87.43,
-     "premium": 67.81
+     "premium": 67.81,
+     "economico": 21.08
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -14386,9 +14415,10 @@
      "suv": 35.08,
      "suv_grande": 49.12,
      "van": 87.44,
-     "premium": 67.81
+     "premium": 67.81,
+     "economico": 21.08
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -14999,9 +15029,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -15600,9 +15631,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -16157,9 +16189,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -16744,9 +16777,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -17331,9 +17365,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -17926,9 +17961,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -18484,9 +18520,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -19018,9 +19055,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK y web de cada rentadora. Se descartaron ofertas de KAYAK de menos de $15 por día (Green Motion, U-Save, Global, Economy): aparecen igual en todas las fechas y no parecen reales.",
@@ -19265,9 +19303,10 @@
      "suv": 21.08,
      "suv_grande": 35.09,
      "van": 35.09,
-     "premium": 49.12
+     "premium": 49.12,
+     "economico": 11.73
     },
-    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online.",
+    "note": "Tarifa por día de looprentacar.com (alquiler de 1 día), sin impuestos ni seguro. Todas las categorías se pueden reservar online. El Economy Sedan (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio.",
     "incl": {}
    },
    "summary": "KAYAK todavía no muestra autos para esta fecha (0 resultados): queda a un año exacto. Sí hay tarifas en las webs de Loop y Stride.",
