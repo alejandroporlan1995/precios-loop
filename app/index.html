@@ -738,7 +738,9 @@ fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0
 setView(view);syncSettings();
 
 /* ---------- App instalable ---------- */
-if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+if("serviceWorker" in navigator){const hadSW=!!navigator.serviceWorker.controller;let rl=false;
+  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(hadSW&&!rl){rl=true;location.reload()}});
+  addEventListener("load",()=>navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{}))}
 let deferredPrompt=null;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),standalone=navigator.standalone||matchMedia("(display-mode: standalone)").matches;
 const showInst=t=>{if(standalone||store.get("instX")==="1")return;if(t)$("instTxt").innerHTML=t;$("inst").classList.add("on")};
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;$("instBtn").hidden=false;showInst()});
