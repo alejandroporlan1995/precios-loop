@@ -176,7 +176,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .acc{background:#fff;border:1px solid var(--line);border-radius:var(--r);margin:0 0 12px;overflow:hidden}
 .acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px;min-height:60px}
 .acc summary::-webkit-details-marker{display:none}
-.acc summary .ic{flex:none;width:38px;height:38px;border-radius:12px;background:var(--teal2);color:var(--teal-d);display:flex;align-items:center;justify-content:center;font-size:18px}
+.acc summary .ic,.instc .ic{flex:none;width:38px;height:38px;border-radius:12px;background:var(--teal2);color:var(--teal-d);display:flex;align-items:center;justify-content:center;font-size:18px}
 .acc summary b{display:block}
 .acc summary span{display:block;font-size:13px;color:var(--mute)}
 .acc summary:after{content:"›";margin-left:auto;font-size:24px;color:var(--mute);transition:transform .2s}
@@ -242,6 +242,12 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .offl{display:none;background:#8a5a00;color:#fff;font-size:13px;text-align:center;padding:6px 10px}
 .offl.on{display:block}
 @media(display-mode:standalone){.inst{display:none!important}}
+.ibtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:46px;border-radius:14px;border:0;background:var(--orange);color:#fff;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.ibtn.sm{width:auto;min-height:40px;padding:0 18px;border-radius:99px;flex:none}
+.ibtn:disabled{background:var(--teal2);color:var(--teal-d);cursor:default}
+.instc .row{display:flex;align-items:center;gap:12px;padding:14px 16px}
+.instc .row>div{flex:1;min-width:0}.instc .row>div>b{display:block}.instc .row span.instP{font-size:13px;color:var(--mute)}
+.instc .ic{flex:none}
 @media(max-width:430px){.hd .tt{display:none}}@media(max-width:380px){.big b{font-size:28px}}
 /* Buscador */
 .hd{position:relative}
@@ -327,7 +333,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 </header>
 
 <main class="wrap">
-  <div class="inst" id="inst"><span id="instTxt">Instalá la app en tu celular para tenerla a mano.</span><button id="instBtn" type="button">Instalar</button><button class="x" id="instX" type="button" aria-label="Cerrar">×</button></div>
+  <div class="inst" id="inst"><span id="instTxt">Instalá la app en tu celular o tu compu para tenerla a mano. Si cerrás este aviso, la podés instalar cuando quieras desde Ajustes o desde Más.</span><button id="instBtn" type="button">Instalar</button><button class="x" id="instX" type="button" aria-label="Cerrar">×</button></div>
 
   <!-- HOY -->
   <section class="screen" id="s-hoy">
@@ -376,6 +382,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
     <p class="sub">Comparaciones y detalles de la búsqueda del día.</p>
     <details class="acc"><summary><span class="ic">★</span><div><b>Opiniones en Google</b><span>Nota, cantidad de reseñas y quejas más comunes</span></div></summary><div class="in"><div class="seg" id="gSort"><button data-v="rating" aria-pressed="true">Mejor nota</button><button data-v="reviews">Más reseñas</button><button data-v="new">Más nuevas</button></div><div class="gl" id="gl"></div></div></details>
     <details class="acc"><summary><span class="ic">↕</span><div><b>Qué cambió desde la búsqueda anterior</b><span id="chgS">Subas y bajas de más del 5%</span></div></summary><div class="in"><div class="chg" id="chg"></div></div></details>
+    <div class="acc instc"><div class="row"><span class="ic">⬇</span><div><b>Instalar la app</b><span class="instP">Queda como un ícono más, en el celular o en la compu.</span></div><button class="ibtn sm" data-inst type="button">Instalar</button></div></div>
     <details class="acc"><summary><span class="ic">i</span><div><b>Cómo se calculan los precios</b><span>De dónde salen y qué incluyen</span></div></summary><div class="in"><p class="note" id="method" style="margin:0"></p></div></details>
   </section>
 </main>
@@ -395,6 +402,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <p class="sub" style="margin:0">Cambian lo que muestran todas las pantallas.</p>
   <div class="opt"><span>Precios de</span><div class="seg" id="oSrc"><button data-v="kayak">KAYAK</button><button data-v="directo">Web de cada rentadora</button></div><p id="oSrcP"></p></div>
   <div class="opt"><span>Mostrar</span><div class="seg" id="oFin"><button data-v="pub">Precio publicado</button><button data-v="fin">Final estimado</button></div><p>"Final estimado" le suma a cada precio los impuestos, el seguro y los peajes que no incluye.</p></div>
+  <div class="opt"><span>App</span><button class="ibtn" data-inst type="button">⬇ Instalar la app en este dispositivo</button><p class="instP">Queda como un ícono más, en el celular o en la compu, y se abre sin buscar el link.</p></div>
   <button class="done" id="dlgOk" type="button">Listo</button>
 </div></div>
 
@@ -745,7 +753,21 @@ let deferredPrompt=null;const ios=/iphone|ipad|ipod/i.test(navigator.userAgent),
 const showInst=t=>{if(standalone||store.get("instX")==="1")return;if(t)$("instTxt").innerHTML=t;$("inst").classList.add("on")};
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredPrompt=e;$("instBtn").hidden=false;showInst()});
 if(ios){$("instBtn").hidden=true;showInst('Para instalarla en tu iPhone: tocá <b>Compartir</b> en Safari y después <b>Agregar a inicio</b>.')}
-$("instBtn").onclick=async()=>{if(!deferredPrompt)return;deferredPrompt.prompt();await deferredPrompt.userChoice;deferredPrompt=null;$("inst").classList.remove("on")};
+$("instBtn").onclick=()=>doInstall();
+const instHelp=()=>ios?'En el iPhone: abrila en Safari, tocá <b>Compartir</b> (el cuadrado con la flecha) y después <b>Agregar a inicio</b>.'
+  :/android/i.test(navigator.userAgent)?'En el celular: tocá el menú <b>⋮</b> de Chrome y elegí <b>Instalar app</b> o <b>Agregar a la pantalla principal</b>.'
+  :'En la compu: en Chrome o Edge tocá el ícono de instalar en la barra de direcciones, o el menú <b>⋮</b> → <b>Transmitir, guardar y compartir</b> → <b>Instalar página como app</b>. En Safari de Mac: menú <b>Archivo</b> → <b>Agregar al Dock</b>.';
+function syncInst(){const done=standalone||store.get("installed")==="1";
+  document.querySelectorAll("[data-inst]").forEach(b=>{b.disabled=standalone;b.textContent=standalone?"✓ Ya la estás usando instalada":b.classList.contains("sm")?"Instalar":"⬇ Instalar la app en este dispositivo"});
+  document.querySelectorAll(".instP").forEach(p=>{if(standalone)p.textContent="Estás usando la app instalada."})}
+async function doInstall(el){
+  if(standalone)return;
+  if(deferredPrompt){deferredPrompt.prompt();const r=await deferredPrompt.userChoice;deferredPrompt=null;$("inst").classList.remove("on");if(r?.outcome==="accepted"){store.set("installed","1")}return}
+  const t=el?.closest(".opt,.instc")?.querySelector(".instP");
+  if(t){t.innerHTML=instHelp();t.style.color="var(--ink)"}else{$("instTxt").innerHTML=instHelp();$("instBtn").hidden=true;$("inst").classList.add("on")}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-inst]");if(b)doInstall(b)});
+addEventListener("appinstalled",()=>{store.set("installed","1");$("inst").classList.remove("on");document.querySelectorAll(".instP").forEach(p=>p.textContent="¡Listo! Ya quedó instalada en este dispositivo.")});
+syncInst();
 $("instX").onclick=()=>{$("inst").classList.remove("on");store.set("instX","1")};
 addEventListener("appinstalled",()=>$("inst").classList.remove("on"));
 let hiddenAt=0;document.addEventListener("visibilitychange",()=>{if(document.hidden)hiddenAt=Date.now();else if(hiddenAt&&Date.now()-hiddenAt>30*60*1000&&navigator.onLine)location.reload()});
