@@ -685,22 +685,32 @@ function renderAg(){
   let h=`<h1>${esc(me?"Loop Rent a Car":n)}</h1><p class="sub">${me?"Tu rentadora":A.type==="Grande"?"Cadena grande":"Rentadora local"}${g?.rating?` · ${esc(gstar(g))} en Google (${esc(g.reviews.toLocaleString("es-AR"))} reseñas)`:""}${g?.address?` · ${esc(g.address)}`:""}</p>`;
   if(A.other){h+=`<div class="card"><p class="note" style="margin:0">No tiene precios relevados: figura solo por su ficha de Google Maps.</p></div>`}
   else{
-  // Usa la búsqueda más nueva con precios; si no hay, la anterior; si tampoco, la otra fuente (KAYAK / su web)
-  const has=x=>x&&CATS.some(([k])=>price(x,k)!=null);
-  const pick=()=>{for(let i=snaps.length-1;i>=0;i--){const x=findAg(snaps[i],n);if(has(x))return [snaps[i],x]}return null};
-  const src0=src;let P=pick(),alt=false;
-  if(!P&&!me){src=src0==="directo"?"kayak":"directo";P=pick();if(P)alt=true;else src=src0}
-  const S=P?P[0]:s,a=P?P[1]:findAg(s,n),old=P&&S!==s,sr=S.search||{};
-  h+=`<h2>Precios de la búsqueda del día</h2><p class="sub" style="margin-top:-6px">Retiro ${esc(fdate(sr.from))} → ${esc(fdate(sr.to))} · buscado el ${esc(fdate(S.date))} · precio por día · ${esc(ctxText())}</p>`;
-  if(old||alt)h+=`<div class="card" style="background:var(--teal2);border-color:transparent;margin-bottom:12px;padding:12px 16px"><p style="margin:0;font-size:14px;line-height:1.45"><b>Último dato disponible.</b> ${old?`En la búsqueda más nueva (${esc(fdate(s.date))}) no tuvo precios${alt?"":useD()?" en su web":" en KAYAK"}, así que se muestran los de la búsqueda del ${esc(fdate(S.date))}.`:""}${alt?` ${useD()?"En KAYAK no aparece; estos precios son de su web.":"En su web no se consiguieron; estos precios son de KAYAK."}`:""} Las fechas de retiro son distintas, así que tomalos como referencia.</p></div>`;
-  const cells=CATS.map(([k,l])=>{const v=a?price(a,k):null;if(v==null)return"";const st=stats(S,k),i=st.L.findIndex(x=>x.name===n)+1,lo=i===1,hi=i===st.n&&st.n>1;
-    const ex=!me&&a?[kp(a,k)!=null?`KAYAK ${usd(kp(a,k))}`:"",dp(a,k)!=null?`su web ${usd(dp(a,k))}`:""].filter(Boolean).join(" · "):"";
-    return `<div class="card ${k===cat?"sel":""}"><small>${l}</small><b class="num ${lo?"lo":hi?"hi":""}">${esc(usd(v))}</b><div class="pp"><i class="${lo?"lo":hi?"hi":""}">${lo?"la más barata":hi?"la más cara":i+"° de "+st.n}</i>${ex&&!useD()&&!fin&&dp(a,k)!=null?`<br>${esc(ex)}`:useD()&&kp(a,k)!=null&&!fin?`<br>KAYAK ${esc(usd(kp(a,k)))}`:""}</div></div>`}).join("");
-  h+=cells?`<div class="agp">${cells}</div>`:`<div class="card"><p class="empty">No tenemos precios de esta rentadora en ninguna búsqueda, ni en KAYAK ni en su web.</p></div>`;
-  let note=me?cfg.loopNote:(a?.direct?.note||findAg(s,n)?.direct?.note);
-  if(note){note=String(note).replace(/^(\(dato anterior[^)]*\)\s*)+/,old||!a?.direct?.cats||!Object.keys(a.direct.cats).length?"":"$&")}
+  // Ficha completa: KAYAK y su web juntos, cada precio del último relevamiento que lo tenga
+  const kI=x=>x?.kayakIncl||{impuestos:true};
+  const rk=(S,k,f,v)=>{const L=agsOf(S).filter(x=>!x.me).map(x=>f(x,k)).filter(y=>y!=null).sort((p,q)=>p-q);return v==null||!L.length?null:{i:L.indexOf(v)+1,n:L.length}};
+  const lastOf=f=>k=>{for(let i=snaps.length-1;i>=0;i--){const x=findAg(snaps[i],n),v=x?f(x,k):null;if(v!=null)return {v,S:snaps[i],x}}return null};
+  const LK=lastOf(kp),LW=lastOf(dp),LL=k=>{const x=loopAg(s);const v=x?.cats?.[k];return v!=null?{v,S:s,x}:null};
+  const rows=CATS.map(([k,l])=>{const K=me?null:LK(k),W=me?LL(k):LW(k);return {k,l,K,W}}).filter(r=>r.K||r.W);
+  const sr=s.search||{};
+  h+=`<h2>Precios</h2><p class="sub" style="margin-top:-6px">Precio por día. Búsqueda más nueva: retiro ${esc(fdate(sr.from))} → ${esc(fdate(sr.to))}, hecha el ${esc(fdate(s.date))}. Si un precio es de una búsqueda anterior, se indica la fecha debajo.</p>`;
+  if(rows.length){
+    const tdv=(R,f,k)=>{if(!R)return `<td class="x">·</td>`;const r=me?null:rk(R.S,k,f,R.v),lo=r&&r.i===1,hi=r&&r.i===r.n&&r.n>1;
+      return `<td class="num ${lo?"b":hi?"w":""}">${esc(usd(R.v))}<small style="display:block;font-size:11px;color:var(--mute);font-weight:600">${r?(lo?"la más barata":hi?"la más cara":r.i+"° de "+r.n):""}${R.S!==s?`${r?" · ":""}del ${esc(fsh(R.S.date))}`:""}</small></td>`};
+    const fin1=r=>{const R=r.W||r.K;if(!R)return null;const inc=me?(cfg.loopIncl||{}):r.W?(r.W.x.direct?.incl||{}):kI(r.K.S);return estP(R.v,inc)};
+    const sK=!me&&rows.some(r=>r.K),sW=rows.some(r=>r.W);
+    h+=`<div class="tw"><table class="tb"><thead><tr><th>Categoría</th>${sK?`<th style="cursor:default">KAYAK</th>`:""}${sW?`<th style="cursor:default">${me?"Tu tarifa":"Su web"}</th>`:""}<th style="cursor:default">Final estimado</th></tr></thead><tbody>${rows.map(r=>`<tr class="${r.k===cat?"me":""}"><td><b>${esc(r.l)}</b></td>${sK?tdv(r.K,kp,r.k):""}${sW?tdv(r.W,me?((x,k)=>x.cats?.[k]??null):dp,r.k):""}<td class="num">${fin1(r)!=null?esc(usd(fin1(r))):"·"}<small style="display:block;font-size:11px;color:var(--mute);font-weight:600">${me?"sobre tu tarifa":r.W?"sobre su web":"sobre KAYAK"}</small></td></tr>`).join("")}</tbody></table></div>`;
+    h+=`<p class="note">${!me&&!sK?"No aparece en KAYAK. ":!me&&!sW?"No se pudo cotizar en su web. ":""}El final estimado suma lo que esa tarifa no incluye: impuestos (7% + $3 por día), seguro ($20 por día) y peajes ($9,99 por día).</p>`;
+  } else h+=`<div class="card"><p class="empty">No tenemos precios de esta rentadora en ninguna búsqueda, ni en KAYAK ni en su web.</p></div>`;
+  // incluye
+  const lw=rows.find(r=>r.W&&!me)?.W;const inc=lw?.x?.direct?.incl;
+  if(inc&&Object.keys(inc).length)h+=`<p class="sub" style="margin:10px 0 0">Su web incluye: ${["impuestos","seguro","peajes"].map(t=>`${inc[t]?"✓":"✗"} ${t}`).join(" · ")}</p>`;
+  let note=me?cfg.loopNote:(lw?.x?.direct?.note||findAg(s,n)?.direct?.note);
+  if(note)note=String(note).replace(/^(\(dato anterior[^)]*\)\s*)+/,"");
   if(note)h+=`<details class="sum" style="margin:12px 0 0"><summary>Ver comentario de su web</summary><p>${esc(note)}</p></details>`;
-  src=src0;
+  // historial de búsquedas del día
+  const hs=snaps.map(S=>({S,x:me?loopAg(S):findAg(S,n)})).filter(o=>o.x&&CATS.some(([k])=>(me?o.x.cats?.[k]:kp(o.x,k)??dp(o.x,k))!=null)).reverse();
+  if(hs.length>1||(hs.length===1&&hs[0].S!==s)){const ks=CATS.filter(([k])=>hs.some(o=>(me?o.x.cats?.[k]:kp(o.x,k)??dp(o.x,k))!=null));
+    h+=`<details class="sum" style="margin:12px 0 0"><summary>Ver todas las búsquedas del día (${hs.length})</summary><div class="tw" style="margin-top:10px"><table class="tb"><thead><tr><th>Búsqueda</th>${ks.map(([k,l])=>`<th style="cursor:default">${l}</th>`).join("")}</tr></thead><tbody>${hs.map(o=>`<tr><td><b>${esc(fsh(o.S.date))}</b><small style="display:block;font-size:11px;color:var(--mute)">retiro ${esc(fsh(o.S.search.from))}</small></td>${ks.map(([k])=>{const a1=me?null:kp(o.x,k),b1=me?o.x.cats?.[k]:dp(o.x,k);if(a1==null&&b1==null)return `<td class="x">·</td>`;return `<td class="num" style="font-size:13px">${a1!=null?`K ${esc(usd(a1))}`:""}${a1!=null&&b1!=null?"<br>":""}${b1!=null?`${me?"":"W "}${esc(usd(b1))}`:""}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>${me?"":`<p class="note">K = KAYAK · W = su web</p>`}</details>`}
   }
   // Google
   h+=`<h2 id="agRev">Opiniones en Google</h2><div class="card">`;
@@ -711,11 +721,12 @@ function renderAg(){
   if(A.other){$("shB").innerHTML=h;return}
   // calendario
   const today=iso(new Date()),es=cal.filter(e=>e.kind==="cal"&&e.search.from>=today);
-  const cs=CATS.filter(([k])=>es.some(e=>{const x=findAg(e,n);return x&&price(x,k)!=null}));
+  const cpv=(x,k)=>{if(!x)return null;const v=price(x,k);if(v!=null)return {v,o:0};if(x.me)return null;const w=useD()?kp(x,k):dp(x,k);return w!=null?{v:w,o:1}:null};
+  const cs=CATS.filter(([k])=>es.some(e=>cpv(findAg(e,n),k)));
   if(cs.length){const ks=cs.map(c=>c[0]),cs2=cs.filter(([k])=>k===cat).concat(cs.filter(([k])=>k!==cat));
-    h+=`<h2>Calendario</h2><p class="sub" style="margin-top:-6px">Precio por día en cada fecha buscada (las quincenas son alquileres de 1 día con retiro a las 10:00) · abajo, su puesto entre todas. Tocá una fecha para ver el detalle.</p><div class="tw"><table class="tb"><thead><tr><th>Retiro</th>${cs2.map(([k,l])=>`<th class="${k===cat?"sel":""}" style="cursor:default">${l}</th>`).join("")}</tr></thead><tbody>${es.map(e=>{const x=findAg(e,n);if(!x||!ks.some(k=>price(x,k)!=null))return"";const ci=cal.indexOf(e);
-      return `<tr class="agl" data-ci="${ci}"><td><b>${esc(fshort(e.search.from))} ${String(pd(e.search.from).getFullYear()).slice(2)}</b></td>${cs2.map(([k])=>{const v=price(x,k);if(v==null)return `<td class="x">·</td>`;const st=stats(e,k),i=st.L.findIndex(y=>y.name===n)+1;return `<td class="num ${i===1?"b":i===st.n&&st.n>1?"w":""}">${esc(usd(v))}<small style="display:block;font-size:11px;color:var(--mute);font-weight:600">${i===1?"la más barata":i+"° de "+st.n}</small></td>`}).join("")}</tr>`}).join("")}</tbody></table></div>`}
-  else h+=`<h2>Calendario</h2><div class="card"><p class="empty">No tiene precios en las quincenas buscadas${useD()?" en su web":""}.</p></div>`;
+    h+=`<h2>Calendario</h2><p class="sub" style="margin-top:-6px">Precio por día en cada fecha buscada (las quincenas son alquileres de 1 día con retiro a las 10:00) · abajo, su puesto entre todas según ${useD()?"la web de cada una":"KAYAK"}; si solo hay precio en ${useD()?"KAYAK":"su web"}, se aclara. Tocá una fecha para ver el detalle.</p><div class="tw"><table class="tb"><thead><tr><th>Retiro</th>${cs2.map(([k,l])=>`<th class="${k===cat?"sel":""}" style="cursor:default">${l}</th>`).join("")}</tr></thead><tbody>${es.map(e=>{const x=findAg(e,n);if(!x||!ks.some(k=>cpv(x,k)))return"";const ci=cal.indexOf(e);
+      return `<tr class="agl" data-ci="${ci}"><td><b>${esc(fshort(e.search.from))} ${String(pd(e.search.from).getFullYear()).slice(2)}</b></td>${cs2.map(([k])=>{const c=cpv(x,k);if(!c)return `<td class="x">·</td>`;if(c.o)return `<td class="num">${esc(usd(c.v))}<small style="display:block;font-size:11px;color:var(--mute);font-weight:600">${useD()?"en KAYAK":"en su web"}</small></td>`;const st=stats(e,k),i=st.L.findIndex(y=>y.name===n)+1;return `<td class="num ${i===1?"b":i===st.n&&st.n>1?"w":""}">${esc(usd(c.v))}<small style="display:block;font-size:11px;color:var(--mute);font-weight:600">${i===1?"la más barata":i+"° de "+st.n}</small></td>`}).join("")}</tr>`}).join("")}</tbody></table></div>`}
+  else h+=`<h2>Calendario</h2><div class="card"><p class="empty">No tiene precios en las quincenas buscadas, ni en KAYAK ni en su web.</p></div>`;
   $("shB").innerHTML=h;
   $("shB").querySelectorAll("tr[data-ci]").forEach(tr=>tr.onclick=()=>{agN=null;detI=+tr.dataset.ci;renderDet();$("sheet").scrollTop=0});
 }
