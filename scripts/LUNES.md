@@ -64,11 +64,26 @@ respuestas. Escribir siempre en español rioplatense.
   nuevas que cambian el resumen, agregar `"items": [...]` con 3-4 frases propias (nunca copiar reseñas textuales).
 - Guardar: `python3 scripts/add_google.py HOY /home/claude/semana/google.json`.
 
+## 3b. Promociones publicitadas (app/promos.json)
+
+- Fuente: Biblioteca de anuncios de Meta (pública, no hace falta iniciar sesión; no tocar nada de la cuenta).
+- `python3 scripts/promos_batch.py TABID 0 8` genera el batch de las primeras 8 páginas (después `8 8`, `16 8`, …).
+  Cada resultado trae "N resultados · act M" y hasta 7 textos de anuncios distintos.
+- Actualizar en `app/promos.json → ag[Nombre]`: `n` (los "~N resultados"; si no hay, los activos contados),
+  `items` = 2 a 5 frases **propias** que resuman cada promoción distinta, con `since` (fecha "en circulación desde",
+  formato AAAA-MM-DD), y `tags` = 2 a 5 etiquetas cortas. Si dice "SIN": `n: 0, items: [], tags: []`.
+  Nunca copiar textual el anuncio; precios, % y códigos sí se pueden poner.
+- Las de `"nf": 1` no tienen página identificada: una vez por mes probar buscarlas en el buscador de la biblioteca
+  (foco en el campo "Buscar por palabra clave o anunciante" con JS, escribir el nombre, esperar 4 s, leer
+  `[role=option]`; el id de la página es el primer número de 6 a 20 dígitos del outerHTML de la opción).
+- Revisar `ins` (lo que más se repite) si cambió algo importante, y poner `updated` = HOY.
+- Las cadenas grandes llevan `"country": "US"` para ver solo lo que pautan en EE.UU.
+
 ## 4. Cerrar
 
 1. `python3 scripts/alertas.py fin HOY "Actualizado: búsqueda del día, N quincenas y Google de M rentadoras. X alertas."`
-2. Verificar que `data.json`, `app/reviews.json` y `app/alerts.json` sean JSON válidos.
-3. `git add data.json app/reviews.json app/alerts.json scripts/sitios.json && git commit -m "Actualización semanal HOY" && git push`.
+2. Verificar que `data.json`, `app/reviews.json`, `app/promos.json` y `app/alerts.json` sean JSON válidos.
+3. `git add data.json app/reviews.json app/promos.json app/alerts.json scripts/sitios.json && git commit -m "Actualización semanal HOY" && git push`.
 4. Mensaje final corto para el dueño: qué se actualizó, lo más llamativo de los precios (más barato y más caro por
    categoría, dónde quedó Loop) y la lista de alertas pendientes. Si hay alertas, aclarar que quedan en la app,
    en **Ajustes → Alertas**, y que cuando esté presente le pida a Claude "reintentá las búsquedas con alertas".

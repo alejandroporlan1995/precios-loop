@@ -199,7 +199,8 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .vsr details{margin-top:8px}.vsr details summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--teal-d);min-height:32px;display:flex;align-items:center}
 .vsr details p{margin:4px 0 0}
 #s-cmp .seg{display:flex;overflow-x:auto;max-width:100%}#s-cmp .seg button{flex:1;white-space:nowrap}
-.tabbar button{font-size:11px}
+.tabbar button{font-size:11px;min-width:0}
+@media(max-width:600px){.tabbar{padding-left:4px;padding-right:4px}.tabbar .wrap{gap:0}.tabbar button{flex:1 1 auto;min-width:auto;font-size:10px;letter-spacing:-.2px;white-space:nowrap;padding:0 1px}.tabbar button[aria-selected=true] svg{padding:2px 8px;width:38px}}
 .vsr{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .vsr.me{background:var(--teal2);border-color:transparent}
 .vsr .t{display:flex;justify-content:space-between;gap:8px;font-weight:700}
@@ -299,7 +300,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .lst li:before{content:"✓";position:absolute;left:0;top:10px;width:20px;height:20px;border-radius:50%;background:var(--teal2);color:var(--teal-d);font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
 .lst.q li:before{content:"?";background:#fff3e8;color:var(--orange)}
 .lst li b{display:block}
-@media(min-width:900px){.tabbar .tl{display:none}.tabbar .tL{display:inline}.strat{grid-template-columns:repeat(3,1fr)}.rgrid.two{grid-template-columns:1fr 1fr}.tabbar .wrap{max-width:900px}}
+@media(min-width:900px){.tabbar .tl{display:none}.tabbar .tL{display:inline}.strat{grid-template-columns:repeat(3,1fr)}.rgrid.two{grid-template-columns:1fr 1fr}.tabbar .wrap{max-width:1180px}.tabbar button{flex:1 1 auto;min-width:auto;white-space:nowrap}}
 .qb{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;flex:none;color:var(--ink)}
 .qb svg,.sbox svg{width:20px;height:20px}
 .ctx{margin-left:0}.sp{flex:1}
@@ -322,6 +323,27 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .agp .pp i{font-style:normal;font-weight:700}
 .agp .lo{color:var(--green)}.agp .hi{color:var(--red)}
 .agp .card.sel{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal) inset}
+.prs{display:grid;gap:12px}
+.prc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
+.prc.me{background:var(--teal2);border-color:transparent}
+.prc .h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.prc .h b{font-size:17px}.prc .h .agl{cursor:pointer}
+.prc .h span{font-size:13px;color:var(--mute);font-weight:600;white-space:nowrap}
+.prc .tg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.prc .tg i{font-style:normal;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--orange2);color:var(--orange)}
+.prc.me .tg i{background:#fff}
+.prc ul{margin:6px 0 0;padding:0;list-style:none}
+.prc li{padding:8px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
+.prc li small{display:block;font-size:12px;color:var(--mute);font-weight:600;margin-top:2px}
+.prc .ft{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-top:8px;font-size:13px}
+.prc .ft a{color:var(--teal-d);font-weight:600}
+.prc .ft p{margin:0;color:var(--mute)}
+.pri{display:grid;gap:10px;margin:0 0 18px}
+.pri div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 16px}
+.pri b{display:block;font-size:15px;margin-bottom:2px}.pri p{margin:0;font-size:15px;line-height:1.5}
+.prn{font-size:14px;color:var(--mute);line-height:1.6;margin:6px 0 0}
+.prn button{border:0;background:none;padding:0;font:inherit;color:var(--teal-d);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+@media(min-width:900px){.prs{grid-template-columns:repeat(auto-fill,minmax(420px,1fr));align-items:start}.pri{grid-template-columns:repeat(auto-fill,minmax(360px,1fr))}}
 .cpl{margin:0;padding:0;list-style:none}
 .cpl li{position:relative;padding:10px 0 10px 26px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.45}
 .cpl li:last-child{border-bottom:0}
@@ -357,7 +379,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   #s-cmp .seg{display:inline-flex}
   #quin{grid-template-columns:1fr 1fr;align-items:start}
   .acc{max-width:none}
-  .tabbar .wrap{max-width:760px}
+  .tabbar .wrap{max-width:1180px}
   .tabbar button{font-size:13px;flex-direction:row;gap:8px;min-height:50px}
   .sheet .wrap.body{max-width:1800px}
   .agp{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}.agp b{font-size:28px}
@@ -432,6 +454,13 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
     <div id="recBox"></div>
   </section>
 
+  <!-- PROMOCIONES -->
+  <section class="screen" id="s-promo" hidden>
+    <h1>Promociones publicitadas de la competencia</h1>
+    <p class="sub" id="prSub">Anuncios activos en Facebook e Instagram.</p>
+    <div id="prBox"></div>
+  </section>
+
   <!-- MÁS -->
   <section class="screen" id="s-mas" hidden>
     <h1>Más información</h1>
@@ -450,6 +479,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <button data-v="cmp" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4M3 8h13M17 20l4-4-4-4M21 16H8"/></svg>Comparar</button>
   <button data-v="cal" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendario</button>
   <button data-v="rec" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span class="tl">Consejos</span><span class="tL">Recomendaciones</span></button>
+  <button data-v="promo" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span class="tl">Promos</span><span class="tL">Promociones</span></button>
   <button data-v="mas" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>Más</button>
 </div></nav>
 
@@ -481,7 +511,7 @@ const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s
 let D=null,snaps=[],cfg={loopPrices:{}},cal=[];
 let cat=store.get("cat")||"intermedio",loc="aeropuerto",src=store.get("src")||"kayak",fin=store.get("fin")==="1";
 let vSort="fin",cmpI=-1,view=(location.hash||"").replace("#","")||"hoy",rFilter="all",rAll=false,gSort="rating",calMonth=null;
-if(!["hoy","rank","cmp","cal","rec","mas"].includes(view))view="hoy";
+if(!["hoy","rank","cmp","cal","rec","promo","mas"].includes(view))view="hoy";
 
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
 const useD=()=>src==="directo"&&loc==="aeropuerto";
@@ -715,6 +745,38 @@ function renderAlerts(){
   let bd=$("ctxBtn").querySelector(".abadge");if(P.length){if(!bd){bd=document.createElement("span");bd.className="abadge";$("ctxBtn").appendChild(bd)}bd.textContent=P.length;$("ctxBtn").setAttribute("aria-label","Ajustes · "+P.length+" alertas")}else if(bd)bd.remove();
   $("alAcc").querySelector(".ic").style.cssText=P.length?"background:var(--red2);color:var(--red)":"";
 }
+/* ---------- Promociones publicitadas ---------- */
+let PRO=null,prF="act";
+const proKey=n=>n===LOOPN?"Loop Rent a Car":n;
+const proOf=n=>PRO?.ag?.[proKey(n)]||null;
+const libUrl=P=>P?.id?`https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=${P.country||"ALL"}&media_type=all&search_type=page&view_all_page_id=${encodeURIComponent(P.id)}`:"";
+const nAds=n=>n>=100?`más de ${Math.floor(n/10)*10}`:String(n);
+function proCard(n,P,me,link){
+  const it=[...(P.items||[])].sort((a,b)=>String(b.since).localeCompare(String(a.since)));
+  return `<div class="prc ${me?"me":""}"><div class="h"><b class="${link?"agl":""}" ${link?`data-ag="${esc(n)}"`:""}>${esc(me?"Loop Rent a Car (vos)":n)}</b><span>${esc(nAds(P.n))} anuncio${P.n===1?"":"s"} activo${P.n===1?"":"s"}</span></div>`+
+    (P.tags?.length?`<div class="tg">${P.tags.map(t=>`<i>${esc(t)}</i>`).join("")}</div>`:"")+
+    (it.length?`<ul>${it.map(x=>`<li>${esc(x.t)}${x.since?`<small>Circulando desde el ${esc(fdate(x.since))}${String(x.since).slice(0,4)!==String(new Date().getFullYear())?" de "+String(x.since).slice(0,4):""}</small>`:""}</li>`).join("")}</ul>`:"")+
+    `<div class="ft">${P.note?`<p>${esc(P.note)}</p>`:""}${libUrl(P)?`<a href="${esc(libUrl(P))}" target="_blank" rel="noopener">Ver los anuncios ›</a>`:""}</div></div>`}
+function renderPromo(){
+  if(!PRO){$("prBox").innerHTML=`<p class="empty">Cargando…</p>`;return}
+  $("prSub").textContent=`Lo que cada rentadora está pautando hoy en Facebook e Instagram, según la Biblioteca de anuncios de Meta. Revisado el ${fdate(PRO.updated)}. Los textos son resúmenes nuestros, no copias de los anuncios.`;
+  const E=Object.entries(PRO.ag||{}),me=E.find(([k])=>k==="Loop Rent a Car"),act=E.filter(([k,v])=>k!=="Loop Rent a Car"&&v.n>0).sort((a,b)=>b[1].n-a[1].n),
+    none=E.filter(([k,v])=>!v.nf&&!(v.n>0)).map(([k])=>k).sort(),nf=E.filter(([,v])=>v.nf).map(([k])=>k).sort();
+  let h=`<div class="seg" id="prSeg" style="margin:0 0 14px"><button data-v="act" aria-pressed="${prF==="act"}">Quiénes pautan (${act.length})</button><button data-v="ins" aria-pressed="${prF==="ins"}">Qué se repite</button></div>`;
+  if(prF==="ins")h+=`<div class="pri">${(PRO.ins||[]).map(x=>`<div><b>${esc(x.t)}</b><p>${esc(x.x)}</p></div>`).join("")}</div>`;
+  else{
+    const ty=k=>allAgs().find(a=>a.name===k)?.type,loc1=act.filter(([k])=>ty(k)!=="Grande"),big=act.filter(([k])=>ty(k)==="Grande");
+    h+=`<div class="prs">${me&&me[1].n?proCard(LOOPN,me[1],true,true):""}</div>`;
+    if(loc1.length)h+=`<h2>Rentadoras locales (${loc1.length})</h2><div class="prs">${loc1.map(([k,v])=>proCard(k,v,false,true)).join("")}</div>`;
+    if(big.length)h+=`<h2>Cadenas grandes (${big.length})</h2><div class="prs">${big.map(([k,v])=>proCard(k,v,false,true)).join("")}</div>`;
+    const lk=L=>L.map(k=>`<button type="button" data-ag="${esc(k)}">${esc(k)}</button>`).join(", ");
+    if(none.length)h+=`<h2>Sin anuncios activos (${none.length})</h2><p class="prn">${lk(none)}.</p>`;
+    if(nf.length)h+=`<h2>Sin página de anunciante identificada (${nf.length})</h2><p class="prn">No encontramos en la biblioteca una página que sea claramente de su sucursal de Miami: ${lk(nf)}.</p>`;
+  }
+  $("prBox").innerHTML=h;
+}
+$("prBox").addEventListener("click",e=>{const s=e.target.closest("#prSeg button");if(s){prF=s.dataset.v;renderPromo();return}const ag=e.target.closest("[data-ag]");if(ag)openAg(ag.dataset.ag)});
+
 /* ---------- Recomendaciones ---------- */
 let RECO=null,recI=-1;
 const qtl=(A,q)=>{if(!A.length)return null;const a=[...A].sort((x,y)=>x-y),i=(a.length-1)*q,lo=Math.floor(i),hi=Math.ceil(i);return a[lo]+(a[hi]-a[lo])*(i-lo)};
@@ -762,7 +824,7 @@ function renderRec(){
   $("recBox").innerHTML=h;
   $("recDates").onclick=ev=>{const b=ev.target.closest("[data-i]");if(!b)return;recI=+b.dataset.i;renderRec()};
 }
-function renderAll(){if(!snaps.length)return;renderAlerts();renderRec();syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(agN!=null)renderAg();else if(detI!=null)renderDet()}
+function renderAll(){if(!snaps.length)return;renderAlerts();renderRec();renderPromo();syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(agN!=null)renderAg();else if(detI!=null)renderDet()}
 
 /* ---------- Buscador y ficha de rentadora ---------- */
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
@@ -845,6 +907,10 @@ function renderAg(){
   if(C?.items?.length)h+=`<p class="sub" style="margin:4px 0 4px;font-weight:600;color:var(--ink)">Lo que más se repite en las reseñas negativas</p><ul class="cpl">${C.items.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${C.note||REV.note?`<p class="note">${esc(C.note||REV.note)}</p>`:""}`;
   else h+=`<p class="note" style="margin:0">${C?.note?esc(C.note):g?.rating?"Todavía no se resumieron sus reseñas negativas.":"No tiene ficha propia en Google Maps para Miami o no se pudo identificar cuál es."}</p>`;
   h+=`</div>`;
+  // promociones publicitadas
+  if(PRO){const P=proOf(me?LOOPN:n);h+=`<h2>Promociones publicitadas</h2>`;
+    if(P&&P.n>0)h+=proCard(me?LOOPN:n,P,me,false)+`<p class="note">Anuncios activos en Facebook e Instagram, revisado el ${esc(fdate(PRO.updated))}. Resúmenes nuestros.</p>`;
+    else h+=`<div class="card"><p class="note" style="margin:0">${P&&!P.nf?`No tiene anuncios activos en Facebook ni Instagram (revisado el ${esc(fdate(PRO.updated))}).${P.note?" "+esc(P.note):""}${libUrl(P)?` <a href="${esc(libUrl(P))}" target="_blank" rel="noopener" style="color:var(--teal-d);font-weight:600">Ver su página en la biblioteca ›</a>`:""}`:`No encontramos una página de anunciante suya en la Biblioteca de anuncios de Meta (revisado el ${esc(fdate(PRO.updated))}).`}</p></div>`}
   if(A.other){$("shB").innerHTML=h;return}
   // calendario
   const today=iso(new Date()),es=cal.filter(e=>e.kind==="cal"&&e.search.from>=today);
@@ -860,6 +926,7 @@ function renderAg(){
 
 fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   fetch("recos.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){RECO=j;if(snaps.length)renderRec()}}).catch(()=>{});
+  fetch("promos.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){PRO=j;if(snaps.length){renderPromo();if(agN!=null)renderAg()}}}).catch(()=>{});
   fetch("alerts.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){ALR=j;renderAlerts()}}).catch(()=>{});
   fetch("reviews.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():{}).then(j=>{REV=j||{};applyRev();renderAll()}).catch(()=>{});
   D=d;snaps=(d.snaps||[]).filter(x=>x&&x.date).sort((a,b)=>a.date.localeCompare(b.date));cfg={loopPrices:{},...(d.cfg||{})};applyRev();buildCal();setView(view);renderAll();
