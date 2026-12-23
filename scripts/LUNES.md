@@ -77,3 +77,10 @@ respuestas. Escribir siempre en español rioplatense.
 
 Cuando el dueño pida reintentar: `alertas.py pendientes`, rehacer solo esas búsquedas; si aparece un captcha,
 **pedirle que lo resuelva** y seguir; guardar con los mismos scripts, `alertas.py resolver ID`, commit y push.
+
+## Recomendaciones (app/recos.json)
+
+Los precios sugeridos se calculan solos en la app con cada actualización. El contenido fijo (temporadas, eventos,
+mercados, análisis de reseñas de Loop) está en `app/recos.json`: el primer lunes de cada mes, revisar si hay eventos
+nuevos o con fechas cambiadas para los próximos 6 meses y actualizar `months[].ev`; cuando cambie el año, renovar
+todas las fechas.
