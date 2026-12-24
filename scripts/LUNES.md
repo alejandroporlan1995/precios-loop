@@ -99,3 +99,4 @@ Los precios sugeridos se calculan solos en la app con cada actualización. El co
 mercados, análisis de reseñas de Loop) está en `app/recos.json`: el primer lunes de cada mes, revisar si hay eventos
 nuevos o con fechas cambiadas para los próximos 6 meses y actualizar `months[].ev`; cuando cambie el año, renovar
 todas las fechas.
+- Las **tarifas sugeridas** se recalculan solas en la app con el calendario (no hay que tocar nada). Una vez por año, o si cambia una fecha, actualizar `picos` en `app/recos.json` (eventos, fechas y % de suba).

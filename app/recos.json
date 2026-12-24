@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "months": [
   {
    "m": 1,
@@ -221,5 +221,56 @@
    "t": "Otros aeropuertos",
    "d": "Loop también trabaja en Fort Lauderdale (FLL) y Orlando (MCO). Se puede sumar la competencia de esos aeropuertos y los alquileres de ida Miami ↔ Orlando."
   }
- ]
+ ],
+ "picos": [
+  {
+   "t": "Vuelta de las fiestas",
+   "d": "1 al 10 de enero",
+   "m": 1,
+   "pct": 15
+  },
+  {
+   "t": "Boat Show + Carnaval de Brasil",
+   "d": "6 al 14 de febrero",
+   "m": 2,
+   "pct": 10
+  },
+  {
+   "t": "Semana Santa + Ultra + Miami Open",
+   "d": "20 al 28 de marzo",
+   "m": 3,
+   "pct": 25
+  },
+  {
+   "t": "Fórmula 1 Miami",
+   "d": "29 de abril al 3 de mayo",
+   "m": 4,
+   "pct": 20
+  },
+  {
+   "t": "Vacaciones de invierno (Argentina y Brasil) + 4 de julio",
+   "d": "10 al 31 de julio",
+   "m": 7,
+   "pct": 10
+  },
+  {
+   "t": "Thanksgiving y Black Friday",
+   "d": "24 al 28 de noviembre",
+   "m": 11,
+   "pct": 15
+  },
+  {
+   "t": "Art Basel y Miami Art Week",
+   "d": "primera semana de diciembre",
+   "m": 12,
+   "pct": 20
+  },
+  {
+   "t": "Navidad y Año Nuevo",
+   "d": "20 al 31 de diciembre",
+   "m": 12,
+   "pct": 30
+  }
+ ],
+ "tarNote": "Método: para cada mes junto todas las búsquedas del calendario (KAYAK y webs), me quedo con las rentadoras de buena reputación (★ 4,0 o más y al menos 100 reseñas) cuando hay suficientes, descarto ofertas de menos de $20 que no parecen reales y suavizo los saltos con el patrón de temporada de Miami. Según la demanda del mes, la tarifa sugerida se ubica más cerca del lado barato (meses flojos, para llenar) o del lado caro (temporada alta, para ganar más por auto). Con tu ★ 5,0 podés estar en el medio o arriba sin perder clientes. Además, una categoría más grande nunca queda sugerida por debajo de una más chica."
 }
