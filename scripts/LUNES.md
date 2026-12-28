@@ -4,6 +4,12 @@ Instrucciones para la tarea programada que renueva **toda** la información de l
 (https://alejandroporlan1995.github.io/precios-loop/app/). Se hace sin el dueño presente: nunca hay que esperar
 respuestas. Escribir siempre en español rioplatense.
 
+## Qué significa "renová todo"
+
+Cuando el dueño pide renovar todo es **todo menos las promociones publicitadas** (esas las pide aparte): búsqueda del día,
+calendario completo (quincenas + fechas clave) con KAYAK y las webs de Loop, Stride, Street, Clubs y Senda (Senda solo en
+fechas de 3 días o más), y Google de todas las rentadoras.
+
 ## Reglas que no se rompen
 
 - Nunca reservar, pagar, crear cuentas ni cargar datos personales: solo cotizar hasta la pantalla de precios.

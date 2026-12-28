@@ -5373,7 +5373,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -5584,6 +5584,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -5614,6 +5627,21 @@
       "intermedio": 45.0,
       "grande": 49.0,
       "suv": 54.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -5676,6 +5704,29 @@
       "suv": 61.0,
       "premium": 64.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -5698,8 +5749,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 19.69,
@@ -5808,7 +5875,7 @@
     "days": 3,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3.",
    "agencies": [
     {
@@ -5905,6 +5972,18 @@
      "cats": {
       "grande": 18.0,
       "suv": 18.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -6011,6 +6090,19 @@
       "intermedio": 21.0,
       "grande": 25.0,
       "suv": 28.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -6024,6 +6116,21 @@
       "intermedio": 23.0,
       "grande": 27.0,
       "suv": 30.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 36.67,
+       "compacto": 36.67,
+       "intermedio": 36.67,
+       "grande": 45.33,
+       "suv": 49.0,
+       "suv_grande": 54.67
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -6044,6 +6151,32 @@
      "google": null,
      "cats": {
       "intermedio": 31.33
+     }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.18,
+       "economico": 23.5,
+       "van": 32.85,
+       "suv": 28.18,
+       "premium": 98.27,
+       "suv_grande": 51.54
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     }
    ],
@@ -6067,8 +6200,26 @@
     "van": "NU Car",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 26.64,
+    "suv_grande": 51.54,
+    "van": 32.85,
+    "premium": 98.27
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Senda",
+    "van": "Senda",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 16.41,
@@ -6092,7 +6243,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -6270,6 +6421,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -6317,6 +6481,21 @@
       "intermedio": 45.0,
       "grande": 49.0,
       "suv": 54.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -6395,6 +6574,29 @@
       "suv_grande": 64.0,
       "premium": 61.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -6417,8 +6619,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 16.41,
@@ -6527,7 +6745,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -6719,6 +6937,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -6732,6 +6963,21 @@
       "intermedio": 45.0,
       "grande": 49.0,
       "suv": 54.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -6846,6 +7092,29 @@
      "cats": {
       "suv": 62.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -6868,8 +7137,24 @@
     "van": "Fox",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 16.41,
@@ -6978,7 +7263,7 @@
     "days": 3,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3.",
    "agencies": [
     {
@@ -7180,6 +7465,19 @@
       "intermedio": 21.0,
       "grande": 25.0,
       "suv": 28.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -7206,6 +7504,21 @@
       "intermedio": 23.0,
       "grande": 27.0,
       "suv": 30.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 36.67,
+       "compacto": 36.67,
+       "intermedio": 36.67,
+       "grande": 45.33,
+       "suv": 49.0,
+       "suv_grande": 54.67
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -7262,6 +7575,18 @@
      "cats": {
       "economico": 34.0,
       "intermedio": 34.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -7291,6 +7616,32 @@
       "grande": 48.67,
       "suv": 48.0
      }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.18,
+       "economico": 23.5,
+       "van": 32.85,
+       "suv": 28.18,
+       "premium": 98.27,
+       "suv_grande": 51.54
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -7313,8 +7664,26 @@
     "van": "Economy Rent a Car",
     "premium": "Drivemore by Easirent"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 26.64,
+    "suv_grande": 51.54,
+    "van": 32.85,
+    "premium": 98.27
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Senda",
+    "van": "Senda",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 16.41,
@@ -7338,7 +7707,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -7492,6 +7861,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -7506,6 +7888,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -7637,6 +8034,29 @@
      "cats": {
       "suv_grande": 108.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -7659,8 +8079,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 16.41,
@@ -7769,7 +8205,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -7938,6 +8374,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -7952,6 +8401,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -8104,6 +8568,29 @@
      "cats": {
       "suv": 80.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -8126,8 +8613,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -8236,7 +8739,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -8391,6 +8894,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -8418,6 +8934,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -8578,6 +9109,29 @@
      "cats": {
       "van": 97.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -8600,8 +9154,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -8710,7 +9280,7 @@
     "days": 3,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3.",
    "agencies": [
     {
@@ -8897,6 +9467,19 @@
       "intermedio": 21.0,
       "grande": 25.0,
       "suv": 28.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -8925,6 +9508,21 @@
       "grande": 27.0,
       "suv": 30.0,
       "suv_grande": 56.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 36.67,
+       "compacto": 36.67,
+       "intermedio": 36.67,
+       "grande": 45.33,
+       "suv": 49.0,
+       "suv_grande": 54.67
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -8952,6 +9550,18 @@
      "cats": {
       "economico": 34.0,
       "intermedio": 34.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -8997,6 +9607,32 @@
      "cats": {
       "van": 55.67
      }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.18,
+       "economico": 23.5,
+       "van": 32.85,
+       "suv": 28.18,
+       "premium": 98.27,
+       "suv_grande": 51.54
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -9019,8 +9655,26 @@
     "van": "Zoom Rent A Car",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 26.64,
+    "suv_grande": 51.54,
+    "van": 32.85,
+    "premium": 98.27
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Senda",
+    "van": "Senda",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 14.08,
@@ -9044,7 +9698,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -9209,6 +9863,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -9223,6 +9890,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -9358,6 +10040,29 @@
      "cats": {
       "premium": 73.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -9380,8 +10085,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 12.67,
@@ -9490,7 +10211,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -9644,6 +10365,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -9676,6 +10410,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -9817,6 +10566,29 @@
      "cats": {
       "van": 73.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -9839,8 +10611,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -9949,7 +10737,7 @@
     "days": 3,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3.",
    "agencies": [
     {
@@ -10110,6 +10898,19 @@
       "intermedio": 21.0,
       "grande": 25.0,
       "suv": 28.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -10137,6 +10938,21 @@
       "intermedio": 23.0,
       "grande": 27.0,
       "suv": 30.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 36.67,
+       "compacto": 36.67,
+       "intermedio": 36.67,
+       "grande": 45.33,
+       "suv": 49.0,
+       "suv_grande": 54.67
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -10177,6 +10993,18 @@
      "cats": {
       "economico": 34.0,
       "intermedio": 34.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -10244,6 +11072,32 @@
       "grande": 50.67,
       "suv": 51.67
      }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.18,
+       "economico": 23.5,
+       "van": 32.85,
+       "suv": 28.18,
+       "premium": 98.27,
+       "suv_grande": 51.54
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -10266,8 +11120,26 @@
     "van": "Zoom Rent A Car",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 26.64,
+    "suv_grande": 51.54,
+    "van": 32.85,
+    "premium": 98.27
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Senda",
+    "van": "Senda",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 14.08,
@@ -10291,7 +11163,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -10419,6 +11291,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -10433,6 +11318,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -10608,6 +11508,29 @@
       "suv": 83.0,
       "premium": 81.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -10630,8 +11553,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -10740,7 +11679,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -10868,6 +11807,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -10882,6 +11834,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -11061,6 +12028,29 @@
       "suv": 83.0,
       "premium": 81.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -11083,8 +12073,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -11193,7 +12199,7 @@
     "days": 3,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3.",
    "agencies": [
     {
@@ -11356,6 +12362,19 @@
       "intermedio": 21.0,
       "grande": 25.0,
       "suv": 28.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -11384,6 +12403,21 @@
       "grande": 27.0,
       "suv": 30.0,
       "suv_grande": 56.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 36.67,
+       "compacto": 36.67,
+       "intermedio": 36.67,
+       "grande": 45.33,
+       "suv": 49.0,
+       "suv_grande": 54.67
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -11424,6 +12458,18 @@
      "cats": {
       "economico": 34.0,
       "intermedio": 34.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -11478,6 +12524,32 @@
       "intermedio": 47.0,
       "suv": 52.33
      }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 23.5,
+       "economico": 18.83,
+       "van": 23.5,
+       "suv": 18.83,
+       "premium": 70.23,
+       "suv_grande": 42.2
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -11500,8 +12572,26 @@
     "van": "Zoom Rent A Car",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 18.83,
+    "suv_grande": 42.2,
+    "van": 23.5,
+    "premium": 70.23
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Senda",
+    "suv_grande": "Senda",
+    "van": "Senda",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -11525,7 +12615,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -11666,6 +12756,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -11680,6 +12783,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -11859,6 +12977,29 @@
       "suv": 84.0,
       "van": 82.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -11881,8 +13022,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -11991,7 +13148,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -12119,6 +13276,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -12133,6 +13303,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -12313,6 +13498,29 @@
       "suv": 83.0,
       "premium": 81.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -12335,8 +13543,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -12441,7 +13665,7 @@
     "days": 3,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3.",
    "agencies": [
     {
@@ -12569,6 +13793,19 @@
       "intermedio": 21.0,
       "grande": 25.0,
       "suv": 28.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -12595,6 +13832,21 @@
       "grande": 27.0,
       "suv": 30.0,
       "suv_grande": 56.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 36.67,
+       "compacto": 36.67,
+       "intermedio": 36.67,
+       "grande": 45.33,
+       "suv": 49.0,
+       "suv_grande": 54.67
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -12635,6 +13887,18 @@
      "cats": {
       "economico": 34.0,
       "intermedio": 34.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -12740,6 +14004,32 @@
      "cats": {
       "premium": 71.0
      }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 23.5,
+       "economico": 18.83,
+       "van": 23.5,
+       "suv": 18.83,
+       "premium": 70.23,
+       "suv_grande": 42.2
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -12762,8 +14052,26 @@
     "van": "Zezgo",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 18.83,
+    "suv_grande": 42.2,
+    "van": 23.5,
+    "premium": 70.23
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Senda",
+    "suv_grande": "Senda",
+    "van": "Senda",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 21.08,
@@ -12787,7 +14095,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -12916,6 +14224,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -12930,6 +14251,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -13115,6 +14451,29 @@
       "van": 92.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -13137,8 +14496,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 21.08,
@@ -13203,7 +14578,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -13331,6 +14706,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -13345,6 +14733,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -13529,6 +14932,29 @@
       "suv_grande": 91.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -13551,8 +14977,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 21.08,
@@ -13617,7 +15059,7 @@
     "days": 7,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 7 días ÷ 7.",
    "agencies": [
     {
@@ -13661,6 +15103,18 @@
       "grande": 32.57,
       "suv": 32.57,
       "van": 40.71
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -13720,6 +15174,19 @@
       "intermedio": 23.43,
       "grande": 28.0,
       "suv": 32.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 18.08,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -13746,6 +15213,21 @@
       "intermedio": 25.71,
       "grande": 30.0,
       "suv": 34.43
+     },
+     "direct": {
+      "cats": {
+       "economico": 36.86,
+       "compacto": 36.86,
+       "intermedio": 36.86,
+       "grande": 54.57,
+       "suv": 60.0,
+       "suv_grande": 65.57
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -13882,6 +15364,32 @@
       "intermedio": 45.71,
       "suv": 47.86
      }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 23.5,
+       "economico": 18.83,
+       "van": 23.5,
+       "suv": 18.83,
+       "premium": 70.23,
+       "suv_grande": 42.2
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -13902,8 +15410,26 @@
     "suv_grande": "NextCar",
     "van": "Zezgo"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.83,
+    "compacto": 18.08,
+    "intermedio": 23.5,
+    "grande": 28.0,
+    "suv": 18.83,
+    "suv_grande": 42.2,
+    "van": 23.5,
+    "premium": 70.23
+   },
+   "categoryWhoDirect": {
+    "economico": "Senda",
+    "compacto": "Stride",
+    "intermedio": "Senda",
+    "grande": "Clubs Car Rental",
+    "suv": "Senda",
+    "suv_grande": "Senda",
+    "van": "Senda",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 21.08,
@@ -13927,7 +15453,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -14043,6 +15569,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -14057,6 +15596,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -14255,6 +15809,29 @@
      "cats": {
       "premium": 110.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -14277,8 +15854,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 21.08,
@@ -14343,7 +15936,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -14458,6 +16051,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -14472,6 +16078,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -14657,6 +16278,29 @@
       "van": 92.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -14679,8 +16323,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -14745,7 +16405,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -14860,6 +16520,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -14874,6 +16547,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -15047,6 +16735,29 @@
       "van": 103.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -15069,8 +16780,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -15135,7 +16862,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -15251,6 +16978,19 @@
       "intermedio": 43.0,
       "grande": 47.0,
       "suv": 52.0
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -15265,6 +17005,21 @@
       "grande": 49.0,
       "suv": 54.0,
       "suv_grande": 71.0
+     },
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
      }
     },
     {
@@ -15439,6 +17194,29 @@
       "van": 102.0,
       "premium": 92.0
      }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -15461,8 +17239,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -15527,7 +17321,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -15815,6 +17609,75 @@
      "cats": {
       "premium": 110.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -15837,8 +17700,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -15903,7 +17782,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -16190,6 +18069,75 @@
      "cats": {
       "suv_grande": 116.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -16212,8 +18160,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -16278,7 +18242,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -16559,6 +18523,75 @@
       "suv_grande": 116.0,
       "premium": 110.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -16581,8 +18614,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -16647,7 +18696,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -16928,6 +18977,75 @@
       "van": 132.0,
       "premium": 116.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -16950,8 +19068,24 @@
     "van": "NextCar",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -17016,7 +19150,7 @@
     "days": 4,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 4 días ÷ 4.",
    "agencies": [
     {
@@ -17067,6 +19201,18 @@
       "grande": 42.25,
       "suv": 42.25,
       "van": 47.5
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -17299,6 +19445,78 @@
       "suv": 139.5,
       "premium": 123.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 36.75,
+       "compacto": 36.75,
+       "intermedio": 36.75,
+       "grande": 45.25,
+       "suv": 49.25,
+       "suv_grande": 54.5
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 55.0,
+       "economico": 50.0,
+       "van": 65.0,
+       "suv": 60.0,
+       "premium": 110.0,
+       "suv_grande": 85.0
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -17321,8 +19539,26 @@
     "van": "Clubs Car Rental",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 26.64,
+    "suv_grande": 54.5,
+    "van": 55.0,
+    "premium": 110.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Street Rent a Car",
+    "van": "Clubs Car Rental",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -17346,7 +19582,7 @@
     "days": 3,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3.",
    "agencies": [
     {
@@ -17459,6 +19695,18 @@
       "economico": 48.33,
       "intermedio": 48.33,
       "van": 83.33
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -17595,6 +19843,78 @@
      "cats": {
       "premium": 503.33
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 36.67,
+       "compacto": 36.67,
+       "intermedio": 36.67,
+       "grande": 45.33,
+       "suv": 49.0,
+       "suv_grande": 54.67
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Senda",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 4.8,
+      "reviews": 1154,
+      "address": "2270 NW 36th St"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 55.0,
+       "economico": 50.0,
+       "van": 65.0,
+       "suv": 60.0,
+       "premium": 110.0,
+       "suv_grande": 85.0
+      },
+      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -17617,8 +19937,26 @@
     "van": "U-Save",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 26.64,
+    "suv_grande": 54.67,
+    "van": 55.0,
+    "premium": 110.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Street Rent a Car",
+    "van": "Clubs Car Rental",
+    "premium": "Senda"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -17642,7 +19980,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -17877,6 +20215,75 @@
       "van": 504.0,
       "premium": 504.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -17899,8 +20306,24 @@
     "van": "FlexWays",
     "premium": "Green Motion"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -17965,7 +20388,7 @@
     "days": 1,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 1 día ÷ 1.",
    "agencies": [
     {
@@ -18191,6 +20614,75 @@
       "van": 205.0,
       "premium": 195.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 26.64,
+       "compacto": 26.64,
+       "economico": 26.64,
+       "grande": 31.99,
+       "suv": 37.34,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 46.0,
+       "compacto": 46.0,
+       "intermedio": 46.0,
+       "grande": 55.0,
+       "suv": 60.0,
+       "suv_grande": 65.0
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
+    },
+    {
+     "name": "Clubs Car Rental",
+     "type": "Local",
+     "rating": null,
+     "google": {
+      "rating": 3.9,
+      "reviews": 1340,
+      "address": "2185 NW 34th Ave"
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
+     }
     }
    ],
    "categoryMin": {
@@ -18213,8 +20705,24 @@
     "van": "U-Save",
     "premium": "Budget"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 26.64,
+    "compacto": 26.64,
+    "intermedio": 26.64,
+    "grande": 28.0,
+    "suv": 37.34,
+    "suv_grande": 58.74,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Clubs Car Rental",
+    "suv": "Stride",
+    "suv_grande": "Stride",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 11.73,
@@ -18261,7 +20769,7 @@
     "days": 3,
     "time": "10:00"
    },
-   "source": "KAYAK",
+   "source": "KAYAK y web de cada rentadora",
    "priceNote": "Precio por día = precio total del alquiler de 3 días ÷ 3.",
    "agencies": [
     {
@@ -18312,6 +20820,18 @@
       "grande": 69.0,
       "suv": 70.0,
       "van": 83.33
+     },
+     "direct": {
+      "cats": {
+       "intermedio": 28.0,
+       "compacto": 28.0,
+       "grande": 28.0,
+       "suv": 40.0,
+       "van": 55.0
+      },
+      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas (no cambia con la temporada). Midsize agrupa Versa, Corolla, Sonata y Accord.",
+      "centro": "",
+      "incl": {}
      }
     },
     {
@@ -18508,6 +21028,52 @@
       "van": 151.67,
       "premium": 123.0
      }
+    },
+    {
+     "name": "Stride",
+     "type": "Local",
+     "rating": 5.8,
+     "google": {
+      "rating": 4.3,
+      "reviews": 2219,
+      "address": ""
+     },
+     "cats": {},
+     "direct": {
+      "cats": {
+       "intermedio": 18.08,
+       "compacto": 18.08,
+       "economico": 18.08,
+       "grande": 22.9,
+       "suv": 26.64,
+       "suv_grande": 58.74
+      },
+      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días.",
+      "centro": "",
+      "incl": {}
+     }
+    },
+    {
+     "name": "Street Rent a Car",
+     "type": "Local",
+     "rating": 7.1,
+     "google": null,
+     "cats": {},
+     "direct": {
+      "cats": {
+       "economico": 36.67,
+       "compacto": 36.67,
+       "intermedio": 36.67,
+       "grande": 45.33,
+       "suv": 49.0,
+       "suv_grande": 54.67
+      },
+      "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500).",
+      "centro": "",
+      "incl": {
+       "seguro": true
+      }
+     }
     }
    ],
    "categoryMin": {
@@ -18530,8 +21096,24 @@
     "van": "Clubs Car Rental",
     "premium": "U-Save"
    },
-   "categoryMinDirect": {},
-   "categoryWhoDirect": {},
+   "categoryMinDirect": {
+    "economico": 18.08,
+    "compacto": 18.08,
+    "intermedio": 18.08,
+    "grande": 22.9,
+    "suv": 26.64,
+    "suv_grande": 54.67,
+    "van": 55.0
+   },
+   "categoryWhoDirect": {
+    "economico": "Stride",
+    "compacto": "Stride",
+    "intermedio": "Stride",
+    "grande": "Stride",
+    "suv": "Stride",
+    "suv_grande": "Street Rent a Car",
+    "van": "Clubs Car Rental"
+   },
    "loop": {
     "cats": {
      "intermedio": 30.42,
