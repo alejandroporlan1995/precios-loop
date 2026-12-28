@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "flota": 100,
  "objetivo": 90,
  "meses": {
-  "2027-01": {"total": 43, "fecha": "2026-12-24", "nota": "Casi todo ocupado los primeros días; desde el 8 aprox. baja."}
- }
+  "2027-01": {
+   "q1": 61,
+   "q2": 43,
+   "fecha": "2026-12-28",
+   "nota": "Promedio del mes 51,8% (3 días de 31 arriba del 90%). Del 1 al 3 está lleno (97-107%); desde el 9 baja a 35-55%."
+  }
+ },
+ "fuente": "Planilla \"LOOP · Resultados de gestión\" (solapa Ocupación)"
 }
