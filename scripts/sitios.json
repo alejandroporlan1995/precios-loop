@@ -39,10 +39,12 @@
  "cotizacion": {
   "Senda": {
    "note": "Económico, intermedio, SUV intermedio y vans de 7-8 pasajeros sin disponibilidad para esas fechas. Seguro a todo riesgo incluido según su web.",
-   "centro": "Sin oficina en el centro; ofrece entrega a domicilio (no cotizada)."
+   "centro": "Sin oficina en el centro; ofrece entrega a domicilio (no cotizada).",
+   "como": "En sendarent.com/es/booking: elegir fecha de retiro y devolución en los calendarios (mínimo 3 días; para 1 día no deja), hora 10:00 en la lista, y Buscar. Lee clases por código (ECAR, IDAR, CFAR, IFAR, FFAR, MVAR, GVAR, LFAR, LTAR) con precio por día; incluye seguro."
   },
   "Loop Rent a Car": {
-   "note": "Tarifas de looprentacar.com sin impuestos ni seguros (reservas en el iframe de loop-rent-a-car.us5.hqrentals.app). Varias categorías dicen 'Contáctenos'. El 'Economy Sedan' (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio (directo.py lo hace solo con el mapa hq)."
+   "note": "Tarifas de looprentacar.com sin impuestos ni seguros (reservas en el iframe de loop-rent-a-car.us5.hqrentals.app). Varias categorías dicen 'Contáctenos'. El 'Economy Sedan' (Toyota Corolla) es su auto más barato: cuenta como Económico y también como Intermedio (directo.py lo hace solo con el mapa hq).",
+   "como": "Abrir https://loop-rent-a-car.us5.hqrentals.app/public/car-rental/reservations/step1?new=1&brand=gpgvagtt-ihqa-1wdq-spya-3owappkvd4ms, poner con JS pick_up_date y return_date (DD-MM-AAAA) y pick_up_time/return_time 10:00 (disparando change), clic en 'Próximo Paso', esperar 9 s y leer cada clase ('o similar' + '$X / día')."
   },
   "NU Car": {
    "note": "Precio con impuestos y cargos incluidos (pago anticipado; pagando después sale 10-11% más). Se puede buscar por enlace directo.",

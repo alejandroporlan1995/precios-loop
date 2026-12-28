@@ -55,6 +55,14 @@ respuestas. Escribir siempre en español rioplatense.
   (`-` si KAYAK falló).
 - Captcha en KAYAK de una fecha → alerta `captcha FECHA_RETIRO KAYAK -`; en una web → `captcha FECHA_RETIRO web NOMBRE`.
 
+- **Fechas clave** (además de las quincenas; retiro a las 10:00): 8→11 ene, 11→14 feb (Boat Show), 25→28 mar (Semana
+  Santa + Ultra), 29 abr→2 may (Fórmula 1), 28→31 may (Memorial Day), 2→5 jul (4 de julio), 19→26 jul (vacaciones de
+  invierno de Argentina y Brasil, 7 días), 24→28 nov (Thanksgiving), 2→5 dic (Art Basel), 20→23 dic (Navidad).
+  Se saltean las que ya pasaron; KAYAK no muestra fechas a más de ~330 días. Guardar igual que una quincena, con
+  `--resumen "Fecha clave: ..."`. Filtro de ofertas irreales: total menor a $15 × días.
+- Loop en el calendario: ver `sitios.json → cotizacion → Loop Rent a Car → como` (se puede encadenar varias fechas en
+  un mismo batch porque es el mismo sitio).
+
 ## 3. Google Maps (todas las rentadoras)
 
 - Lista y direcciones: `scripts/sitios.json → google_maps` (las de `google_sin_ficha` se saltean).

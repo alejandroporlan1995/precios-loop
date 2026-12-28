@@ -8,13 +8,14 @@
    "fuente": "web",
    "rentadora": "-",
    "detalle": "Chrome no disponible",
-   "estado": "pendiente"
+   "estado": "resuelta",
+   "resuelta": "2026-12-28 10:58"
   }
  ],
  "lastRun": {
   "date": "2026-12-28",
-  "start": "2026-12-28 08:55",
-  "end": "2026-12-28 08:55",
-  "summary": "Sin actualizar: Claude in Chrome no estaba disponible en la ejecución automática. 1 alerta."
+  "start": "2026-12-28 10:06",
+  "end": "2026-12-28 10:58",
+  "summary": "Renovación completa con el dueño presente: búsqueda del día (4 al 7 de enero), 24 quincenas de 2027 y 10 fechas clave en KAYAK, más las tarifas de Loop de todas las fechas."
  }
 }
