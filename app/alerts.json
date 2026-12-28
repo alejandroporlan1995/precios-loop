@@ -1,1 +1,20 @@
-{"items": [], "lastRun": null}
+{
+ "items": [
+  {
+   "id": 1,
+   "fecha": "2026-12-28",
+   "tipo": "error",
+   "busqueda": "diaria",
+   "fuente": "web",
+   "rentadora": "-",
+   "detalle": "Chrome no disponible",
+   "estado": "pendiente"
+  }
+ ],
+ "lastRun": {
+  "date": "2026-12-28",
+  "start": "2026-12-28 08:55",
+  "end": "2026-12-28 08:55",
+  "summary": "Sin actualizar: Claude in Chrome no estaba disponible en la ejecución automática. 1 alerta."
+ }
+}
