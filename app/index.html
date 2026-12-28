@@ -784,9 +784,9 @@ function renderPromo(){
   $("prBox").innerHTML=h;
 }
 $("recBox").addEventListener("change",e=>{const i=e.target.closest(".oin");if(!i)return;const v=i.value===""?null:Math.max(0,Math.min(i.dataset.og==="flota"?9999:100,Math.round(+i.value)));const y=scrollY;
-  if(i.dataset.og)ocuSave(L=>{L[i.dataset.og]=v});else ocuSave(L=>{const k=i.dataset.om,cur={...(ocuEff().meses[k]||{})};cur[i.dataset.of]=v;cur.fecha=todayISO();if(i.dataset.of==="total"){delete cur.q1;delete cur.q2}else delete cur.total;if(cur.total==null&&cur.q1==null&&cur.q2==null){L.meses[k]={fecha:cur.fecha}}else L.meses[k]=cur});
+  if(i.dataset.og)ocuSave(L=>{L[i.dataset.og]=v});else ocuSave(L=>{const k=i.dataset.om,cur={...(ocuEff().meses[k]||{})};cur[i.dataset.of]=v;cur.fecha=todayISO();cur.ts=nowTS();delete cur.src;delete cur.nota;if(i.dataset.of==="total"){delete cur.q1;delete cur.q2}else delete cur.total;if(cur.total==null&&cur.q1==null&&cur.q2==null){L.meses[k]={fecha:cur.fecha,ts:cur.ts}}else L.meses[k]=cur});
   renderRec();scrollTo(0,y)});
-$("recBox").addEventListener("click",e=>{const q=e.target.closest("[data-oq]");if(q){const k=q.dataset.oq,y=scrollY;ocuSave(L=>{const cur={...(ocuEff().meses[k]||{})};if(cur.q1!=null||cur.q2!=null||cur.split){const t=[cur.q1,cur.q2].filter(v=>v!=null);L.meses[k]={total:t.length?Math.round(t.reduce((a,b)=>a+b,0)/t.length):cur.total??null,fecha:todayISO()}}else L.meses[k]={q1:cur.total??null,q2:cur.total??null,fecha:todayISO()}});renderRec();scrollTo(0,y);return}
+$("recBox").addEventListener("click",e=>{const rs=e.target.closest("[data-orst]");if(rs){const y=scrollY;ocuSave(L=>{delete L.meses[rs.dataset.orst]});renderRec();scrollTo(0,y);return}const q=e.target.closest("[data-oq]");if(q){const k=q.dataset.oq,y=scrollY;ocuSave(L=>{const cur={...(ocuEff().meses[k]||{})};if(cur.q1!=null||cur.q2!=null||cur.split){const t=[cur.q1,cur.q2].filter(v=>v!=null);L.meses[k]={total:t.length?Math.round(t.reduce((a,b)=>a+b,0)/t.length):cur.total??null,fecha:todayISO(),ts:nowTS()}}else L.meses[k]={q1:cur.total??null,q2:cur.total??null,fecha:todayISO(),ts:nowTS()}});renderRec();scrollTo(0,y);return}
   if(e.target.closest("#ocuCopy")){const O=ocuEff(),txt="Ocupación Loop ("+todayISO()+"): flota "+O.flota+", objetivo "+O.objetivo+"%\n"+Object.entries(O.meses).filter(([,v])=>v.total!=null||v.q1!=null||v.q2!=null).sort().map(([k,v])=>k+": "+(v.total!=null?v.total+"%":"1–15 "+(v.q1??"?")+"% / 16–fin "+(v.q2??"?")+"%")+" (al "+v.fecha+")").join("\n");
     (navigator.clipboard?.writeText(txt)||Promise.reject()).then(()=>{e.target.textContent="¡Copiado!";setTimeout(()=>e.target.textContent="Copiar para compartir",2000)}).catch(()=>prompt("Copiá este texto:",txt))}});
 $("prBox").addEventListener("click",e=>{const s=e.target.closest("#prSeg button");if(s){prF=s.dataset.v;renderPromo();return}const ag=e.target.closest("[data-ag]");if(ag)openAg(ag.dataset.ag)});
@@ -829,9 +829,10 @@ let tarK=null;
 /* ---------- Ocupación de la flota ---------- */
 let OCU={flota:100,objetivo:90,meses:{}};
 const ocuLocal=()=>{try{return JSON.parse(store.get("ocu")||"null")}catch(e){return null}};
-function ocuEff(){const L=ocuLocal(),S=OCU||{};const M={...(S.meses||{})};if(L?.meses)for(const [k,v] of Object.entries(L.meses)){if(!M[k]||String(v.fecha||"")>=String(M[k].fecha||""))M[k]=v}
+function ocuEff(){const L=ocuLocal(),S=OCU||{};const ts=v=>String(v?.ts||((v?.fecha||"")+"T00:00"));const M={};for(const [k,v] of Object.entries(S.meses||{}))M[k]={...v,src:"planilla"};if(L?.meses)for(const [k,v] of Object.entries(L.meses)){if(!M[k]||ts(v)>ts(M[k]))M[k]={...v,src:"local"}}
   return {flota:+(L?.flota??S.flota??100)||100,objetivo:+(L?.objetivo??S.objetivo??90)||90,meses:M,local:!!L}}
 function ocuSave(fn){const L=ocuLocal()||{meses:{}};L.meses=L.meses||{};fn(L);store.set("ocu",JSON.stringify(L))}
+const nowTS=()=>{const t=new Date();return todayISO()+"T"+String(t.getHours()).padStart(2,"0")+":"+String(t.getMinutes()).padStart(2,"0")};
 const todayISO=()=>{const t=new Date();return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`};
 // parte de la ocupación final que ya suele estar reservada según cuántos días faltan (estimado para Miami: reservas con poca anticipación)
 const CURVA=[[-999,.97],[0,.95],[7,.8],[14,.65],[30,.45],[60,.25],[120,.1],[240,.03],[999,.02]];
@@ -849,7 +850,7 @@ function ocuPace(y,m){const O=ocuEff(),k=`${y}-${String(m).padStart(2,"0")}`,e=O
   return {e,T,pct,proj,gap,shift,falta,obj:O.objetivo,flota:O.flota,est:gap>3?"atr":gap<-5||proj>=99?"ade":"ok"}}
 function ocuHtml(T){const O=ocuEff(),MS=tarMonths(),cap=s=>s[0].toUpperCase()+s.slice(1);
   const rows=MS.map(([y,m])=>{const k=`${y}-${String(m).padStart(2,"0")}`,e=O.meses[k]||{},q=e.q1!=null||e.q2!=null,pc=ocuPace(y,m),inp=(f,v,ph)=>`<input class="oin" type="number" inputmode="numeric" min="0" max="100" step="1" data-om="${k}" data-of="${f}" value="${v??""}" placeholder="${ph}" aria-label="${ph} ${MES[m-1]} ${y}">`;
-    return `<tr><td><b>${esc(cap(MES[m-1]))}</b>${y!==MS[0][0]?` <small style="display:inline">${y}</small>`:""}${e.fecha?`<small>al ${esc(fdate(e.fecha))}</small>`:""}</td>
+    return `<tr><td><b>${esc(cap(MES[m-1]))}</b>${y!==MS[0][0]?` <small style="display:inline">${y}</small>`:""}${e.fecha?`<small>al ${esc(fdate(e.fecha))}${e.src==="planilla"?" · de la planilla":e.src==="local"?" · cargado en este equipo":""}</small>`:""}${e.src==="local"&&(OCU?.meses||{})[k]?`<button type="button" class="olk" data-orst="${k}" style="margin:2px 0 0">usar la planilla</button>`:""}</td>
     <td>${q?`<span class="oq">${inp("q1",e.q1,"1–15")}${inp("q2",e.q2,"16–"+dim(y,m))}</span>`:inp("total",e.total,"%")}<button type="button" class="olk" data-oq="${k}">${q?"un solo %":"por quincena"}</button></td>
     <td>${pc?`<b class="${pc.est==="atr"?"red":pc.est==="ade"?"tl":""}">${Math.round(pc.proj)}%</b><small>${pc.est==="atr"?`faltan ~${pc.falta} días-auto`:pc.est==="ade"?"podés subir":"en camino"}</small>`:"·"}</td></tr>`}).join("");
   const atr=MS.map(([y,m])=>({y,m,pc:ocuPace(y,m)})).filter(x=>x.pc&&x.pc.est==="atr");
