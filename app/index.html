@@ -114,7 +114,8 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .rk .i{font-size:13px;color:var(--mute);font-weight:700;text-align:center}
 .rk .n{min-width:0}
 .rk .n b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rk .n span{font-size:12px;color:var(--mute)}
+.rk .n span{font-size:12px;color:var(--mute)}.rk .n .fb{font-style:italic;color:#8a6a1f}
+.rwhen{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:14px;font-weight:700}.rwhen select{flex:1;min-width:0;width:100%;max-width:420px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-weight:600;background:#fff}
 .rk .n .g{color:#b7791f;font-weight:600}
 .rk .bar{height:6px;border-radius:9px;background:#edf1f3;margin-top:6px;overflow:hidden}
 .rk .bar i{display:block;height:100%;background:#9fb4bf;border-radius:9px}
@@ -430,6 +431,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <section class="screen" id="s-rank" hidden>
     <h1 id="rTitle">Ranking</h1>
     <p class="sub" id="rSub"></p>
+    <label class="rwhen" id="rWhenBox"><span>Fecha</span><select id="rWhen" aria-label="Fecha del ranking"></select></label>
     <div class="seg" id="rFilter"><button data-v="all" aria-pressed="true">Todas</button><button data-v="Local">Locales</button><button data-v="Grande">Cadenas</button></div>
     <div class="list" id="rList"></div>
     <button class="more" id="rMore" type="button" hidden></button>
@@ -593,27 +595,46 @@ $("tb").onclick=e=>{const ag=e.target.closest("[data-ag]");if(ag){openAg(ag.data
 
 /* ---------- Ranking ---------- */
 function rankRows(L,k,all){
-  const vs=L.map(a=>price(a,k)),med=vs[Math.floor(vs.length/2)]||1,MAX=Math.min(vs[vs.length-1]||1,Math.max((vs[0]||1)*3,med*2));
+  const vs=L.map(a=>a._v??price(a,k)),med=vs[Math.floor(vs.length/2)]||1,MAX=Math.min(vs[vs.length-1]||1,Math.max((vs[0]||1)*3,med*2));
   const idx=L.map((a,i)=>i),show=all?idx:idx.filter(i=>i<10||L[i].me||i===L.length-1);
   let out="",last=-1;
   for(const i of show){if(i-last>1)out+=`<div class="rk gap">···</div>`;last=i;const a=L[i],v=vs[i],lo=i===0,hi=L.length>1&&i===L.length-1;
-    out+=`<div class="rk agl ${a.me?"me":""} ${lo?"lo":hi?"hi":""}" data-ag="${esc(a.name)}"><span class="i">${i+1}</span><div class="n"><b>${esc(a.name)}${lo?'<span class="tag lo">más barata</span>':hi?'<span class="tag hi">más cara</span>':""}</b><span>${a.me?"Tu tarifa":a.type==="Grande"?"Cadena grande":"Local"}${a.google?.rating&&!a.me?` · <span class="g">${esc(gstar(a.google))}</span>`:""}</span><div class="bar"><i style="width:${Math.max(3,Math.min(v,MAX)/MAX*100)}%"></i></div></div><span class="v num">${esc(usd(v))}</span></div>`}
+    out+=`<div class="rk agl ${a.me?"me":""} ${lo?"lo":hi?"hi":""}" data-ag="${esc(a.name)}"><span class="i">${i+1}</span><div class="n"><b>${esc(a.name)}${lo?'<span class="tag lo">más barata</span>':hi?'<span class="tag hi">más cara</span>':""}</b><span>${a.me?"Tu tarifa":a.type==="Grande"?"Cadena grande":"Local"}${a.google?.rating&&!a.me?` · <span class="g">${esc(gstar(a.google))}</span>`:""}${a._fb?` · <span class="fb">último precio: ${esc(dShort(a._fb))}</span>`:""}</span><div class="bar"><i style="width:${Math.max(3,Math.min(v,MAX)/MAX*100)}%"></i></div></div><span class="v num">${esc(usd(v))}</span></div>`}
   return out;
 }
+/* fuentes del ranking: búsqueda del día, meses y fechas clave */
+let rWhen="hoy";
+const dShort=d=>{const x=pd(d);return x.getDate()+" "+MES[x.getMonth()].slice(0,3).toLowerCase()};
+function rankOpts(){const L=latest(),t=todayISO(),O=[{id:"hoy",g:"",label:`Búsqueda del día (${L?.search?.from?dShort(L.search.from)+(L.search.to&&L.search.to!==L.search.from?" al "+dShort(L.search.to):""):""})`,ents:[L],ref:L?.search?.from||t}];
+  const fut=cal.filter(e=>e.search.from>=t&&e!==L),byM={};for(const e of fut){(byM[mk(e.search.from)]=byM[mk(e.search.from)]||[]).push(e)}
+  for(const [m,E] of Object.entries(byM).sort()){const [y,mm]=m.split("-");O.push({id:"m:"+m,g:"Meses",label:`${MES[+mm-1][0].toUpperCase()+MES[+mm-1].slice(1)} ${y}`,ents:E,ref:m+"-15"})}
+  for(const e of fut.filter(e=>/^Fecha clave/.test(e.summary||""))){const t2=(e.summary||"").replace(/^Fecha clave:\s*/,"").split(/[.(]/)[0].trim();O.push({id:"e:"+e.search.from,g:"Fechas clave",label:`${t2.length>46?t2.slice(0,44)+"…":t2} · ${dShort(e.search.from)}${e.search.to?" al "+dShort(e.search.to):""}`,ents:[e],ref:e.search.from})}
+  return O}
+function rankList(k){const O=rankOpts(),src=O.find(o=>o.id===rWhen)||O[0];if(loc==="centro"){const s=latest();return {src,L:sorted(s,k).map(a=>({...a,_v:price(a,k)}))}}
+  const P=cal.filter(e=>e.kind!=="diaria"||e===latest()),names=new Set();for(const e of [...P,...src.ents])for(const a of agsOf(e))names.add(a.name);
+  const refT=pd(src.ref).getTime(),near=[...P].sort((a,b)=>Math.abs(pd(a.search.from)-refT)-Math.abs(pd(b.search.from)-refT)),out=[];
+  for(const n of names){let vs=[],base=null;for(const e of src.ents){const a=findAg(e,n),v=a?price(a,k):null;if(v!=null){vs.push(v);base=a}}
+    if(vs.length){out.push({...base,_v:Math.round(vs.reduce((x,y)=>x+y,0)/vs.length*100)/100});continue}
+    for(const e of near){if(src.ents.includes(e))continue;const a=findAg(e,n),v=a?price(a,k):null;if(v!=null){out.push({...a,_v:v,_fb:e.search.from});break}}}
+  return {src,L:out.sort((a,b)=>a._v-b._v)}}
 function renderRank(){
   const s=latest();if(!s)return;
   document.querySelectorAll("#rFilter button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===rFilter));
-  const L=sorted(s,cat).filter(a=>rFilter==="all"||a.type===rFilter);
+  const O=rankOpts();if(!O.some(o=>o.id===rWhen))rWhen="hoy";const sel=$("rWhen");
+  sel.innerHTML=O.filter(o=>!o.g).map(o=>`<option value="${o.id}">${esc(o.label)}</option>`).join("")+["Meses","Fechas clave"].map(g=>{const G=O.filter(o=>o.g===g);return G.length?`<optgroup label="${g}">${G.map(o=>`<option value="${o.id}">${esc(o.label)}</option>`).join("")}</optgroup>`:""}).join("");sel.value=rWhen;$("rWhenBox").hidden=loc==="centro";
+  const R=rankList(cat),L=R.L.filter(a=>rFilter==="all"||a.type===rFilter),nfb=L.filter(a=>a._fb).length;
   $("rTitle").textContent=`Ranking en ${cl(cat)}`;
-  $("rSub").textContent=`${L.length} rentadora${L.length===1?"":"s"}, de la más barata a la más cara · precio por día · ${ctxText()}`;
+  $("rSub").textContent=`${L.length} rentadora${L.length===1?"":"s"}, de la más barata a la más cara · precio por día · ${R.src.id==="hoy"?ctxText():R.src.label}${nfb?` · ${nfb} con el último precio que encontramos (dice la fecha)`:""}`;
   let h=rankRows(L,cat,rAll);
   if(!L.some(a=>a.me)&&loc==="aeropuerto"&&rFilter!=="Grande"){const Lp=loopAg(s),alt=Lp?CATS.find(([k])=>Lp.cats[k]!=null):null;h+=`<div class="rk me"><span class="i">—</span><div class="n"><b>${LOOPN}</b><span>${Lp?`No ofrece ${esc(cl(cat))}${alt?`; su auto más chico es ${esc(cl(alt[0]))} a ${esc(usd(price(Lp,alt[0])))}`:""}`:"Sin tarifas cargadas"}</span></div><span class="v">—</span></div>`}
   $("rList").innerHTML=h||`<p class="empty">No hay rentadoras en este filtro.</p>`;
   $("rMore").hidden=L.length<=12;$("rMore").textContent=rAll?"Ver menos":`Ver las ${L.length}`;
-  $("rNote").textContent=loc==="centro"?(s.centro?.note||""):useD()?(s.directSearch?.note||""):"Precios de KAYAK con impuestos incluidos. Las ofertas de menos de $15 por día que se repiten en todas las fechas no se tienen en cuenta en el calendario.";
+  $("rNote").textContent=loc==="centro"?(s.centro?.note||""):useD()?(s.directSearch?.note||""):"Precios de KAYAK con impuestos incluidos. Las ofertas de menos de $15 por día que se repiten en todas las fechas no se tienen en cuenta.";
+  $("rNote").textContent+=(loc==="centro"?"":" En los meses se promedian las fechas buscadas de ese mes. Si una rentadora no tiene precio para esa fecha, se muestra el más cercano que encontramos y al lado dice de qué fecha es.");
 }
 $("rList").onclick=e=>{const ag=e.target.closest("[data-ag]");if(ag)openAg(ag.dataset.ag)};
 $("shB").addEventListener("click",e=>{const ag=e.target.closest(".rk[data-ag]");if(ag&&agN==null)openAg(ag.dataset.ag)});
+$("rWhen").onchange=e=>{rWhen=e.target.value;rAll=false;renderRank()};
 $("rFilter").onclick=e=>{const b=e.target.closest("button");if(b){rFilter=b.dataset.v;rAll=false;renderRank()}};
 $("rMore").onclick=()=>{rAll=!rAll;renderRank()};
 
