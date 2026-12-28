@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-28",
  "base": "2026-12-16",
- "note": "Resumen propio de las reseñas de 1 y 2 estrellas más recientes de su ficha de Google Maps, consultadas el 22 de diciembre de 2026. Son opiniones de clientes, no hechos comprobados.",
+ "note": "Resumen propio de las reseñas de 1 y 2 estrellas más recientes de su ficha de Google Maps, consultadas el 28 de diciembre de 2026. Son opiniones de clientes, no hechos comprobados.",
  "agencies": {
   "Drive Rental Cars": {
    "items": [
@@ -10,14 +10,19 @@
     "Depósitos de $650 que tardan más de un mes en volver.",
     "No atienden el teléfono, ni siquiera cuando estás esperando en la puerta."
    ],
-   "rating": 4.3,
-   "reviews": 136,
+   "rating": 4.4,
+   "reviews": 155,
    "address": "829 NW 21st St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.3,
      "reviews": 136
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.4,
+     "reviews": 155
     }
    ]
   },
@@ -29,7 +34,7 @@
     "El local está fuera del aeropuerto, en una zona que a muchos no les da confianza."
    ],
    "rating": 1.5,
-   "reviews": 1366,
+   "reviews": 1367,
    "address": "2185 NW 34th Ave",
    "history": [
     {
@@ -41,6 +46,11 @@
      "date": "2026-12-22",
      "rating": 1.5,
      "reviews": 1366
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 1.5,
+     "reviews": 1367
     }
    ]
   },
@@ -64,6 +74,11 @@
      "date": "2026-12-22",
      "rating": 4.3,
      "reviews": 1440
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.3,
+     "reviews": 1440
     }
    ]
   },
@@ -81,6 +96,11 @@
     },
     {
      "date": "2026-12-22",
+     "rating": 5.0,
+     "reviews": 278
+    },
+    {
+     "date": "2026-12-28",
      "rating": 5.0,
      "reviews": 278
     }
@@ -102,6 +122,11 @@
      "date": "2026-12-22",
      "rating": 5.0,
      "reviews": 46
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 5.0,
+     "reviews": 46
     }
    ]
   },
@@ -111,7 +136,7 @@
    ],
    "note": "Es la única reseña de 1 a 3 estrellas: todas las demás son de 4 o 5. Resumen propio de su ficha de Google Maps, consultada el 22 de diciembre de 2026.",
    "rating": 5.0,
-   "reviews": 1393,
+   "reviews": 1400,
    "address": "3976 NW 28th St",
    "history": [
     {
@@ -123,6 +148,11 @@
      "date": "2026-12-22",
      "rating": 5.0,
      "reviews": 1393
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 5.0,
+     "reviews": 1400
     }
    ]
   },
@@ -134,7 +164,7 @@
    ],
    "note": "Muchas de sus quejas son viejas (de hace 3 a 9 años).",
    "rating": 4.7,
-   "reviews": 129,
+   "reviews": 130,
    "address": "4121 NW 25th St",
    "history": [
     {
@@ -146,6 +176,11 @@
      "date": "2026-12-22",
      "rating": 4.7,
      "reviews": 129
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.7,
+     "reviews": 130
     }
    ]
   },
@@ -170,6 +205,11 @@
      "date": "2026-12-22",
      "rating": 4.3,
      "reviews": 126
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.3,
+     "reviews": 126
     }
    ]
   },
@@ -188,6 +228,11 @@
      "date": "2026-12-22",
      "rating": 2.1,
      "reviews": 89
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 2.1,
+     "reviews": 89
     }
    ]
   },
@@ -199,7 +244,7 @@
     "Cierran antes aunque tengas la reserva confirmada para esa hora."
    ],
    "rating": 3.1,
-   "reviews": 3508,
+   "reviews": 3513,
    "address": "4111 NW 27th St",
    "history": [
     {
@@ -211,6 +256,11 @@
      "date": "2026-12-22",
      "rating": 3.1,
      "reviews": 3508
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.1,
+     "reviews": 3513
     }
    ]
   },
@@ -225,6 +275,11 @@
      "date": "2026-12-22",
      "rating": 1.7,
      "reviews": 6
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 1.7,
+     "reviews": 6
     }
    ]
   },
@@ -234,7 +289,7 @@
    ],
    "note": "Tiene una sola reseña negativa.",
    "rating": 4.9,
-   "reviews": 60,
+   "reviews": 61,
    "history": [
     {
      "date": "2026-12-16",
@@ -245,6 +300,11 @@
      "date": "2026-12-22",
      "rating": 4.9,
      "reviews": 60
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.9,
+     "reviews": 61
     }
    ]
   },
@@ -267,6 +327,11 @@
      "date": "2026-12-22",
      "rating": 4.9,
      "reviews": 161
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.9,
+     "reviews": 161
     }
    ]
   },
@@ -279,13 +344,18 @@
    ],
    "note": "En Google Maps la ficha aparece con un nombre cambiado (\"Dejar el auto acá\"), pero las reseñas son de Easirent / Drivemore.",
    "rating": 4.0,
-   "reviews": 4211,
+   "reviews": 4212,
    "address": "2101 NW 34th Ave",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.0,
      "reviews": 4211
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.0,
+     "reviews": 4212
     }
    ]
   },
@@ -295,7 +365,7 @@
    ],
    "note": "Solo tiene 2 reseñas negativas y son muy viejas (de hace 7 y 12 años).",
    "rating": 4.9,
-   "reviews": 205,
+   "reviews": 206,
    "address": "2185 NW 34th Ave",
    "history": [
     {
@@ -307,6 +377,11 @@
      "date": "2026-12-22",
      "rating": 4.9,
      "reviews": 205
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.9,
+     "reviews": 206
     }
    ]
   },
@@ -330,6 +405,11 @@
      "date": "2026-12-22",
      "rating": 4.5,
      "reviews": 920
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.5,
+     "reviews": 920
     }
    ]
   },
@@ -341,7 +421,7 @@
    ],
    "note": "Alquila autos de lujo. Tiene pocas quejas y casi todas son de hace 3 a 6 años.",
    "rating": 4.9,
-   "reviews": 330,
+   "reviews": 331,
    "address": "4019 NW 25th St",
    "history": [
     {
@@ -353,20 +433,30 @@
      "date": "2026-12-22",
      "rating": 4.9,
      "reviews": 330
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.9,
+     "reviews": 331
     }
    ]
   },
   "Drivus": {
    "items": [],
    "note": "Tiene una sola reseña en Google, así que la nota no es representativa. Comparte dirección con Capital, Routes y America Car Rental.",
-   "rating": 5.0,
-   "reviews": 1,
+   "rating": 3.0,
+   "reviews": 2,
    "address": "3256 NW 24th Street Rd",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 5.0,
      "reviews": 1
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.0,
+     "reviews": 2
     }
    ]
   },
@@ -383,6 +473,11 @@
    "history": [
     {
      "date": "2026-12-22",
+     "rating": 3.6,
+     "reviews": 485
+    },
+    {
+     "date": "2026-12-28",
      "rating": 3.6,
      "reviews": 485
     }
@@ -404,6 +499,11 @@
      "date": "2026-12-22",
      "rating": 5.0,
      "reviews": 50
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 5.0,
+     "reviews": 50
     }
    ]
   },
@@ -418,6 +518,11 @@
      "date": "2026-12-22",
      "rating": 1.4,
      "reviews": 11
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 1.4,
+     "reviews": 11
     }
    ]
   },
@@ -429,7 +534,7 @@
     "Cargos después de devolver (por ejemplo, estacionamiento) que cuesta reclamar."
    ],
    "rating": 4.8,
-   "reviews": 1156,
+   "reviews": 1161,
    "address": "2270 NW 36th St",
    "history": [
     {
@@ -441,6 +546,11 @@
      "date": "2026-12-22",
      "rating": 4.8,
      "reviews": 1156
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.8,
+     "reviews": 1161
     }
    ]
   },
@@ -452,13 +562,18 @@
     "Filas largas en el aeropuerto y oficinas cerradas los fines de semana para devolver."
    ],
    "rating": 4.4,
-   "reviews": 7775,
+   "reviews": 7789,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.4,
      "reviews": 7775
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.4,
+     "reviews": 7789
     }
    ]
   },
@@ -482,6 +597,11 @@
      "date": "2026-12-22",
      "rating": 4.4,
      "reviews": 748
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.4,
+     "reviews": 748
     }
    ]
   },
@@ -503,6 +623,11 @@
      "date": "2026-12-22",
      "rating": 4.9,
      "reviews": 110
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.9,
+     "reviews": 110
     }
    ]
   },
@@ -513,7 +638,7 @@
    ],
    "note": "Solo tiene 3 reseñas negativas.",
    "rating": 4.8,
-   "reviews": 75,
+   "reviews": 77,
    "address": "4005 NW 28th St",
    "history": [
     {
@@ -525,6 +650,11 @@
      "date": "2026-12-22",
      "rating": 4.8,
      "reviews": 75
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.8,
+     "reviews": 77
     }
    ]
   },
@@ -536,13 +666,18 @@
     "Oficina cerrada o difícil de encontrar, y autos con problemas de seguridad."
    ],
    "rating": 1.7,
-   "reviews": 1165,
+   "reviews": 1168,
    "address": "3994 NW 27th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 1.7,
      "reviews": 1165
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 1.7,
+     "reviews": 1168
     }
    ]
   },
@@ -554,13 +689,18 @@
     "Cuesta comunicarse por teléfono y los objetos olvidados son difíciles de recuperar."
    ],
    "rating": 4.5,
-   "reviews": 2387,
+   "reviews": 2394,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.5,
      "reviews": 2387
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.5,
+     "reviews": 2394
     }
    ]
   },
@@ -571,7 +711,7 @@
    ],
    "note": "Solo tiene 2 reseñas negativas.",
    "rating": 4.9,
-   "reviews": 176,
+   "reviews": 178,
    "address": "3990 NW 26th St",
    "history": [
     {
@@ -583,6 +723,11 @@
      "date": "2026-12-22",
      "rating": 4.9,
      "reviews": 176
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.9,
+     "reviews": 178
     }
    ]
   },
@@ -598,13 +743,18 @@
     "Cobros de más o duplicados en la tarjeta."
    ],
    "rating": 4.3,
-   "reviews": 10091,
+   "reviews": 10110,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.3,
      "reviews": 10091
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.3,
+     "reviews": 10110
     }
    ]
   },
@@ -616,7 +766,7 @@
     "Autos sucios y multas por fumar que los clientes discuten."
    ],
    "rating": 4.3,
-   "reviews": 2232,
+   "reviews": 2245,
    "address": "4101 NW 28th St",
    "history": [
     {
@@ -628,6 +778,11 @@
      "date": "2026-12-22",
      "rating": 4.3,
      "reviews": 2232
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.3,
+     "reviews": 2245
     }
    ]
   },
@@ -640,13 +795,18 @@
    ],
    "note": "No tiene ficha propia en Miami: los datos son de su sucursal del aeropuerto de Fort Lauderdale.",
    "rating": 3.6,
-   "reviews": 1167,
+   "reviews": 1174,
    "address": "350 SW 25th St, Fort Lauderdale",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 3.6,
      "reviews": 1167
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.6,
+     "reviews": 1174
     }
    ]
   },
@@ -663,6 +823,11 @@
    "history": [
     {
      "date": "2026-12-22",
+     "rating": 3.0,
+     "reviews": 5
+    },
+    {
+     "date": "2026-12-28",
      "rating": 3.0,
      "reviews": 5
     }
@@ -682,6 +847,11 @@
    "history": [
     {
      "date": "2026-12-22",
+     "rating": 1.8,
+     "reviews": 56
+    },
+    {
+     "date": "2026-12-28",
      "rating": 1.8,
      "reviews": 56
     }
@@ -711,6 +881,11 @@
      "date": "2026-12-22",
      "rating": 4.8,
      "reviews": 660
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.8,
+     "reviews": 660
     }
    ]
   },
@@ -732,6 +907,11 @@
      "date": "2026-12-22",
      "rating": 5.0,
      "reviews": 126
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 5.0,
+     "reviews": 126
     }
    ]
   },
@@ -742,8 +922,8 @@
     "Se quedan con el depósito o reclaman daños que el cliente niega.",
     "No aceptan tu seguro y cobran extra por día; millas \"ilimitadas\" que después no lo son."
    ],
-   "rating": 3.3,
-   "reviews": 298,
+   "rating": 3.4,
+   "reviews": 299,
    "address": "3256 NW 24th Street Rd",
    "history": [
     {
@@ -755,6 +935,11 @@
      "date": "2026-12-22",
      "rating": 3.3,
      "reviews": 298
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.4,
+     "reviews": 299
     }
    ]
   },
@@ -766,7 +951,7 @@
     "Cargos extra por limpieza, gestión de multas o un día más por pocas horas de demora."
    ],
    "rating": 4.9,
-   "reviews": 3333,
+   "reviews": 3342,
    "address": "3930 NW 27th St",
    "history": [
     {
@@ -778,6 +963,11 @@
      "date": "2026-12-22",
      "rating": 4.9,
      "reviews": 3333
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.9,
+     "reviews": 3342
     }
    ]
   },
@@ -788,14 +978,19 @@
     "Peajes cobrados por adelantado y extras que no reintegran si devolvés antes.",
     "Flota en mal estado: hay clientes que tuvieron que cambiar varias veces de auto."
    ],
-   "rating": 3.1,
-   "reviews": 914,
+   "rating": 3.0,
+   "reviews": 925,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 3.1,
      "reviews": 914
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.0,
+     "reviews": 925
     }
    ]
   },
@@ -817,6 +1012,11 @@
     },
     {
      "date": "2026-12-22",
+     "rating": 4.1,
+     "reviews": 109
+    },
+    {
+     "date": "2026-12-28",
      "rating": 4.1,
      "reviews": 109
     }
@@ -842,6 +1042,11 @@
      "date": "2026-12-22",
      "rating": 5.0,
      "reviews": 406
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 5.0,
+     "reviews": 406
     }
    ]
   },
@@ -865,6 +1070,11 @@
      "date": "2026-12-22",
      "rating": 4.6,
      "reviews": 1498
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.6,
+     "reviews": 1498
     }
    ]
   },
@@ -876,13 +1086,18 @@
     "Reservas de Priceline o Booking que no respetan, licencias extranjeras rechazadas o un auto distinto al reservado."
    ],
    "rating": 2.8,
-   "reviews": 1682,
+   "reviews": 1686,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 2.8,
      "reviews": 1682
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 2.8,
+     "reviews": 1686
     }
    ]
   },
@@ -894,7 +1109,7 @@
     "Está fuera del aeropuerto: hay que tomar el MIA Mover y después un van que tarda; cuesta comunicarse después del alquiler."
    ],
    "rating": 2.9,
-   "reviews": 6455,
+   "reviews": 6454,
    "address": "3275 NW 24th Street Rd",
    "history": [
     {
@@ -906,6 +1121,11 @@
      "date": "2026-12-22",
      "rating": 2.9,
      "reviews": 6455
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 2.9,
+     "reviews": 6454
     }
    ]
   },
@@ -917,7 +1137,7 @@
     "Atención telefónica y en el mostrador poco amable."
    ],
    "rating": 3.4,
-   "reviews": 771,
+   "reviews": 794,
    "address": "3900 NW 25th St",
    "history": [
     {
@@ -929,6 +1149,11 @@
      "date": "2026-12-22",
      "rating": 3.4,
      "reviews": 771
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.4,
+     "reviews": 794
     }
    ]
   },
@@ -940,7 +1165,7 @@
     "Autos con fallas (luz de motor, olor a cigarrillo) y local fuera del aeropuerto."
    ],
    "rating": 2.9,
-   "reviews": 3791,
+   "reviews": 3800,
    "address": "4111 NW 27th St",
    "history": [
     {
@@ -952,6 +1177,11 @@
      "date": "2026-12-22",
      "rating": 2.9,
      "reviews": 3791
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 2.9,
+     "reviews": 3800
     }
    ]
   },
@@ -963,7 +1193,7 @@
     "Cobran el telepeaje por día (unos $18) aunque tengas el tuyo."
    ],
    "rating": 4.5,
-   "reviews": 4419,
+   "reviews": 4425,
    "address": "4101 NW 28th St",
    "history": [
     {
@@ -975,6 +1205,11 @@
      "date": "2026-12-22",
      "rating": 4.5,
      "reviews": 4419
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.5,
+     "reviews": 4425
     }
    ]
   },
@@ -986,7 +1221,7 @@
     "Reservas confirmadas que no se cumplen a la hora indicada."
    ],
    "rating": 3.6,
-   "reviews": 464,
+   "reviews": 463,
    "address": "4100 NW 26th St",
    "history": [
     {
@@ -998,6 +1233,11 @@
      "date": "2026-12-22",
      "rating": 3.6,
      "reviews": 464
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.6,
+     "reviews": 463
     }
    ]
   },
@@ -1009,7 +1249,7 @@
     "No devuelven el depósito o reclaman nafta y cargos después de devolver."
    ],
    "rating": 3.9,
-   "reviews": 1341,
+   "reviews": 1344,
    "address": "2185 NW 34th Ave",
    "history": [
     {
@@ -1021,6 +1261,11 @@
      "date": "2026-12-22",
      "rating": 3.9,
      "reviews": 1341
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.9,
+     "reviews": 1344
     }
    ]
   },
@@ -1045,6 +1290,11 @@
      "date": "2026-12-22",
      "rating": 4.2,
      "reviews": 318
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.2,
+     "reviews": 318
     }
    ]
   },
@@ -1052,7 +1302,7 @@
    "items": [],
    "note": "No tiene reseñas de 1 ni 2 estrellas.",
    "rating": 5.0,
-   "reviews": 44,
+   "reviews": 45,
    "address": "3921 NW 26th St",
    "history": [
     {
@@ -1064,6 +1314,11 @@
      "date": "2026-12-22",
      "rating": 5.0,
      "reviews": 44
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 5.0,
+     "reviews": 45
     }
    ]
   },
@@ -1075,13 +1330,18 @@
     "Cargos por limpieza o por devolución fuera de hora que el cliente no esperaba."
    ],
    "rating": 4.0,
-   "reviews": 4700,
+   "reviews": 4705,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.0,
      "reviews": 4700
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.0,
+     "reviews": 4705
     }
    ]
   },
@@ -1098,13 +1358,18 @@
    ],
    "note": "No tiene ficha propia en Miami: los datos son de su sucursal de Fort Lauderdale.",
    "rating": 4.1,
-   "reviews": 11869,
+   "reviews": 11882,
    "address": "3318 SW 2nd Ave, Fort Lauderdale",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.1,
      "reviews": 11869
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.1,
+     "reviews": 11882
     }
    ]
   },
@@ -1121,13 +1386,18 @@
    ],
    "note": "Muchas de sus reseñas negativas son de hace 1 a 5 años.",
    "rating": 3.3,
-   "reviews": 280,
+   "reviews": 281,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 3.3,
      "reviews": 280
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.3,
+     "reviews": 281
     }
    ]
   },
@@ -1140,13 +1410,18 @@
    ],
    "note": "Comparte dirección con AddCar y Hub Rent a Car.",
    "rating": 4.1,
-   "reviews": 760,
+   "reviews": 767,
    "address": "2301 NW 33rd Ave",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.1,
      "reviews": 760
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.1,
+     "reviews": 767
     }
    ]
   },
@@ -1159,13 +1434,18 @@
    ],
    "note": "En Google Maps la ficha aparece con un nombre cambiado (\"Dejar el auto acá\"), pero las reseñas son de Easirent / Drivemore.",
    "rating": 4.0,
-   "reviews": 4211,
+   "reviews": 4212,
    "address": "2101 NW 34th Ave",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.0,
      "reviews": 4211
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.0,
+     "reviews": 4212
     }
    ]
   },
@@ -1181,7 +1461,7 @@
     "Trato amable al principio y ninguna ayuda cuando hay un problema."
    ],
    "rating": 4.6,
-   "reviews": 275,
+   "reviews": 278,
    "address": "3939 NW 26th St",
    "history": [
     {
@@ -1193,6 +1473,11 @@
      "date": "2026-12-22",
      "rating": 4.6,
      "reviews": 275
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.6,
+     "reviews": 278
     }
    ]
   },
@@ -1200,7 +1485,7 @@
    "items": [],
    "note": "No tiene reseñas de 1 ni 2 estrellas.",
    "rating": 5.0,
-   "reviews": 122,
+   "reviews": 123,
    "address": "5001 NW 36th St, Miami Springs",
    "history": [
     {
@@ -1212,6 +1497,11 @@
      "date": "2026-12-22",
      "rating": 5.0,
      "reviews": 122
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 5.0,
+     "reviews": 123
     }
    ]
   },
@@ -1229,6 +1519,11 @@
    "history": [
     {
      "date": "2026-12-22",
+     "rating": 4.2,
+     "reviews": 2297
+    },
+    {
+     "date": "2026-12-28",
      "rating": 4.2,
      "reviews": 2297
     }
@@ -1250,6 +1545,11 @@
      "date": "2026-12-22",
      "rating": 1.2,
      "reviews": 132
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 1.2,
+     "reviews": 132
     }
    ]
   },
@@ -1261,13 +1561,18 @@
     "Autos con fallas mecánicas o desgaste, y atención desorganizada."
    ],
    "rating": 4.1,
-   "reviews": 12897,
+   "reviews": 12931,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 4.1,
      "reviews": 12897
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.1,
+     "reviews": 12931
     }
    ]
   },
@@ -1279,13 +1584,18 @@
     "Autos con muchos kilómetros, sucios o con daños (por ejemplo, el parabrisas rajado)."
    ],
    "rating": 3.5,
-   "reviews": 4799,
+   "reviews": 4808,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 3.5,
      "reviews": 4799
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.5,
+     "reviews": 4808
     }
    ]
   },
@@ -1297,7 +1607,7 @@
     "Personal maleducado o insistente, y el van que llega tarde o con la oficina ya cerrada."
    ],
    "rating": 4.1,
-   "reviews": 479,
+   "reviews": 485,
    "address": "2301 NW 33rd Ave",
    "history": [
     {
@@ -1309,6 +1619,11 @@
      "date": "2026-12-22",
      "rating": 4.1,
      "reviews": 479
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.1,
+     "reviews": 485
     }
    ]
   },
@@ -1328,6 +1643,11 @@
      "date": "2026-12-22",
      "rating": 1.8,
      "reviews": 63
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 1.8,
+     "reviews": 63
     }
    ]
   },
@@ -1339,7 +1659,7 @@
     "No respetan los vouchers de agencias o webs."
    ],
    "rating": 3.4,
-   "reviews": 673,
+   "reviews": 672,
    "address": "4111 NW 27th St",
    "history": [
     {
@@ -1351,6 +1671,11 @@
      "date": "2026-12-22",
      "rating": 3.4,
      "reviews": 673
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.4,
+     "reviews": 672
     }
    ]
   },
@@ -1362,13 +1687,18 @@
     "Trato poco amable y reservas de terceros (Travelocity) que no aceptan."
    ],
    "rating": 2.7,
-   "reviews": 1574,
+   "reviews": 1575,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
      "date": "2026-12-22",
      "rating": 2.7,
      "reviews": 1574
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 2.7,
+     "reviews": 1575
     }
    ]
   },
@@ -1380,7 +1710,7 @@
     "Cargos después de devolver (nafta, peajes), demoras para devolver el depósito y devoluciones de noche sin nadie."
    ],
    "rating": 3.8,
-   "reviews": 3798,
+   "reviews": 3807,
    "address": "4101 NW 28th St",
    "history": [
     {
@@ -1392,6 +1722,11 @@
      "date": "2026-12-22",
      "rating": 3.8,
      "reviews": 3798
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 3.8,
+     "reviews": 3807
     }
    ]
   },
@@ -1403,7 +1738,7 @@
     "Algunos casos de autos con fallas y trato poco amable del personal."
    ],
    "rating": 4.3,
-   "reviews": 12886,
+   "reviews": 12931,
    "address": "Rental Car Center, 3900 NW 25th St",
    "history": [
     {
@@ -1415,6 +1750,11 @@
      "date": "2026-12-22",
      "rating": 4.3,
      "reviews": 12886
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.3,
+     "reviews": 12931
     }
    ]
   },
@@ -1426,7 +1766,7 @@
     "Atención decepcionante ante los problemas."
    ],
    "rating": 4.8,
-   "reviews": 821,
+   "reviews": 823,
    "address": "3936 NW 27th St",
    "history": [
     {
@@ -1438,6 +1778,11 @@
      "date": "2026-12-22",
      "rating": 4.8,
      "reviews": 821
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.8,
+     "reviews": 823
     }
    ]
   },
@@ -1449,7 +1794,7 @@
     "Demoras para retirar el auto de noche."
    ],
    "rating": 4.0,
-   "reviews": 873,
+   "reviews": 876,
    "address": "4005 NW 28th St",
    "history": [
     {
@@ -1461,6 +1806,11 @@
      "date": "2026-12-22",
      "rating": 4.0,
      "reviews": 873
+    },
+    {
+     "date": "2026-12-28",
+     "rating": 4.0,
+     "reviews": 876
     }
    ]
   },
@@ -1478,6 +1828,11 @@
    "history": [
     {
      "date": "2026-12-22",
+     "rating": 3.6,
+     "reviews": 101
+    },
+    {
+     "date": "2026-12-28",
      "rating": 3.6,
      "reviews": 101
     }
@@ -1500,6 +1855,11 @@
     },
     {
      "date": "2026-12-22",
+     "rating": 4.9,
+     "reviews": 76
+    },
+    {
+     "date": "2026-12-28",
      "rating": 4.9,
      "reviews": 76
     }
