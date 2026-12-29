@@ -260,6 +260,18 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .alok{padding:10px 12px;border-radius:12px;background:var(--teal2);color:var(--teal-d);font-size:14px;margin:0 0 8px}
 .allr{font-size:13px;color:var(--mute);margin:0 0 8px}
 .tabbar .tL{display:none}
+.reps{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.rep .hd2{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.rep .rf{font-size:13px;font-weight:700;color:var(--teal-d);white-space:nowrap}
+.rep.due{border-color:#e9a23b;box-shadow:0 0 0 2px #f6d9a6 inset}
+.rsc{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}.rs{font-size:12.5px;font-weight:600;padding:5px 9px;border-radius:999px;background:var(--bg)}
+.rs.pasó{color:var(--mute);text-decoration:line-through}.rs.ya{background:#fdebc8;color:#8a5a00}.rs.luego{background:var(--teal2);color:var(--teal-d)}
+.rep .lst{margin:8px 0 0}.rw{font-size:13px!important;color:#8a5a00!important;margin-top:6px!important}
+.rmd{margin-top:10px}.rmd summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--teal-d)}
+.rmsg{margin-top:10px;background:var(--bg);border-radius:12px;padding:10px 12px}.rmsg b{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}.rmsg p{font-size:14px;margin:4px 0 8px!important}
+.rbt{display:flex;flex-wrap:wrap;gap:8px}.rbt a,.rbt button{font:inherit;font-size:13px;font-weight:700;padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--teal-d);text-decoration:none;cursor:pointer}
+.rc.rban{margin-bottom:12px;background:#fdf3e1;border-color:#f2d6a2}.rc.rban.ok{background:var(--teal2);border-color:transparent}
+.rall{margin-top:12px}.rall>summary{cursor:pointer;font-weight:700}.rall .reps{margin-top:12px}
+.repban{margin:0 0 14px;padding:10px 14px;border-radius:14px;background:#fdf3e1;border:1px solid #f2d6a2;font-size:14px;line-height:1.5}.repban button{font:inherit;font-weight:700;color:var(--teal-d);background:none;border:0;padding:0 0 0 4px;cursor:pointer}
 .rsec{margin:26px 0 0}.rsec>h2{margin:0 0 4px}.rsec>.sub{margin:0 0 12px}
 .rgrid{display:grid;gap:12px;grid-template-columns:1fr}
 .rc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px}
@@ -419,6 +431,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <section class="screen" id="s-hoy">
     <h1 id="hTitle">Cargando…</h1>
     <p class="sub" id="hSub"></p>
+    <div class="repban" id="repBan" hidden></div>
     <div class="hero" id="hero"></div>
     <h2 id="tTitle">Todos los precios</h2>
     <p class="sub" id="tSub" style="margin-top:-4px"></p>
@@ -896,11 +909,58 @@ function tarHtml(){
   h+=`<div class="rc" style="margin-top:12px;overflow-x:auto"><h3>Todas las categorías</h3><table class="rt mx"><thead><tr><th>Mes</th>${ks.map(([k,l])=>`<th>${esc(l)}</th>`).join("")}</tr></thead><tbody>${T.map((x,i)=>`<tr><td><b>${esc(cap(MES[x.m-1]).slice(0,3))}</b></td>${ks.map(([k])=>`<td class="${R[k][i].lvl>=4?"p":R[k][i].lvl<=2?"q":""}">${esc(usd(R[k][i].sug))}</td>`).join("")}</tr>`).join("")}</tbody></table><p class="note" style="margin:10px 0 0">Tarifa sugerida por día, sin impuestos. En naranja, temporada alta; en verde, meses flojos.</p></div>`;
   h+=`<div class="rc" style="margin-top:12px"><h3>Cómo usarlas</h3><ul class="lst"><li><b>Alquileres de 7 días o más:</b> bajá entre 10% y 15% por día. Es lo habitual en el mercado y te asegura el auto ocupado toda la semana.</li><li><b>Reservas con mucha anticipación:</b> en temporada alta no hace falta descuento; en septiembre y octubre sí conviene una promo para llenar antes.</li><li><b>Tu costo manda:</b> si algún número queda por debajo de lo que te cuesta el auto por día, ese mes no vale la pena ir a cantidad.</li></ul><p class="note" style="margin:10px 0 0">${esc(RECO.tarNote||"")}</p></div></div>`;
   return h}
+// ---- Repechaje de presupuestos ----
+const REPL={es:"Español",pt:"Portugués",en:"Inglés"};
+const isoAdd=(d,n)=>{const x=pd(d);x.setDate(x.getDate()+n);return x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0")+"-"+String(x.getDate()).padStart(2,"0")};
+const dDiff=d=>Math.round((pd(d)-pd(todayISO()))/864e5);
+function repList(){
+  return (RECO?.repechaje||[]).filter(e=>dDiff(e.to)>=0).map(e=>{
+    const sends=(e.env||[21,7]).map(n=>{const d=isoAdd(e.from,-n),k=dDiff(d);return {n,d,k,st:k<0?"pasó":k<=6?"ya":"luego"}});
+    const next=sends.find(x=>x.k>=0),now=sends.find(x=>x.st==="ya"),late=!next&&dDiff(e.from)>0;
+    return {...e,sends,next,now,late,faltan:dDiff(e.from)}}).sort((a,b)=>a.from<b.from?-1:1)}
+function repDue(){return repList().filter(e=>e.now||e.late)}
+function repIcs(evs){
+  const z=n=>String(n).padStart(2,"0"),t=new Date(),st=t.getUTCFullYear()+z(t.getUTCMonth()+1)+z(t.getUTCDate())+"T"+z(t.getUTCHours())+z(t.getUTCMinutes())+"00Z";
+  const q=x=>String(x).replace(/\\/g,"\\\\").replace(/([,;])/g,"\\$1").replace(/\n/g,"\\n");
+  let o=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Loop Precios//Repechaje//ES","CALSCALE:GREGORIAN"];
+  for(const e of evs)for(const x of e.sends){if(x.k<0)continue;const d=x.d.replace(/-/g,"");
+    o.push("BEGIN:VEVENT","UID:rep-"+e.id+"-"+d+"@loop-precios","DTSTAMP:"+st,"DTSTART:"+d+"T100000","DTEND:"+d+"T101500",
+      "SUMMARY:"+q("Repechaje Loop: "+e.t+" ("+x.n+" días antes)"),
+      "DESCRIPTION:"+q("Escribiles a los que pidieron presupuesto para "+e.t+" ("+e.d+") y no reservaron. El mensaje está en la app: Recomendaciones > Repechaje de presupuestos."),
+      "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+q("Repechaje: "+e.t),"TRIGGER:-PT0M","END:VALARM","END:VEVENT")}
+  o.push("END:VCALENDAR");
+  const b=new Blob([o.join("\r\n")],{type:"text/calendar;charset=utf-8"}),a=document.createElement("a");
+  a.href=URL.createObjectURL(b);a.download=(evs.length===1?"repechaje-"+evs[0].id:"repechajes-loop")+".ics";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500)}
+function repOcu(e){if(e.id!=="ene")return"";const M=ocuEff().meses["2027-01"];return M&&M.q2!=null?`Tu ocupación de la segunda quincena de enero está en ${M.q2}% (al ${fdate(M.fecha)}).`:""}
+function repCard(e,big){
+  const chip=x=>`<span class="rs ${x.st}">${x.st==="pasó"?"":"📣 "}${esc(fsh(x.d))} · ${x.n} días antes${x.st==="pasó"?" (ya pasó)":x.k===0?" · hoy":x.st==="ya"?` · en ${x.k} día${x.k>1?"s":""}`:""}</span>`;
+  const msgs=["es","pt","en"].filter(l=>e[l]).map(l=>{const m=e[l];return `<div class="rmsg"><b>${REPL[l]}</b><p>${esc(m.m)}</p><div class="rbt"><a href="https://wa.me/?text=${encodeURIComponent(m.m)}" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:?subject=${encodeURIComponent(m.s)}&body=${encodeURIComponent(m.m)}">Mail</a><button type="button" data-rcp="${e.id}|${l}">Copiar</button></div></div>`}).join("");
+  const oc=repOcu(e);
+  return `<div class="rc rep ${e.now||e.late?"due":""}"><div class="hd2"><b>${esc(e.t)}</b><span class="rf">${e.faltan>0?`faltan ${e.faltan} días`:"en curso"}</span></div>
+  <p class="m">${esc(e.d)} · ${esc(e.mk)}</p>
+  ${e.late?`<p class="rw">Ya pasaron las fechas ideales de envío, pero todavía estás a tiempo: mandalo esta semana.</p>`:""}
+  <div class="rsc">${e.sends.map(chip).join("")}</div>
+  ${big?`<ul class="lst">${oc?`<li><b>${esc(oc)}</b></li>`:""}${(e.tips||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+  <details class="rmd"${big&&(e.now||e.late)?" open":""}><summary>Mensaje para mandar</summary>${msgs}<p class="note" style="margin:6px 0 0">Reemplazá [nombre] antes de mandarlo. WhatsApp abre el mensaje escrito y vos elegís el contacto o tu lista de difusión.</p></details>
+  <div class="rbt" style="margin-top:10px"><button type="button" data-rics="${e.id}">📅 Agregar los avisos a mi calendario</button></div></div>`}
+function repHtml(){
+  const L=repList();if(!L.length)return"";const due=L.filter(e=>e.now||e.late),top=L.slice(0,3),rest=L.slice(3);
+  let h=`<div class="rsec" style="margin-top:8px" id="repSec"><h2>Repechaje de presupuestos</h2><p class="sub">Cuándo volver a escribirles a los que pidieron presupuesto y no reservaron, antes de cada fecha clave. Te propongo un aviso a 3 semanas y otro a 1 semana (en las fechas más fuertes, también a 45 días).</p>`;
+  h+=due.length?`<div class="rc rban">📣 <b>Esta semana:</b> ${due.map(e=>esc(e.t)+(e.now?` (mandalo ${e.now.k===0?"hoy":"el "+esc(fsh(e.now.d))})`:" (mandalo cuanto antes)")).join(" · ")}</div>`:`<div class="rc rban ok">Esta semana no toca ningún repechaje. El próximo es ${esc(L.find(e=>e.next)?.t||L[0].t)}${L.find(e=>e.next)?" el "+esc(fsh(L.find(e=>e.next).next.d)):""}.</div>`;
+  h+=`<div class="reps">${top.map((e,i)=>repCard(e,true)).join("")}</div>`;
+  if(rest.length)h+=`<details class="rc rall"><summary>Ver el resto del año (${rest.length} fechas)</summary><div class="reps">${rest.map(e=>repCard(e,true)).join("")}</div></details>`;
+  h+=`<div class="rbt" style="margin-top:12px"><button type="button" data-rics="*">📅 Agregar todos los avisos del año a mi calendario</button></div><p class="note" style="margin:8px 0 0">El calendario de tu celular te avisa a las 10 de la mañana del día de cada envío, aunque no abras la app. Tu lista de clientes no pasa por la app (es pública): queda en tu sistema o tu planilla.</p></div>`;
+  return h}
+function repBind(box){box.querySelectorAll("[data-rics]").forEach(b=>b.onclick=()=>{const L=repList();repIcs(b.dataset.rics==="*"?L:L.filter(e=>e.id===b.dataset.rics))});
+  box.querySelectorAll("[data-rcp]").forEach(b=>b.onclick=()=>{const [id,l]=b.dataset.rcp.split("|"),e=repList().find(x=>x.id===id);if(!e)return;const t=e[l].m;(navigator.clipboard?.writeText(t)||Promise.reject()).then(()=>{b.textContent="¡Copiado!";setTimeout(()=>b.textContent="Copiar",1800)}).catch(()=>{prompt("Copiá el mensaje:",t)})})}
+function renderRepBan(){const el=$("repBan");if(!el)return;const D=RECO?repDue():[];if(!D.length){el.hidden=true;return}
+  el.hidden=false;el.innerHTML=`📣 <b>Repechaje esta semana:</b> ${D.map(e=>esc(e.t)).join(" · ")} <button type="button" id="repGo">Ver el mensaje ›</button>`;
+  $("repGo").onclick=()=>{setView("rec");setTimeout(()=>$("repSec")?.scrollIntoView({behavior:"smooth"}),80)}}
 function renderRec(){
   if(!RECO){$("recBox").innerHTML=`<p class="empty">Cargando…</p>`;return}
   const E=recoEntries();if(recI>=E.length)recI=-1;const lf=latest()?.search?.from,d0=Math.max(0,E.findIndex(x=>x.kind==="diaria"||x.search.from===lf));const e=recI<0?(E[d0]||cal[cal.length-1]):E[recI];const rows=e?recoCalc(e):[];
   const d=e?pd(e.search.from):new Date(),mo=d.getMonth()+1,M=RECO.months.find(x=>x.m===mo);
-  let h="";
+  let h=repHtml();
   // 1. Estrategias
   h+=`<div class="rsec" style="margin-top:8px"><h2>¿Precio o cantidad?</h2><p class="sub">Elegí una fecha. Comparo tu tarifa con las rentadoras de KAYAK de buena reputación (★ 4,0 o más y al menos 100 reseñas), con impuestos incluidos para que sea parejo. Las tarifas sugeridas son las de tu web, sin impuestos.</p>
   <div class="chips" id="recDates" style="margin:0 0 12px;padding:2px 0">${E.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${(recI<0?d0:recI)===i}">${esc(fsh(x.search.from))}${x.kind==="diaria"||x.search.from===lf?" · del día":""}</button>`).join("")}</div>
@@ -927,7 +987,7 @@ function renderRec(){
   // 5. Lo que falta
   h+=`<div class="rsec"><h2>Información que nos falta</h2><p class="sub">Con esto las recomendaciones pueden ser mucho más precisas.</p><div class="rc"><ul class="lst q">${RECO.missing.map(x=>`<li><b>${esc(x.t)}</b>${esc(x.d)}</li>`).join("")}</ul></div></div>`;
   h+=`<p class="note" style="margin-top:18px">Fuentes: Greater Miami Convention & Visitors Bureau (visitantes 2025), aeropuerto y puerto de Miami, sitios oficiales de cada evento, calendarios escolares y reseñas de Google Maps. Actualizado el ${esc(fdate(RECO.updated))}.</p>`;
-  $("recBox").innerHTML=h;
+  $("recBox").innerHTML=h;repBind($("recBox"));
   $("recDates").onclick=ev=>{const b=ev.target.closest("[data-i]");if(!b)return;recI=+b.dataset.i;renderRec()};
   const tc=$("tarCats");if(tc)tc.onclick=ev=>{const b=ev.target.closest("[data-tk]");if(!b)return;tarK=b.dataset.tk;const y=scrollY;renderRec();scrollTo(0,y)};
 }
@@ -1032,7 +1092,7 @@ function renderAg(){
 }
 
 fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  fetch("recos.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){RECO=j;if(snaps.length)renderRec()}}).catch(()=>{});
+  fetch("recos.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){RECO=j;renderRepBan();if(snaps.length)renderRec()}}).catch(()=>{});
   fetch("ocupacion.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){OCU=j;if(snaps.length)renderRec()}}).catch(()=>{});
   fetch("promos.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){PRO=j;if(snaps.length){renderPromo();if(agN!=null)renderAg()}}}).catch(()=>{});
   fetch("alerts.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){ALR=j;renderAlerts()}}).catch(()=>{});

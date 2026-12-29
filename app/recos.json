@@ -272,5 +272,282 @@
    "pct": 30
   }
  ],
- "tarNote": "Método: para cada mes junto todas las búsquedas del calendario (KAYAK y webs), me quedo con las rentadoras de buena reputación (★ 4,0 o más y al menos 100 reseñas) cuando hay suficientes, descarto ofertas de menos de $20 que no parecen reales y suavizo los saltos con el patrón de temporada de Miami. Según la demanda del mes, la tarifa sugerida se ubica más cerca del lado barato (meses flojos, para llenar) o del lado caro (temporada alta, para ganar más por auto). Con tu ★ 5,0 podés estar en el medio o arriba sin perder clientes. Además, una categoría más grande nunca queda sugerida por debajo de una más chica."
+ "tarNote": "Método: para cada mes junto todas las búsquedas del calendario (KAYAK y webs), me quedo con las rentadoras de buena reputación (★ 4,0 o más y al menos 100 reseñas) cuando hay suficientes, descarto ofertas de menos de $20 que no parecen reales y suavizo los saltos con el patrón de temporada de Miami. Según la demanda del mes, la tarifa sugerida se ubica más cerca del lado barato (meses flojos, para llenar) o del lado caro (temporada alta, para ganar más por auto). Con tu ★ 5,0 podés estar en el medio o arriba sin perder clientes. Además, una categoría más grande nunca queda sugerida por debajo de una más chica.",
+ "repechaje": [
+  {
+   "id": "ene",
+   "t": "Segunda mitad de enero",
+   "from": "2027-01-08",
+   "to": "2027-01-31",
+   "d": "8 al 31 de enero",
+   "env": [
+    14,
+    7
+   ],
+   "mk": "Sudamericanos de vacaciones y escapadas de frío de EE.UU. y Canadá",
+   "tips": [
+    "Después del 8 la ocupación baja fuerte: es la fecha donde más rinde volver a escribir.",
+    "Si hace falta, ofrecé un beneficio concreto (un día gratis en alquileres de 7 días o más, o un upgrade) en vez de bajar la tarifa de todos.",
+    "Priorizá a los que pidieron presupuesto para enero y no reservaron."
+   ],
+   "es": {
+    "s": "Tu auto en Miami para enero",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Vimos que habías pedido un presupuesto para Miami. Si viajás en la segunda mitad de enero todavía tenemos autos disponibles y te podemos armar una propuesta especial. ¿Querés que lo veamos? Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "pt": {
+    "s": "Seu carro em Miami em janeiro",
+    "m": "Olá [nome]! Aqui é a Loop Rent a Car, em Miami. Vimos que você pediu um orçamento. Se vai viajar na segunda quinzena de janeiro, ainda temos carros disponíveis e podemos montar uma proposta especial. Quer que a gente veja? Retirada rápida a poucos minutos do aeroporto de Miami."
+   }
+  },
+  {
+   "id": "carnaval",
+   "t": "Carnaval",
+   "from": "2027-02-06",
+   "to": "2027-02-09",
+   "d": "6 al 9 de febrero",
+   "env": [
+    21,
+    7
+   ],
+   "mk": "Brasileños y argentinos (feriado largo)",
+   "tips": [
+    "Es el feriado más viajero de Brasil: mandá el mensaje también en portugués.",
+    "Cae pegado al Boat Show (10 al 14), así que conviene ofrecer extender la reserva hasta el 15.",
+    "No hace falta descuento: el argumento es asegurarse el auto antes de que se agoten."
+   ],
+   "es": {
+    "s": "Carnaval en Miami: asegurá tu auto",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para Carnaval (6 al 9 de febrero) Miami se llena y los autos se reservan rápido. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "pt": {
+    "s": "Carnaval em Miami: garanta seu carro",
+    "m": "Olá [nome]! Aqui é a Loop Rent a Car, em Miami. No Carnaval (6 a 9 de fevereiro) a cidade lota e os carros acabam rápido. Seu orçamento continua disponível: se quiser, confirmamos hoje e você garante o carro. Retirada rápida a poucos minutos do aeroporto de Miami."
+   }
+  },
+  {
+   "id": "boat",
+   "t": "Boat Show",
+   "from": "2027-02-10",
+   "to": "2027-02-15",
+   "d": "10 al 14 de febrero (y Presidents' Day el 15)",
+   "env": [
+    21,
+    7
+   ],
+   "mk": "Compradores de alto poder adquisitivo y turismo de invierno de EE.UU.",
+   "tips": [
+    "Sube la demanda de SUV, Premium y convertibles: ofrecé esas categorías primero.",
+    "El lunes 15 es feriado en EE.UU.: proponé devolver el martes.",
+    "Buena fecha para mandarlo también en inglés a clientes de EE.UU."
+   ],
+   "es": {
+    "s": "Boat Show en Miami: tu auto listo",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para el Boat Show (10 al 14 de febrero) los autos se están reservando rápido, sobre todo SUV y Premium. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "en": {
+    "s": "Miami Boat Show: your car is ready",
+    "m": "Hi [name]! This is Loop Rent a Car in Miami. Cars are booking fast for the Boat Show (February 10-14), especially SUVs and premium models. Your quote is still available: reply and we'll lock in your car today. Quick pickup minutes from Miami airport."
+   }
+  },
+  {
+   "id": "ssanta",
+   "t": "Semana Santa + Ultra + Miami Open",
+   "from": "2027-03-21",
+   "to": "2027-03-28",
+   "d": "21 al 28 de marzo",
+   "env": [
+    45,
+    21,
+    7
+   ],
+   "mk": "Toda Latinoamérica, spring break de EE.UU. y público de los eventos",
+   "tips": [
+    "Es la semana más fuerte del año: no regales precio, el argumento es reservar ya.",
+    "Las familias buscan minivan y SUV grande: ofrecelas en el mensaje.",
+    "Mandá el primer aviso con mucha anticipación: muchos latinos reservan con 1 o 2 meses."
+   ],
+   "es": {
+    "s": "Semana Santa en Miami: reservá antes de que se agoten",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para Semana Santa (21 al 28 de marzo) Miami tiene su semana más fuerte del año y los autos se agotan, sobre todo minivans y SUV. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "pt": {
+    "s": "Semana Santa em Miami: reserve antes que acabe",
+    "m": "Olá [nome]! Aqui é a Loop Rent a Car, em Miami. Na Semana Santa (21 a 28 de março) Miami tem a semana mais cheia do ano e os carros acabam, principalmente minivans e SUVs. Seu orçamento continua disponível: se quiser, confirmamos hoje. Retirada rápida a poucos minutos do aeroporto de Miami."
+   }
+  },
+  {
+   "id": "f1",
+   "t": "Fórmula 1 Miami",
+   "from": "2027-04-30",
+   "to": "2027-05-02",
+   "d": "30 de abril al 2 de mayo",
+   "env": [
+    21,
+    7
+   ],
+   "mk": "Público internacional del Gran Premio",
+   "tips": [
+    "El público de la F1 busca autos lindos: Premium y convertibles primero.",
+    "Ofrecé llegar el jueves 29 para evitar el pico de retiros del viernes."
+   ],
+   "es": {
+    "s": "Fórmula 1 en Miami: tu auto asegurado",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para la Fórmula 1 (30 de abril al 2 de mayo) la demanda de autos se dispara. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "en": {
+    "s": "Miami Grand Prix: secure your car",
+    "m": "Hi [name]! This is Loop Rent a Car in Miami. Car demand spikes for the Miami Grand Prix (April 30 - May 2). Your quote is still available: reply and we'll lock in your car today. Quick pickup minutes from Miami airport."
+   }
+  },
+  {
+   "id": "memorial",
+   "t": "Memorial Day",
+   "from": "2027-05-28",
+   "to": "2027-05-31",
+   "d": "28 al 31 de mayo",
+   "env": [
+    21,
+    7
+   ],
+   "mk": "Turismo doméstico de EE.UU. (fin de semana largo)",
+   "tips": [
+    "Es sobre todo público de EE.UU.: mandalo en inglés.",
+    "Fin de semana largo: proponé retiro el viernes y devolución el lunes."
+   ],
+   "es": {
+    "s": "Fin de semana largo en Miami",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para el fin de semana largo de Memorial Day (28 al 31 de mayo) todavía tenemos autos disponibles. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "en": {
+    "s": "Memorial Day weekend in Miami",
+    "m": "Hi [name]! This is Loop Rent a Car in Miami. We still have cars for Memorial Day weekend (May 28-31). Your quote is still available: reply and we'll confirm it today. Quick pickup minutes from Miami airport."
+   }
+  },
+  {
+   "id": "julio4",
+   "t": "4 de julio",
+   "from": "2027-07-02",
+   "to": "2027-07-05",
+   "d": "2 al 5 de julio",
+   "env": [
+    21,
+    7
+   ],
+   "mk": "Turismo doméstico de EE.UU.",
+   "tips": [
+    "Mandalo en inglés a clientes de EE.UU.",
+    "Se junta con el arranque de las vacaciones de invierno del sur: aprovechá para el mismo mensaje en español."
+   ],
+   "es": {
+    "s": "4 de julio en Miami",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para el fin de semana largo del 4 de julio (2 al 5 de julio) los autos se están reservando. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "en": {
+    "s": "4th of July weekend in Miami",
+    "m": "Hi [name]! This is Loop Rent a Car in Miami. Cars are booking up for the 4th of July weekend (July 2-5). Your quote is still available: reply and we'll lock in your car today. Quick pickup minutes from Miami airport."
+   }
+  },
+  {
+   "id": "invierno",
+   "t": "Vacaciones de invierno (Argentina y Brasil)",
+   "from": "2027-07-10",
+   "to": "2027-07-31",
+   "d": "10 al 31 de julio",
+   "env": [
+    45,
+    21
+   ],
+   "mk": "Familias argentinas y brasileñas, alquileres largos",
+   "tips": [
+    "Las familias planifican con tiempo: el primer aviso a 45 días es el más importante.",
+    "Son alquileres de 7 a 15 días: ofrecé tarifa semanal y minivans.",
+    "Mandalo en español y en portugués."
+   ],
+   "es": {
+    "s": "Vacaciones de julio en Miami: tu auto",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para las vacaciones de invierno (10 al 31 de julio) las minivans y SUV se reservan con tiempo. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Para alquileres de una semana o más te armamos una tarifa especial. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "pt": {
+    "s": "Férias de julho em Miami: seu carro",
+    "m": "Olá [nome]! Aqui é a Loop Rent a Car, em Miami. Para as férias de julho (10 a 31 de julho) as minivans e SUVs são reservadas com antecedência. Seu orçamento continua disponível e, para aluguéis de uma semana ou mais, fazemos uma tarifa especial. Retirada rápida a poucos minutos do aeroporto de Miami."
+   }
+  },
+  {
+   "id": "thanks",
+   "t": "Thanksgiving y Black Friday",
+   "from": "2027-11-24",
+   "to": "2027-11-29",
+   "d": "24 al 29 de noviembre",
+   "env": [
+    21,
+    7
+   ],
+   "mk": "EE.UU. y compradores de Black Friday (muchos brasileños)",
+   "tips": [
+    "Los brasileños viajan a comprar: mandalo también en portugués y mencioná el espacio para valijas.",
+    "Para clientes de EE.UU., en inglés."
+   ],
+   "es": {
+    "s": "Black Friday en Miami: tu auto",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para Thanksgiving y Black Friday (24 al 29 de noviembre) los autos se reservan rápido. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Tenemos SUV con lugar de sobra para las compras. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "pt": {
+    "s": "Black Friday em Miami: seu carro",
+    "m": "Olá [nome]! Aqui é a Loop Rent a Car, em Miami. Para o Black Friday (24 a 29 de novembro) os carros acabam rápido, e temos SUVs com bastante espaço para as compras. Seu orçamento continua disponível: se quiser, confirmamos hoje. Retirada rápida a poucos minutos do aeroporto de Miami."
+   },
+   "en": {
+    "s": "Thanksgiving in Miami: your car",
+    "m": "Hi [name]! This is Loop Rent a Car in Miami. Cars book fast for Thanksgiving and Black Friday (November 24-29). Your quote is still available: reply and we'll confirm it today. Quick pickup minutes from Miami airport."
+   }
+  },
+  {
+   "id": "basel",
+   "t": "Art Basel y Miami Art Week",
+   "from": "2027-12-01",
+   "to": "2027-12-06",
+   "d": "1 al 6 de diciembre",
+   "env": [
+    21,
+    7
+   ],
+   "mk": "Público internacional de alto poder adquisitivo",
+   "tips": [
+    "Premium y convertibles son lo más buscado.",
+    "Mandalo en inglés y en español."
+   ],
+   "es": {
+    "s": "Art Basel en Miami: tu auto",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para Art Basel (primera semana de diciembre) la demanda de autos, sobre todo Premium, es muy alta. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "en": {
+    "s": "Art Basel Miami: your car",
+    "m": "Hi [name]! This is Loop Rent a Car in Miami. Demand is very high during Art Basel week (early December), especially for premium cars. Your quote is still available: reply and we'll lock it in today. Quick pickup minutes from Miami airport."
+   }
+  },
+  {
+   "id": "navidad",
+   "t": "Navidad y Año Nuevo",
+   "from": "2027-12-19",
+   "to": "2028-01-03",
+   "d": "19 de diciembre al 3 de enero",
+   "env": [
+    45,
+    21,
+    7
+   ],
+   "mk": "Familias latinas y de EE.UU.; la fecha más cara del año",
+   "tips": [
+    "Es la fecha más cara del año: el mensaje es reservar con tiempo, no descuento.",
+    "El primer aviso a 45 días llega cuando muchos sacan los pasajes."
+   ],
+   "es": {
+    "s": "Fiestas en Miami: reservá tu auto con tiempo",
+    "m": "Hola [nombre]! Te escribimos de Loop Rent a Car. Para las fiestas (19 de diciembre al 3 de enero) es la fecha de más demanda del año y conviene reservar con tiempo. Tu presupuesto sigue disponible: si querés lo confirmamos hoy y te asegurás el auto. Retiro rápido a minutos del aeropuerto de Miami."
+   },
+   "pt": {
+    "s": "Festas em Miami: reserve seu carro",
+    "m": "Olá [nome]! Aqui é a Loop Rent a Car, em Miami. Nas festas de fim de ano (19 de dezembro a 3 de janeiro) a procura é a maior do ano e vale reservar com antecedência. Seu orçamento continua disponível: se quiser, confirmamos hoje. Retirada rápida a poucos minutos do aeroporto de Miami."
+   }
+  }
+ ]
 }
