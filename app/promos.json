@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-29",
  "src": "Biblioteca de anuncios de Meta (Facebook e Instagram)",
  "ag": {
   "Loop Rent a Car": {
    "page": "Loop Rent a Car (@loop.rentacar · Instagram @loop.rental)",
    "id": "107513962270868",
-   "n": 32,
+   "n": 47,
    "items": [
     {
-     "since": "2026-12-20",
-     "t": "40% OFF en todos los vehículos, con seguro y peajes bonificados."
+     "since": "2026-12-24",
+     "t": "Enero: \"ya tenés los pasajes, solo falta el auto\"; reservá con anticipación con 40% OFF, seguro y peajes incluidos."
     },
     {
-     "since": "2026-12-18",
-     "t": "Código COLOMBIA con descuento exclusivo en la reserva (campaña con testimonio de clienta)."
+     "since": "2026-12-23",
+     "t": "40% OFF en todos los vehículos, con seguro y peajes bonificados."
     },
     {
      "since": "2026-12-21",
      "t": "40% OFF para Miami y Orlando: playas, parques o compras; Sedán, SUV, Minivan o Convertible."
     },
     {
-     "since": "2026-10-06",
-     "t": "\"Mejor agencia de renta de autos en Miami 2026\" y más de 1.300 reseñas de 5 estrellas."
+     "since": "2026-12-18",
+     "t": "Código COLOMBIA con descuento exclusivo en la reserva (campaña con testimonio de clienta)."
     },
     {
-     "since": "2026-04-23",
-     "t": "Campaña con Pampita: autos listos al llegar, sin demoras y tarifas claras."
+     "since": "2026-10-06",
+     "t": "\"Mejor agencia de renta de autos en Miami 2026\" y más de 1.300 reseñas de 5 estrellas."
     }
    ],
    "tags": [
     "40% OFF",
     "Seguro y peajes incluidos",
     "Código de descuento",
-    "Influencers",
+    "Testimonios",
     "Premio / reseñas"
    ]
   },
@@ -67,7 +67,7 @@
   "Rent Smart": {
    "page": "Rent Smart Car Rental (@rentsmartrac)",
    "id": "167766520428011",
-   "n": 17,
+   "n": 18,
    "items": [
     {
      "since": "2026-11-16",
@@ -79,7 +79,7 @@
     },
     {
      "since": "2026-10-04",
-     "t": "Influencers con código de descuento: firmás y manejás en 5 minutos."
+     "t": "Influencers con código propio de 25% de descuento; firmás y manejás en 5 minutos."
     },
     {
      "since": "2026-07-05",
@@ -89,32 +89,16 @@
    "tags": [
     "Entrega en la terminal",
     "Precio final garantizado",
-    "Influencers con código"
+    "Código 25% OFF (influencers)"
    ]
   },
   "Fox": {
    "page": "Fox Rent A Car USA (@foxrentacarusa)",
    "id": "620527874487382",
-   "n": 41,
-   "items": [
-    {
-     "since": "2026-12-16",
-     "t": "Reservá directo con Fox: compará tarifas y gastá menos en el auto y más en el viaje (en inglés, para EE.UU.)."
-    },
-    {
-     "since": "2026-11-12",
-     "t": "Ofertas para las fiestas de fin de año."
-    },
-    {
-     "since": "2026-09-02",
-     "t": "Autos y SUV económicos para vacaciones en familia y escapadas de fin de semana."
-    }
-   ],
-   "tags": [
-    "Precio bajo",
-    "En inglés / EE.UU.",
-    "Reserva directa"
-   ]
+   "n": 0,
+   "items": [],
+   "tags": [],
+   "note": "Cortó la pauta: el 23/12 tenía 41 anuncios activos."
   },
   "NU Car": {
    "page": "NÜ Car Rentals (@nucarrentalsusa)",
@@ -138,19 +122,19 @@
   "Clubs Car Rental": {
    "page": "Clubs Car Rental (@clubscarental)",
    "id": "1414720162105807",
-   "n": 5,
+   "n": 7,
    "items": [
     {
-     "since": "2025-02-18",
-     "t": "$99 por semana: 7 días, millas ilimitadas, 2 conductores y wifi + GPS gratis (Miami, Orlando y Fort Lauderdale)."
+     "since": "2026-12-28",
+     "t": "Nueva campaña: $39,99 por día con cobertura LDW, millas ilimitadas y un conductor adicional (Miami, Orlando y Fort Lauderdale)."
     },
     {
-     "since": "2025-02-18",
-     "t": "$59,99 por día con millas ilimitadas, cobertura LDW y conductor adicional (sin peajes)."
+     "since": "2026-12-28",
+     "t": "Otra versión a $59,99 por día con millas ilimitadas, LDW y conductor adicional; aclara que no incluye peajes."
     }
    ],
    "tags": [
-    "$99/semana",
+    "Desde $39,99/día",
     "Seguro LDW incluido",
     "Conductor adicional gratis"
    ]
@@ -158,7 +142,7 @@
   "Drive A Rent a Car": {
    "page": "Drive A Rent a Car Miami (@drivearentacarmiami)",
    "id": "928911057214049",
-   "n": 41,
+   "n": 45,
    "items": [
     {
      "since": "2026-11-06",
@@ -250,7 +234,7 @@
   "National": {
    "page": "National Car Rental (@NationalCarRental)",
    "id": "86566515915",
-   "n": 180,
+   "n": 190,
    "items": [
     {
      "since": "2026-12-16",
@@ -270,17 +254,10 @@
   "Dollar": {
    "page": "Dollar Car Rental (@DollarCarRental)",
    "id": "205960969420748",
-   "n": 12,
-   "items": [
-    {
-     "since": "2026-11-19",
-     "t": "Fiestas: reservando directo y pagando ahora, hasta 15% OFF."
-    }
-   ],
-   "tags": [
-    "Hasta 15% OFF prepago",
-    "Fiestas"
-   ]
+   "n": 0,
+   "items": [],
+   "tags": [],
+   "note": "Cortó la pauta: el 23/12 tenía 12 anuncios activos."
   },
   "Europcar": {
    "page": "Europcar (@europcar)",
@@ -345,32 +322,18 @@
    "page": "Enterprise Mobility (@enterprisemobility)",
    "id": "193830837357007",
    "country": "US",
-   "n": 7,
-   "items": [
-    {
-     "since": "2026-11-23",
-     "t": "Solo publicidad institucional para empresas (flotas y movilidad), sin ofertas para el viajero."
-    }
-   ],
-   "tags": [
-    "Empresas"
-   ],
-   "note": "Enterprise Rent-A-Car EE.UU. no tiene página propia que pautee; solo la marca corporativa."
+   "n": 0,
+   "items": [],
+   "tags": [],
+   "note": "Cortó la pauta: el 23/12 tenía 7 anuncios activos. Enterprise Rent-A-Car EE.UU. no tiene página propia que pautee; solo la marca corporativa."
   },
   "Mex Rent A Car": {
    "page": "Mex Rent A Car (@MexRentACar)",
    "id": "748490208507860",
-   "n": 1,
-   "items": [
-    {
-     "since": "2026-12-23",
-     "t": "Nueva oficina en el aeropuerto de Guadalajara (México); no apunta a Florida."
-    }
-   ],
-   "tags": [
-    "Aeropuerto"
-   ],
-   "note": "Su pauta es para México, no para Miami/Fort Lauderdale."
+   "n": 0,
+   "items": [],
+   "tags": [],
+   "note": "Cortó la pauta: el 23/12 tenía 1 anuncio activo. Su pauta es para México, no para Miami/Fort Lauderdale."
   },
   "Economy Rent a Car": {
    "page": "Economy Rent a Car (@EconomyRentaCar)",
@@ -474,7 +437,7 @@
   "Florida Premium Rentacar": {
    "page": "Florida Premium Rentacar",
    "id": "129777593548197",
-   "n": 17,
+   "n": 19,
    "items": [
     {
      "since": "2026-12-03",
@@ -503,22 +466,10 @@
   "Florida Rental Car": {
    "page": "Florida Rental Car (@Floridarentalcar)",
    "id": "1390813440954007",
-   "n": 17,
-   "items": [
-    {
-     "since": "2026-12-18",
-     "t": "En portugués: 30% de descuento en el próximo alquiler en Florida."
-    },
-    {
-     "since": "2026-11-12",
-     "t": "Remarketing a brasileños que ya cotizaron: vuelve a ofrecer el descuento."
-    }
-   ],
-   "tags": [
-    "30% OFF",
-    "Brasil / portugués",
-    "Remarketing"
-   ]
+   "n": 0,
+   "items": [],
+   "tags": [],
+   "note": "Cortó la pauta: el 23/12 tenía 17 anuncios activos."
   },
   "Inter cars rentals": {
    "page": "Inter Cars Rentals (@InterCarsRental)",
@@ -531,7 +482,7 @@
     },
     {
      "since": "2026-12-07",
-     "t": "Enero/febrero: la misma Carnival, 7 días por US$663 con impuestos."
+     "t": "Marzo: 10 días de sedán (Nissan Sentra o similar) por US$578 con impuestos; se reserva con el 10% (US$58)."
     },
     {
      "since": "2026-12-08",
@@ -595,12 +546,12 @@
    "n": 2,
    "items": [
     {
-     "since": "2026-12-19",
-     "t": "Vacaciones en Florida: alquilar es rápido y simple."
+     "since": "2026-12-28",
+     "t": "Nueva: playa en pareja, parques con amigos o compras en familia; recorré Florida tranquilo y te entregan el auto al llegar."
     },
     {
-     "since": "2026-12-17",
-     "t": "Planes de playa, parques o compras; te entregan el auto directo al llegar."
+     "since": "2026-12-19",
+     "t": "Vacaciones en Florida: alquilar es rápido y simple."
     }
    ],
    "tags": [
@@ -791,31 +742,31 @@
  "ins": [
   {
    "t": "Descuentos",
-   "x": "El descuento más alto pautado es el tuyo (40% OFF). Después vienen Florida Rental Car (30%, para brasileños), Avis, Hertz y Economy (hasta 25%) y Dollar (15%). Las cadenas lo atan a pagar por adelantado."
+   "x": "El descuento más alto pautado sigue siendo el tuyo (40% OFF). Después vienen Avis, Hertz, Economy y el código de influencers de Rent Smart (25%). Florida Rental Car (30% para brasileños) y Dollar (15%) cortaron su pauta esta semana."
   },
   {
    "t": "Precio “desde”",
-   "x": "Los ganchos de precio son muy bajos: Super Nice desde $9 por día, Drive A desde $19,99, Florida Premium desde $50 y Avis con SUVs desde $55 para socios AARP. Clubs pauta $99 por semana."
+   "x": "Los ganchos de precio son muy bajos: Super Nice desde $9 por día, Drive A desde $19,99, Clubs desde $39,99 con seguro LDW incluido (campaña nueva del 28/12), Florida Premium desde $50 y Avis con SUVs desde $55 para socios AARP."
   },
   {
    "t": "Precio final claro",
-   "x": "Inter Cars y MIA Auto muestran el precio total con impuestos y seguro (por ejemplo, una Kia Carnival de 8 plazas por 7 días a US$614 en Semana Santa). Es una forma de diferenciarse de los “desde” que después suben."
+   "x": "Inter Cars y MIA Auto muestran el precio total con impuestos y seguro (por ejemplo, una Kia Carnival de 8 plazas por 7 días a US$614 en Semana Santa, o 10 días de sedán en marzo a US$578). Rent Smart insiste con \"lo que ves es lo que pagás\"."
   },
   {
    "t": "Sin depósito",
-   "x": "Super Nice (sin pagar inicial) e Inter Cars (sin depósito) lo usan como argumento central; Drive A te deja reservar con $50 de seña."
+   "x": "Super Nice (sin pagar inicial) e Inter Cars (reservás con el 10%) lo usan como argumento central; Drive A te deja reservar con $50 de seña."
   },
   {
    "t": "Influencers y testimonios",
-   "x": "Loop (Pampita, Nidia), Rent Smart (códigos de influencers) e Inter Cars (influencer argentina) apuestan a caras conocidas del público latino."
+   "x": "Loop (Nidia, código COLOMBIA), Rent Smart (códigos de influencers) e Inter Cars (influencer argentina) apuestan a caras conocidas y clientes reales del público latino."
   },
   {
    "t": "Idiomas y mercados",
-   "x": "Florida Rental Car pauta solo en portugués para Brasil y Drive A en español, inglés y portugués. Fox, Dynasty y Prestige pautan en inglés. La mayoría de las locales apunta al público hispano."
+   "x": "Drive A pauta en español, inglés y portugués. Dynasty y Prestige pautan en inglés. La mayoría de las locales apunta al público hispano."
   },
   {
    "t": "Quiénes no pautan",
-   "x": "De las 77 rentadoras de la app, solo 21 tienen anuncios activos. Budget, Alamo, Thrifty, Payless, Advantage, Ace, Sixt Miami y casi todas las locales chicas no tienen campañas hoy."
+   "x": "De las 77 rentadoras de la app, 16 tienen anuncios activos para Miami. Esta semana cortaron Fox, Dollar, Florida Rental Car, Enterprise y Mex. Budget, Alamo, Thrifty, Payless, Advantage, Ace, Sixt Miami y casi todas las locales chicas siguen sin campañas."
   }
  ]
 }

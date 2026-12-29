@@ -90,6 +90,8 @@ fechas de 3 días o más), y Google de todas las rentadoras.
 - Las de `"nf": 1` no tienen página identificada: una vez por mes probar buscarlas en el buscador de la biblioteca
   (foco en el campo "Buscar por palabra clave o anunciante" con JS, escribir el nombre, esperar 4 s, leer
   `[role=option]`; el id de la página es el primer número de 6 a 20 dígitos del outerHTML de la opción).
+- Ojo: en facebook.com el localStorage se borra al navegar; guardar la función de lectura en `sessionStorage` y llamarla con `await eval(sessionStorage.__pe)('Nombre')`.
+- Las `nf` revisadas el 29/12/2026 sin resultado útil: Elite (solo pauta su sucursal de Houston), Drive365 (el anunciante es de Kentucky), NextCar (el que aparece es una concesionaria).
 - Revisar `ins` (lo que más se repite) si cambió algo importante, y poner `updated` = HOY.
 - Las cadenas grandes llevan `"country": "US"` para ver solo lo que pautan en EE.UU.
 
