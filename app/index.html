@@ -1195,6 +1195,13 @@ function renderAg(){
   let note=me?cfg.loopNote:(lw?.x?.direct?.note||findAg(s,n)?.direct?.note);
   if(note)note=String(note).replace(/^(\(dato anterior[^)]*\)\s*)+/,"");
   if(note)h+=`<details class="sum" style="margin:12px 0 0"><summary>Ver comentario de su web</summary><p>${esc(note)}</p></details>`;
+  // qué cobra aparte (Extras)
+  if(EXT){const e=me?EXT.ag[LOOPX]:(EXT.ag[n]||extOf(n,A.type));if(e){const q=me?["Tu web","q1"]:(QL[e.q]||["Estimado","q4"]);
+    h+=`<h2>Qué cobra aparte</h2><div class="rc exc" style="margin-top:-4px"><div class="hd2"><b>${me?`Se suma ${esc(usd(e.c.d))} por día y el ${Math.round((e.c.tax||0)*100)}% de impuesto`:`Se suma ${esc(usd(e.extra))} por día`}</b><span class="tv ${q[1]}">${esc(q[0])}</span></div>
+    ${e.r?`<p class="exs">${esc(e.r)}</p>`:""}${extRow("Seguro básico",e.s)}${extRow("Peajes",e.p)}${e.c?.d?extRow("Cargos obligatorios",e.c):e.c?.t?`<div class="exr"><span>Cargos</span><p>${esc(e.c.t)}</p></div>`:""}
+    <div class="exr"><span>Depósito</span><p>${esc(e.dep||"No informado")}</p></div>${e.o?.length?`<div class="exr"><span>Otros</span><p>${e.o.map(esc).join(" ")}</p></div>`:""}
+    ${e.f?.length?`<p class="exu">Fuentes: ${e.f.map(u=>{let d=u;try{d=new URL(u).hostname.replace("www.","")}catch(x){}return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(d)}</a>`}).join(" · ")}</p>`:""}
+    <p class="exu">${e.gen?"No tenemos sus extras relevados: uso el promedio de su tipo. ":""}Precio final = lo que paga un turista sin seguro de EE.UU. con la misma cobertura que da Loop. Datos al ${esc(fdate(EXT.updated))}.</p></div>`}}
   // historial de búsquedas del día
   const hs=snaps.map(S=>({S,x:me?loopAg(S):findAg(S,n)})).filter(o=>o.x&&CATS.some(([k])=>(me?o.x.cats?.[k]:kp(o.x,k)??dp(o.x,k))!=null)).reverse();
   if(hs.length>1||(hs.length===1&&hs[0].S!==s)){const ks=CATS.filter(([k])=>hs.some(o=>(me?o.x.cats?.[k]:kp(o.x,k)??dp(o.x,k))!=null));
@@ -1224,7 +1231,7 @@ function renderAg(){
 }
 
 fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  fetch("extras.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){EXT=j;if(snaps.length)renderAll()}}).catch(()=>{});
+  fetch("extras.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){EXT=j;if(snaps.length){renderAll();if(agN&&$("sheet").classList.contains("on"))renderAg()}}}).catch(()=>{});
   fetch("tarifas.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){TAR=j;if(snaps.length)renderTar()}}).catch(()=>{});
   fetch("recos.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){RECO=j;renderRepBan();if(snaps.length){renderRec();renderTar()}}}).catch(()=>{});
   fetch("ocupacion.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){OCU=j;if(snaps.length)renderTar()}}).catch(()=>{});
