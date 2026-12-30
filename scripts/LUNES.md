@@ -128,6 +128,14 @@ fechas de 3 días o más), y Google de todas las rentadoras.
 - El detalle día por día NO se sube al repo (es público): queda en /home/claude/semana/ocupacion_dias.json.
 - La proyección de cierre solo se usa para quincenas a 120 días o menos.
 
+## 3f. Precio final real de las webs (checkout)
+- Nunca tomar el precio de la lista de autos como final: simular la reserva hasta la pantalla de pago (sin datos personales, sin pagar) y anotar el desglose.
+- Senda (sendarent.com, usa HQ Rentals): la lista miente. Cotizar con su API desde la misma pestaña: `/api/hq/price?vehicle_class_id=ID&pick_up_date=AAAA-MM-DD&return_date=...&pick_up_time=10:00&return_time=10:00&locale=es&pick_up_loc=1&return_loc=1&additional_charges=15&additional_charges=39&additional_charges=50&additional_charges=35&additional_charges=36&additional_charges=37` (15 = CDW $30, el mínimo obligatorio). IDs: ECAR 84, IDAR 81, CFAR 89, MVAR 88, FFAR 92, LFAR 90. IR DESPACIO (1 consulta cada 2-3 s): con muchas seguidas devuelve 429. Al 30/12 la tarifa era fija todo el año (50/55/60/65/80/110).
+- Stride (rentcar.rent) y Street (streetrentacar.com) usan el mismo sistema (Rently) y la misma flota. Stride: precio con impuestos, sin CDW ni peajes. Street: precio con CDW+SLI+impuestos, sin peajes.
+- Clubs: elegir "Other country"; para turistas trae CDW. Final = (tarifa + $2 + peaje $19,95) × 1,07.
+- La regla de cada web está en `extras.json → ag[NOMBRE].w` (mul, add, cat, tax). Si cambian los cargos, actualizar ahí.
+- KAYAK ya trae impuestos y recargos: al final solo se suman seguro (s) y peajes (p), nunca los cargos (c).
+
 ## 4. Cerrar
 
 1. `python3 scripts/alertas.py fin HOY "Actualizado: búsqueda del día, N quincenas y Google de M rentadoras. X alertas."`
