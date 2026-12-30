@@ -343,10 +343,14 @@
        "grande": 144.34,
        "suv": 219.24
       },
-      "note": "Total de 3 días ÷ 3 en rentcar.rent (su sistema de reservas). En su web publican el código ONE20 para un 20% de descuento. Se puede buscar por enlace directo.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "Sin sede en el centro: tiene aeropuerto y Miami Beach (2609 Collins Ave).",
       "url": "https://rentcar.rent/search?dateFrom=23-12-2026&dateTo=26-12-2026&dropOffEndpoint=oneswitch&dropOffId=1&hourFrom=10%3A00&hourTo=10%3A00&ilimitedKm=true&onlyFullAvailability=false&pickUpEndpoint=oneswitch&pickUpId=1",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      },
      "google": {
       "rating": 4.3,
@@ -402,7 +406,11 @@
       "note": "Precio de lista por día. Pagando online hay un descuento: el económico queda en $223 por 3 días (~$74/día). Franquicia por daños de $1000 y depósito de $500. Se puede buscar por enlace directo.",
       "centro": "Sin sede en el centro: tiene aeropuerto (MIA) y Miami Beach.",
       "url": "https://streetrentacar.com/es/buscar?dateFrom=12-23-2026&dateTo=12-26-2026&hourFrom=10%3A00&hourTo=10%3A00&dropOffPlaceId=803&pickUpPlaceId=803&pickUpPlaceName=Miami+Airport+%28MIA%29&dropOffPlaceName=Miami+Airport+%28MIA%29&pickUpEndpoint=&pickUpPlaceIATACode=MIA&dropOffPlaceIATACode=MIA&dropOffEndpoint=&unlimitedKm=false",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
+      }
      },
      "google": null
     },
@@ -829,15 +837,17 @@
      "cats": {},
      "direct": {
       "cats": {
-       "suv": 39.49,
-       "suv_grande": 50.0,
-       "van": 36.0,
-       "premium": 103.5
+       "suv": 60,
+       "suv_grande": 80,
+       "van": 65,
+       "premium": 110
       },
-      "note": "Económico, intermedio, SUV intermedio y vans de 7-8 pasajeros sin disponibilidad para esas fechas. Seguro a todo riesgo incluido según su web.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "Sin oficina en el centro; ofrece entrega a domicilio (no cotizada).",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      },
      "google": {
@@ -957,10 +967,12 @@
        "suv": 100,
        "van": 200
       },
-      "note": "Precio por día de su web; en una sola categoría 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos. Marca esas fechas como temporada alta. Se puede buscar por enlace directo.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "Sin sede en el centro: aeropuerto de Miami (2185 NW 34th Ave), Fort Lauderdale, Orlando y otras.",
       "incl": {
-       "impuestos": true
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
       }
      },
      "google": {
@@ -1407,9 +1419,13 @@
        "grande": 144.34,
        "suv": 219.24
       },
-      "note": "Total de su web dividido por días (pago en mostrador).",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      },
      "google": {
       "rating": 4.3,
@@ -1439,7 +1455,9 @@
       "note": "Precio de lista por día; incluye SLI, CDW y robo (franquicia 000). Pagando online hay descuento.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -1820,10 +1838,12 @@
        "intermedio": 80.0,
        "suv": 100.0
       },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
       "incl": {
-       "impuestos": true
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
       }
      },
      "google": {
@@ -2377,9 +2397,13 @@
        "grande": 144.34,
        "suv": 219.24
       },
-      "note": "Total de su web dividido por días (pago en mostrador).",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      },
      "google": {
       "rating": 4.3,
@@ -2427,7 +2451,9 @@
       "note": "Precio de lista por día; incluye SLI, CDW y robo (franquicia $1000). Pagando online hay descuento.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -2650,10 +2676,12 @@
       "cats": {
        "van": 950.0
       },
-      "note": "Para estas fechas casi todo figura agotado: solo queda la Minivan a $950 por día.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
       "incl": {
-       "impuestos": true
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
       }
      },
      "google": {
@@ -3127,9 +3155,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; una sola categoría Midsize agrupa Versa, Corolla, Sonata y Accord. Convertible Mustang $250 y van de 15 pasajeros $150.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      },
      "google": {
       "rating": 3.9,
@@ -3232,9 +3264,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Total de 3 días ÷ 3 en rentcar.rent (su sistema de reservas), precio pagando ahora.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      },
      "google": {
       "rating": 4.3,
@@ -3281,7 +3317,9 @@
       "note": "Precio por día de su web con CDW, SLI y robo incluidos (franquicia $1000, depósito $500); total por 3 días ÷ 3.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -3319,17 +3357,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "economico": 23.5,
-       "intermedio": 28.18,
-       "suv": 28.18,
-       "suv_grande": 51.54,
-       "van": 32.85,
-       "premium": 98.27
+       "economico": 50,
+       "intermedio": 55,
+       "suv": 60,
+       "suv_grande": 80,
+       "van": 65,
+       "premium": 110
       },
-      "note": "Precio por día de sendarent.com (alquiler mínimo de 3 días). Incluye seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy (CFAR); SUV intermedio 2,20. Vans de 7-8 pasajeros 1,54. Premium = SUV Luxury; convertible de lujo 01.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      },
      "google": {
@@ -3891,9 +3931,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      },
      "google": {
       "rating": 3.9,
@@ -4019,9 +4063,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      },
      "google": {
       "rating": 4.3,
@@ -4053,7 +4101,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -4239,17 +4289,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 28.18,
-       "economico": 23.5,
-       "van": 32.85,
-       "suv": 28.18,
-       "premium": 98.27,
-       "suv_grande": 51.54
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      },
      "google": {
@@ -4991,9 +5043,13 @@
        "grande": 144.34,
        "suv": 219.24
       },
-      "note": "Total de su web dividido por días (pago en mostrador).",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -5019,7 +5075,9 @@
       "note": "Precio de lista por día; incluye SLI, CDW y robo (franquicia 000). Pagando online hay descuento.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -5386,10 +5444,12 @@
        "intermedio": 80.0,
        "suv": 100.0
       },
-      "note": "Precio por día de su web; en 'Midsize' agrupan Versa, Corolla, Camry y similares. Dicen que no tienen cargos ocultos.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
       "incl": {
-       "impuestos": true
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
       }
      }
     }
@@ -5810,9 +5870,13 @@
        "grande": 144.34,
        "suv": 219.24
       },
-      "note": "Total de su web dividido por días (pago en mostrador).",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -5851,7 +5915,9 @@
       "note": "Precio de lista por día; incluye SLI, CDW y robo (franquicia $1000). Pagando online hay descuento.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -6063,10 +6129,12 @@
       "cats": {
        "van": 950.0
       },
-      "note": "Para estas fechas casi todo figura agotado: solo queda la Minivan a $950 por día.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
       "incl": {
-       "impuestos": true
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -6512,9 +6580,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -6561,7 +6633,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -6770,9 +6844,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -7128,9 +7206,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -7254,9 +7336,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -7284,7 +7370,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -7500,17 +7588,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 28.18,
-       "economico": 23.5,
-       "van": 32.85,
-       "suv": 28.18,
-       "premium": 98.27,
-       "suv_grande": 51.54
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -7808,9 +7898,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -7894,7 +7988,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -8154,9 +8250,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -8514,9 +8614,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -8544,7 +8648,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -8861,9 +8967,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -9296,9 +9406,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -9339,7 +9453,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -9410,9 +9526,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -9583,17 +9703,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 28.18,
-       "economico": 23.5,
-       "van": 32.85,
-       "suv": 28.18,
-       "premium": 98.27,
-       "suv_grande": 51.54
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -9871,9 +9993,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -9901,7 +10027,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -10211,9 +10339,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -10589,9 +10721,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -10619,7 +10755,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -10927,9 +11065,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -11290,9 +11432,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -11333,7 +11479,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -11625,9 +11773,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -12024,9 +12176,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -12068,7 +12224,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -12109,9 +12267,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -12321,17 +12483,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 28.18,
-       "economico": 23.5,
-       "van": 32.85,
-       "suv": 28.18,
-       "premium": 98.27,
-       "suv_grande": 51.54
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -12623,9 +12787,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -12653,7 +12821,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -12938,9 +13108,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -13300,9 +13474,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -13350,7 +13528,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -13631,9 +13811,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -14007,9 +14191,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -14051,7 +14239,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -14106,9 +14296,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -14335,17 +14529,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 28.18,
-       "economico": 23.5,
-       "van": 32.85,
-       "suv": 28.18,
-       "premium": 98.27,
-       "suv_grande": 51.54
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -14598,9 +14794,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -14628,7 +14828,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -14914,9 +15116,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -15249,9 +15455,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -15279,7 +15489,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -15565,9 +15777,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -15934,9 +16150,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -15978,7 +16198,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -16033,9 +16255,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -16252,17 +16478,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 23.5,
-       "economico": 18.83,
-       "van": 23.5,
-       "suv": 18.83,
-       "premium": 70.23,
-       "suv_grande": 42.2
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -16532,9 +16760,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -16562,7 +16794,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -16843,9 +17077,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -17181,9 +17419,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -17211,7 +17453,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -17492,9 +17736,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -17820,9 +18068,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -17862,7 +18114,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -17917,9 +18171,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -18151,17 +18409,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 23.5,
-       "economico": 18.83,
-       "van": 23.5,
-       "suv": 18.83,
-       "premium": 70.23,
-       "suv_grande": 42.2
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -18418,9 +18678,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -18448,7 +18712,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -18709,9 +18975,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -19004,9 +19274,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -19034,7 +19308,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -19295,9 +19571,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -19522,9 +19802,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -19597,9 +19881,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -19641,7 +19929,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -20007,17 +20297,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 23.5,
-       "economico": 18.83,
-       "van": 23.5,
-       "suv": 18.83,
-       "premium": 70.23,
-       "suv_grande": 42.2
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -20255,9 +20547,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -20285,7 +20581,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -20544,9 +20842,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -20820,9 +21122,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -20850,7 +21156,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -21114,9 +21422,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -21391,9 +21703,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -21421,7 +21737,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -21684,9 +22002,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -21961,9 +22283,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -21991,7 +22317,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -22250,9 +22578,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -22747,9 +23079,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -22770,7 +23106,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -22792,9 +23130,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -23288,9 +23630,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -23311,7 +23657,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -23333,9 +23681,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -23827,9 +24179,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -23850,7 +24206,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -23872,9 +24230,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -24366,9 +24728,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -24389,7 +24755,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -24411,9 +24779,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -24723,9 +25095,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -24918,9 +25294,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -24941,7 +25321,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -24957,17 +25339,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 55.0,
-       "economico": 50.0,
-       "van": 65.0,
-       "suv": 60.0,
-       "premium": 110.0,
-       "suv_grande": 85.0
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -25246,9 +25630,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -25329,9 +25717,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -25352,7 +25744,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -25368,17 +25762,19 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 55.0,
-       "economico": 50.0,
-       "van": 65.0,
-       "suv": 60.0,
-       "premium": 110.0,
-       "suv_grande": 85.0
+       "intermedio": 55,
+       "economico": 50,
+       "van": 65,
+       "suv": 60,
+       "premium": 110,
+       "suv_grande": 80
       },
-      "note": "Precio por día de sendarent.com, con seguro a todo riesgo y kilometraje ilimitado. SUV = SUV Economy; Premium = SUV Luxury. Solo alquila 3 días o más.",
+      "note": "Tarifa por día del checkout de sendarent.com (la lista de autos muestra un precio menor que no es el que se cobra). Al final se suman CDW obligatorio ($30 por día), recargos (~$4,60 por día) y 7% de impuesto: Economy $90,49 por día final. SUV = SUV Economy; Premium = SUV Luxury. Mínimo 3 días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": false,
+       "seguro": false,
+       "peajes": true
       }
      }
     }
@@ -25730,9 +26126,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -25753,7 +26153,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -25775,9 +26177,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -26187,9 +26593,13 @@
        "suv": 37.34,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -26210,7 +26620,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     },
@@ -26232,9 +26644,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     }
    ],
@@ -26544,9 +26960,13 @@
        "suv": 40.0,
        "van": 55.0
       },
-      "note": "Precio 'desde' por día de su web; es el mismo para todas las fechas. En sus anuncios del 28/12 promociona $39,99 por día con seguro LDW, millas ilimitadas y un conductor adicional.",
+      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": false,
+       "seguro": true,
+       "peajes": false
+      }
      }
     },
     {
@@ -26648,9 +27068,13 @@
        "suv": 26.64,
        "suv_grande": 58.74
       },
-      "note": "Precio por día en rentcar.rent (su sistema de reservas), pagando ahora; total ÷ días. Es el mismo en todas las fechas del año: solo cambia según la cantidad de días.",
+      "note": "Total ÷ días en rentcar.rent: ya trae recargos e impuesto. Al final se suman CDW ($24,99 por día en autos; $34,99 a $40,99 en SUV) y peajes ilimitados ($16,04 con impuesto).",
       "centro": "",
-      "incl": {}
+      "incl": {
+       "impuestos": true,
+       "seguro": false,
+       "peajes": false
+      }
      }
     },
     {
@@ -26671,7 +27095,9 @@
       "note": "Precio total ÷ días en su web, con CDW, SLI y robo incluidos (franquicia $1000, depósito $500). Es el mismo en todas las fechas: solo cambia según la cantidad de días.",
       "centro": "",
       "incl": {
-       "seguro": true
+       "impuestos": true,
+       "seguro": true,
+       "peajes": false
       }
      }
     }

@@ -709,93 +709,138 @@
   },
   "Street Rent a Car": {
    "s": {
-    "t": "Incluye CDW, SLI y robo (franquicia $1.000).",
+    "t": "Incluye CDW (franquicia $1.000), SLI y robo en el precio. Protección total sin franquicia: +$51,59 por día (opcional).",
     "d": 0,
     "ob": "incluido"
    },
    "p": {
-    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
-    "d": 15
+    "t": "Su web no ofrece pase de peajes. Usa el mismo sistema y la misma flota que Stride, donde el peaje ilimitado es $14,99 + impuesto = $16,04 por día (estimado).",
+    "d": 16.04
    },
    "c": {
-    "t": "Su web muestra el total del alquiler.",
+    "t": "El total ya trae Surcharge FL, cargo de patente, Vehicle Recovery Fee y 7% de impuesto.",
     "d": 0
    },
+   "w": {
+    "add": 16.04
+   },
    "dep": "$500",
-   "o": [],
-   "f": [],
+   "o": [
+    "Conductor adicional: $14,11 por día.",
+    "Menores de 25 o mayores: $19,25 por día."
+   ],
+   "f": [
+    "https://streetrentacar.com/es/"
+   ],
    "q": "web",
-   "r": "Precio de su web con seguro incluido; peajes aparte (estimado).",
-   "extra": 15
+   "r": "Cotizado hasta el pago (9 al 12 de enero): Economy $110,40 por 3 días con seguro = $36,80 por día; con peajes, ~$52,84 por día final.",
+   "extra": 16.04
   },
   "Stride": {
    "s": {
-    "t": "Sus condiciones dicen que la tarifa incluye CDW y TPL para turistas; un cliente contó que le cobraron $25 por día por no tener prueba de cobertura total.",
-    "d": 25,
-    "ob": "si no tenés seguro de EE.UU."
+    "t": "CDW opcional al reservar: $24,99 por día en autos (franquicia $2.500), $34,99 en SUV medianas (franquicia $1.000) y $40,99 en SUV grandes. Responsabilidad civil suplementaria (SLI): $19,99 por día aparte. Se puede seguir sin protección.",
+    "d": 24.99,
+    "cat": {
+     "suv": 34.99,
+     "suv_grande": 40.99,
+     "van": 40.99,
+     "premium": 40.99
+    },
+    "ob": "opcional (sin él respondés por los daños)"
    },
    "p": {
-    "t": "Peajes prepagos: $14 por día. Si no lo tomás: $16 por peaje más el peaje. Sacar el SunPass: $268.",
-    "d": 14
+    "t": "Unlimited Tolls: $14,99 por día + 7% de impuesto = $16,04.",
+    "d": 16.04
    },
    "c": {
-    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "t": "El precio que muestra ya trae Surcharge FL ($2 por día), Vehicle License Fee ($0,95), Vehicle Recovery Fee ($1,95) y 7% de impuesto.",
     "d": 0
    },
-   "dep": "Varía por categoría (reseñas: $500 a $2.500)",
-   "o": [],
-   "f": [
-    "https://www.discovercars.com/partners/striderentacar-2203"
+   "w": {
+    "add": 16.04,
+    "cat": {
+     "suv": 34.99,
+     "suv_grande": 40.99,
+     "van": 40.99,
+     "premium": 40.99
+    },
+    "d": 24.99
+   },
+   "dep": "Sin protección: depósito alto; opción 'sin depósito' $20 por día",
+   "o": [
+    "Conductor adicional: $10,99 por día.",
+    "Menores de 25: $14,99 por día."
    ],
-   "q": "políticas",
-   "r": "Peaje fijo de $14 por día; seguro a veces exigido en el mostrador.",
-   "extra": 39
+   "f": [
+    "https://rentcar.rent/"
+   ],
+   "q": "web",
+   "r": "Cotizado hasta el pago en rentcar.rent (9 al 12 de enero): Economy $54,25 por 3 días; con CDW y peajes ilimitados, $177,34 = $59,11 por día final.",
+   "extra": 41.03
   },
   "Clubs Car Rental": {
    "s": {
-    "t": "Muchos clientes cuentan que no les aceptaron su seguro y tuvieron que comprar el de ellos: $30 a $35 por día (algunos hasta $60).",
-    "d": 30,
-    "ob": "si no tenés seguro de EE.UU."
-   },
-   "p": {
-    "t": "Peajes prepagos: $19,95 por día (o activación $14,95 por día más el consumo). Si no lo tomás: $29,99 por peaje. Sacar el SunPass: $500.",
-    "d": 19.95
-   },
-   "c": {
-    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
-    "d": 0
-   },
-   "dep": "No publicado; las multas de peaje se pueden cobrar hasta el total del depósito",
-   "o": [
-    "Devolución fuera de horario: $50 (reseñas)."
-   ],
-   "f": [
-    "https://www.discovercars.com/partners/clubscarrental-2203"
-   ],
-   "q": "políticas",
-   "r": "De las que más suman: peaje caro y seguro casi obligatorio.",
-   "extra": 49.95
-  },
-  "Senda": {
-   "s": {
-    "t": "Seguro a todo riesgo incluido según su web.",
+    "t": "Para turistas (residencia fuera de EE.UU.) el checkout incluye CDW con franquicia de $1.000. Cobertura total sin franquicia: +$12,99 por día (promo; precio normal $39,99).",
     "d": 0,
     "ob": "incluido"
    },
    "p": {
-    "t": "SunPass opcional al reservar (estimado $13 por día).",
-    "d": 13
+    "t": "Peajes prepagos: $19,95 por día (o activación $14,99 por día más lo que uses), + 7% de impuesto.",
+    "d": 21.35
    },
    "c": {
-    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "t": "Florida surcharge $2 por día y 7% de impuesto sobre todo.",
+    "d": 2,
+    "tax": 0.07
+   },
+   "w": {
+    "add": 21.95,
+    "tax": 0.07
+   },
+   "dep": "$300 a $2.500 según residencia y cobertura",
+   "o": [
+    "Primer conductor adicional gratis.",
+    "Pagando online: 5% de descuento.",
+    "Su web dice que la reserva online está abierta hasta el 31 de diciembre; para fechas posteriores piden contactarlos."
+   ],
+   "f": [
+    "https://www.clubsrentalcar.com/en/fleet"
+   ],
+   "q": "web",
+   "r": "Cotizado hasta el pago (9 al 12 de enero, turista): Midsize $96,30 por 3 días pagando al retirar; con peajes prepagos, $53,45 por día final. La tarifa es fija: Midsize $28, SUV $40, Minivan $55 por día.",
+   "extra": 25.45
+  },
+  "Senda": {
+   "s": {
+    "t": "El checkout obliga a elegir un CDW: el más barato es $30 por día (franquicia $500); $40 con franquicia $1.000 o $45 sin franquicia.",
+    "d": 32.1,
+    "ob": "obligatorio"
+   },
+   "p": {
+    "t": "SunPass incluido (bonificado).",
     "d": 0
    },
-   "dep": "No informado",
-   "o": [],
-   "f": [],
+   "c": {
+    "t": "Cargos obligatorios: Florida surcharge $2 por día, Vehicle License Recovery $0,57 por día y Airport Fee del 4% de la tarifa; encima, 7% de impuesto sobre todo.",
+    "d": 2.57,
+    "tax": 0.07
+   },
+   "w": {
+    "mul": 1.04,
+    "add": 32.57,
+    "tax": 0.07
+   },
+   "dep": "Seña para reservar ~15% del total",
+   "o": [
+    "Si retirás en el parking del aeropuerto pagás el ticket al salir: $10 a $25, una sola vez.",
+    "La lista de autos de su web muestra un precio por día mucho más bajo (Economy $23,50) que el que cobra al pagar: la tarifa real del checkout es $50 por día."
+   ],
+   "f": [
+    "https://sendarent.com/es/booking"
+   ],
    "q": "web",
-   "r": "",
-   "extra": 13
+   "r": "Cotizado hasta el pago (9 al 12 de enero): Economy $271,47 por 3 días = $90,49 por día final. La tarifa es la misma todo el año (Economy $50, Intermedio $55, SUV $60, Van $65, SUV XL $80, SUV Luxury $110 por día).",
+   "extra": 40.49
   },
   "Americars": {
    "s": {
@@ -817,7 +862,11 @@
    "f": [],
    "q": "web",
    "r": "",
-   "extra": 32.99
+   "extra": 32.99,
+   "w": {
+    "add": 32.99,
+    "tax": 0.07
+   }
   },
   "Super Nice Rent a Car": {
    "s": {
@@ -1780,13 +1829,13 @@
   },
   "York Car Rental": {
    "s": {
-    "t": "York es un intermediario: en Miami el auto lo entrega Clubs Car Rental, donde los clientes cuentan seguro obligatorio de $30 a $35 por día.",
-    "d": 30,
-    "ob": "si no tenés seguro de EE.UU."
+    "t": "York es intermediario: en Miami entrega Clubs Car Rental, que para turistas incluye CDW con franquicia de $1.000.",
+    "d": 0,
+    "ob": "incluido"
    },
    "p": {
-    "t": "Mismas condiciones que Clubs: peajes prepagos $19,95 por día.",
-    "d": 19.95
+    "t": "Como Clubs: peajes prepagos $19,95 por día + impuesto.",
+    "d": 21.35
    },
    "c": {
     "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
@@ -1795,12 +1844,12 @@
    "dep": "No informado",
    "o": [],
    "f": [
-    "https://www.alternativeairlines.com/es/car-rental/company/york-car-rental",
-    "https://www.discovercars.com/partners/clubscarrental-2203"
+    "https://www.clubsrentalcar.com/en/fleet",
+    "https://www.alternativeairlines.com/es/car-rental/company/york-car-rental"
    ],
-   "q": "reseñas",
+   "q": "web",
    "r": "Broker: el contrato es con su socio local (Clubs). La misma empresa opera Hub Rent a Car.",
-   "extra": 49.95
+   "extra": 21.35
   },
   "Zoom Rent A Car": {
    "s": {
