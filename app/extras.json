@@ -357,22 +357,23 @@
     "ob": "si no tenés seguro de EE.UU."
    },
    "p": {
-    "t": "SunPass: unos $14 por día según reseñas.",
-    "d": 14
+    "t": "Prepaid Toll System: $13,95 por día + 7% de impuesto (todos los autos tienen el aparato pegado; sacarlo cuesta $450; sin pase, $25 por cada multa).",
+    "d": 14.93
    },
    "c": {
     "t": "Su web ya muestra el total con impuestos y recargo de Florida ($3,60 por día por un Spark del 6 al 9 de enero).",
     "d": 0
    },
-   "dep": "$500 a $1.000 (reseñas)",
+   "dep": "$1.000 (no residentes de Florida)",
    "o": [],
    "f": [
     "https://www.discovercars.com/partners/nucarrentals-2203",
-    "https://trustpilot.com/review/www.nucarrentals.com/location/miami"
+    "https://trustpilot.com/review/www.nucarrentals.com/location/miami",
+    "https://nucarrentals.com/"
    ],
-   "q": "reseñas",
-   "r": "El precio de KAYAK o de su web es casi simbólico: el costo real está en el seguro obligatorio y el pase de peajes.",
-   "extra": 39
+   "q": "web",
+   "r": "Su web cobra una tarifa casi simbólica (Economy $12 por 3 días). En Miami la atiende su afiliada Horsepower Car Rental, en 2185 NW 34th St (la misma dirección que Clubs). El seguro no tiene precio publicado: el cliente responde por todos los daños salvo que compre cobertura en el mostrador.",
+   "extra": 39.93
   },
   "Green Motion": {
    "s": {
@@ -425,13 +426,13 @@
   },
   "AddCar": {
    "s": {
-    "t": "Si no tenés seguro de EE.UU. hay que comprar el suyo (precio no publicado, estimado $25). Residentes de Florida con seguro propio pagan $9,99 por día de cargo administrativo.",
-    "d": 25,
-    "ob": "si no tenés seguro de EE.UU."
+    "t": "Su web incluye cobertura de daños, responsabilidad civil y robo en el precio; clientes de KAYAK y otros sitios cuentan que en el mostrador les exigieron más seguro y un depósito alto.",
+    "d": 0,
+    "ob": "incluido en su web"
    },
    "p": {
-    "t": "Pase de peajes: $15 a $20 por día (si no, $25 de multa por peaje).",
-    "d": 15
+    "t": "Clientes cuentan que el pase de peajes es casi obligatorio: $15 a $20 por día; sin él, $25 por peaje.",
+    "d": 17.5
    },
    "c": {
     "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
@@ -444,30 +445,30 @@
    ],
    "q": "reseñas",
    "r": "Reseñas reportan que el total termina en el triple de lo reservado.",
-   "extra": 40
+   "extra": 17.5
   },
   "Zezgo": {
    "s": {
-    "t": "Exigen seguro de terceros aunque tengas el tuyo (reseñas); precio no publicado (estimado $25).",
-    "d": 25,
-    "ob": "en la práctica"
+    "t": "Reservando en su web como turista, el paquete Standard ya trae CDW (franquicia $2.500), responsabilidad civil (TPI), recargo de aeropuerto e impuestos. Bajar la franquicia a $1.000 cuesta ~$28 por día.",
+    "d": 0,
+    "ob": "incluido"
    },
    "p": {
-    "t": "Peajes: $14,99 por día; si no, $26,62 de multa por peaje.",
+    "t": "Su web no ofrece pase de peajes; clientes reportan ~$15 por día en el mostrador.",
     "d": 14.99
    },
    "c": {
     "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
     "d": 0
    },
-   "dep": "No informado",
+   "dep": "$1.000",
    "o": [],
    "f": [
-    "https://www.discovercars.com/partners/zezgo-2203"
+    "https://www.zezgo.com/"
    ],
-   "q": "reseñas",
-   "r": "Misma plataforma que RightCars.",
-   "extra": 39.99
+   "q": "web",
+   "r": "Cotizado en zezgo.com (9 al 12 de enero, turista): Economy $27,31 por 3 días con CDW y TPI incluidos. Usa la misma plataforma que RightCars.",
+   "extra": 14.99
   },
   "RightCars": {
    "s": {
@@ -569,51 +570,51 @@
   },
   "Drivemore by Easirent": {
    "s": {
-    "t": "Reseñas: seguro obligatorio de $25 a $30 por día.",
-    "d": 25,
-    "ob": "en la práctica"
+    "t": "Sin seguro propio con cobertura total y responsabilidad civil, hay que comprar el CDW de ellos: $19 a $29 por día según el largo del alquiler (uso $29 para alquileres cortos).",
+    "d": 29,
+    "ob": "si no tenés seguro propio"
    },
    "p": {
-    "t": "Easi-Express SunPass: $9,99 a $12,99 por día.",
+    "t": "Easi-Express (peajes): $9,99 a $12,99 por día en Florida; sin él, $25 de cargo por cada día con peaje.",
     "d": 12.99
    },
    "c": {
     "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
     "d": 0
    },
-   "dep": "$250 (con tarjeta de crédito)",
+   "dep": "$250 con tarjeta de crédito",
    "o": [],
    "f": [
-    "https://us.easirent.com/faqs/",
-    "https://www.discovercars.com/partners/easirent-2203"
+    "https://us.easirent.com/rental-terms/",
+    "https://us.easirent.com/faqs/"
    ],
    "q": "políticas",
-   "r": "",
-   "extra": 37.99
+   "r": "Cotizado en su web (31/12 al 3/1): el más barato sale $35,09 por día con impuestos, sin seguro ni peajes.",
+   "extra": 41.99
   },
   "Easirent": {
    "s": {
-    "t": "Reseñas: seguro obligatorio de $25 a $30 por día.",
-    "d": 25,
-    "ob": "en la práctica"
+    "t": "Sin seguro propio con cobertura total y responsabilidad civil, hay que comprar el CDW de ellos: $19 a $29 por día según el largo del alquiler (uso $29 para alquileres cortos).",
+    "d": 29,
+    "ob": "si no tenés seguro propio"
    },
    "p": {
-    "t": "Easi-Express SunPass: $9,99 a $12,99 por día.",
+    "t": "Easi-Express (peajes): $9,99 a $12,99 por día en Florida; sin él, $25 de cargo por cada día con peaje.",
     "d": 12.99
    },
    "c": {
     "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
     "d": 0
    },
-   "dep": "$250 (con tarjeta de crédito)",
+   "dep": "$250 con tarjeta de crédito",
    "o": [],
    "f": [
-    "https://us.easirent.com/faqs/",
-    "https://www.discovercars.com/partners/easirent-2203"
+    "https://us.easirent.com/rental-terms/",
+    "https://us.easirent.com/faqs/"
    ],
    "q": "políticas",
-   "r": "",
-   "extra": 37.99
+   "r": "Cotizado en su web (31/12 al 3/1): el más barato sale $35,09 por día con impuestos, sin seguro ni peajes.",
+   "extra": 41.99
   },
   "FlexWays": {
    "s": {
