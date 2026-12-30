@@ -34,8 +34,12 @@ fechas de 3 días o más), y Google de todas las rentadoras.
 ## 1. Búsqueda del día (retiro = HOY+7, devolución = HOY+10, 10:00)
 
 - **KAYAK aeropuerto**: `https://www.kayak.com/cars/MIA/RETIRO-10h/DEVOLUCION-10h?sort=price_a`.
-  Patrón que funciona: un `browser_batch` con [navigate, computer wait 10 s] y después, aparte, `javascript_tool` con
-  el contenido de `scripts/kayak_extract.js`. Guardar la salida en `k.txt`. Si empieza con `CAPTCHA` → alerta
+  Patrón que funciona: un `browser_batch` con [navigate, computer wait 10 s, `javascript_tool` con
+  `scripts/kayak_cargar.js` ×3 (repetir hasta que diga "listo"), `javascript_tool` con `scripts/kayak_extract.js`].
+  Hay que cargar TODAS las ofertas (300 a 460): con solo las primeras ~185 faltan las cadenas grandes.
+  La extracción devuelve una lista: unirla con " ; " y guardarla en `k.txt`. KAYAK bloquea `eval`: pegar el código entero.
+  Después de filtrar las irreales, correr también `python3 scripts/filtrar_altos.py ARCHIVO ARCHIVO` (saca precios
+  de más de 3 veces la mediana de su categoría, como SUV de lujo etiquetados "SUV"). Si empieza con `CAPTCHA` → alerta
   `captcha diaria KAYAK -` y usar `-` como archivo de KAYAK.
 - **Webs propias** (una rentadora por batch; precio por día = total ÷ días). Cómo y con qué enlace se cotiza cada una
   está en `scripts/sitios.json → cotizacion`. Siempre: **Loop, Senda, NU Car, Capital, Stride, Street, Clubs,
@@ -68,6 +72,12 @@ fechas de 3 días o más), y Google de todas las rentadoras.
   `--resumen "Fecha clave: ..."`. Filtro de ofertas irreales: total menor a $15 × días.
 - Loop en el calendario: ver `sitios.json → cotizacion → Loop Rent a Car → como` (se puede encadenar varias fechas en
   un mismo batch porque es el mismo sitio).
+
+- **Webs que no cambian con la fecha** (comprobado el 30/12/2026): Stride (1 día $26,64 / 3-6 días $18,08 en Económico),
+  Street (1 día $46 / 3 días $36,67), Clubs (precio "desde" fijo) y Senda (fijo por temporada). Basta revisar 2 o 3
+  fechas; si dan igual que la semana anterior, usar esos mismos valores para todo el calendario.
+- **Loop**: sus tarifas web por fecha salen de `app/tarifas.json` (calendario de HQ, sección 3c), no hace falta cotizar
+  cada fecha en su web.
 
 ## 3. Google Maps (todas las rentadoras)
 
