@@ -279,6 +279,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .tplan td.tc{text-align:center}.tplan td.tc b{font-size:13.5px}.tplan td.mb{background:#e3f5f0}.tplan td.b{background:#f0faf7}.tplan td.c{background:#fef5e4}.tplan td.mc{background:#fde4da}
 .tleg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
 .rlink button{font:inherit;font-weight:800;color:var(--teal-d);background:none;border:0;padding:0;cursor:pointer}
+.tmeth{margin:0;padding-left:20px;display:grid;gap:8px}.tmeth li{font-size:14px;line-height:1.5}.tmx{margin:12px 0 0!important;background:var(--teal2);border-radius:10px;padding:9px 11px;font-size:13.5px!important;line-height:1.5!important}
 .exloop{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal2) inset}.exk{margin-top:10px!important;background:var(--teal2);border-radius:10px;padding:8px 10px;font-size:14px!important}
 .exr{display:grid;grid-template-columns:118px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px}.exr span{font-weight:700;color:var(--mute);font-size:12.5px}.exr p{margin:0!important;font-size:13.5px!important;line-height:1.45!important}.exd{white-space:nowrap;color:var(--ink)}
 .exs{font-size:13px!important;margin:6px 0 4px!important}.exu{font-size:12px!important;color:var(--mute)!important;margin-top:8px!important}.exu a{color:var(--teal-d)}
@@ -1000,6 +1001,19 @@ function planHtml(R,CL){const hasta=TAR.hasta||"2027-12-31",cap=t=>t[0].toUpperC
   return `<div class="rsec"><h2>El año de un vistazo</h2><p class="sub">Cada celda: tu precio final ese mes (de la más baja a la más alta) y abajo la sugerida final. Verde = estás barato, naranja = caro. Las barras del mes son la demanda: cuantas más, más cara la fecha. Tocá un mes para ver el detalle.</p>
   <div class="rc" style="overflow-x:auto;padding:10px"><table class="rt tplan"><thead><tr><th>Mes</th>${CL.map(c=>`<th>${esc(TCN[c.k])}<small>${esc(TSH[c.n]||c.n)}</small></th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>
   <div class="tleg"><span class="tv mb">muy barato</span><span class="tv b">barato</span><span class="tv ok">bien</span><span class="tv c">caro</span><span class="tv mc">muy caro</span></div></div>`}
+function methHtml(R,CL){const fx=loopFix(),pc0=n=>String(Math.round(n*100)/100).replace(".",","),c=CL.find(x=>x.k==="economico")||CL[0],iso=tarD,q=c?hqR(c,iso):null,sv=c?sugAt(R,c.k,iso):null;
+  const y=+iso.slice(0,4),m=+iso.slice(5,7),M=RECO.months.find(x=>x.m===m),lvl=M?.lvl||3,pc=ocuPace(y,m),P=picosOn(iso),vl=q&&sv?tarV(q.d,sv):null;
+  const ex=q&&sv?`<p class="tmx"><b>Ejemplo con la fecha elegida (${esc(TCN[c.k])}, ${esc(fdate(iso))}):</b> demanda ${lvl} de 5${P.length?` y ${esc(P[0].t.split(" (")[0])} (+${Math.max(...P.map(p=>p.pct))}%)`:""}${pc?`; ocupación ${Math.round(pc.pct)}% reservado, cierre proyectado ${Math.round(pc.proj)}% (${pc.est==="atr"?"atrasado: te baja un poco":pc.est==="ade"?"adelantado: te sube un poco":"en línea"})`:""}. Sugerida <b>${esc(usd(sv.v))} final</b> (rango ${esc(usd(sv.lo))}–${esc(usd(sv.hi))}). Tu final hoy ${esc(usd(q.d))} → <b>${esc(TVL[vl]||"")}</b>. Para llegar a la sugerida poné <b>${esc(usd(webFor(sv.v)))}</b> en HQ (hoy ${esc(usd(q.w))}).</p>`:"";
+  return `<div class="rsec"><h2>Cómo se calcula la sugerida</h2><p class="sub">En corto: sale del <b>precio final</b> de tu competencia directa en esa fecha, ajustado por la temporada y por cómo venís con la ocupación.</p>
+  <div class="rc"><ol class="tmeth">
+  <li><b>Mercado del mes.</b> Todos los precios de KAYAK de las búsquedas de ese mes (fechas clave y quincenas), sin Loop ni precios absurdos. A cada uno le sumo los extras de esa rentadora (seguro básico, peajes y cargos de la solapa Extras): se comparan finales con finales.</li>
+  <li><b>Con quién te comparo.</b> Locales con buena reputación (★ 4 o más y 100 reseñas o más). Si hay menos de 5 precios, todas las locales. Las cadenas grandes quedan afuera del cálculo porque cobran bastante más; se muestran aparte como referencia.</li>
+  <li><b>Rango.</b> Barato = el 25% más bajo, medio = la mitad, caro = el 75%. Es el "Rango" de cada tarjeta.</li>
+  <li><b>Temporada.</b> Para que un mes con pocos datos no mueva todo, mezclo lo de ese mes con una base de todo el año según la demanda: flojo ×${pc0(TF[1])}, bajo ×${pc0(TF[2])}, normal ×${pc0(TF[3])}, alto ×${pc0(TF[4])}, pico ×${pc0(TF[5])}. Cuantos más precios reales tiene el mes, más pesan.</li>
+  <li><b>Dónde te ubico.</b> Meses flojos, cerca del lado barato (ocupar); temporada alta, cerca del caro (ganar más por auto). Si vas atrasado con la ocupación contra tu objetivo te baja; si vas adelantado te sube. "¿Qué buscás?" lo fuerza: Llenar rápido = barato, Mejor precio = caro, Equilibrio = medio.</li>
+  <li><b>Fechas clave.</b> Si el día cae en una, le sumo su recargo (por ejemplo +15% vuelta de las fiestas, +25% Semana Santa).</li>
+  <li><b>Veredicto.</b> Tu final (HQ + ${esc(usd(fx.d))} por día + ${Math.round(fx.t*100)}%) contra la sugerida: menos del 70% muy barato, hasta 90% barato, hasta 112% bien, hasta 135% caro, más muy caro. "Poné $X en HQ" = sugerida ÷ ${pc0(1+fx.t)} − ${esc(usd(fx.d))}.</li>
+  </ol>${ex}<p class="note" style="margin:8px 0 0">Qué tan confiable es: depende de cuántos precios haya en cada mes y de que varias locales tienen los extras estimados. Se afina con cada búsqueda de los lunes.</p></div></div>`}
 function renderTar(){const box=$("tarBox");if(!box)return;
   if(!RECO||!TAR||!cal.length){box.innerHTML=`<p class="empty">Cargando…</p>`;return}
   const R=tarCalc();if(!R){box.innerHTML=`<p class="empty">Cargando…</p>`;return}
@@ -1011,7 +1025,7 @@ function renderTar(){const box=$("tarBox");if(!box)return;
   <label class="rwhen"><span>Fecha de retiro</span><input type="date" id="tDate" min="${mn}" max="${mx}" value="${tarD}"></label>
   <div class="chips" id="tQuick" style="margin:0 0 12px;padding:2px 0">${fut.map(p=>{const d=p.f<t0?t0:p.f;return `<button type="button" data-td="${d}" aria-pressed="${tarD>=p.f&&tarD<=p.to}">${esc(p.t.split(" (")[0])}</button>`}).join("")}</div>
   ${dayHtml(R,CL,tarD)}</div>`;
-  h+=fixHtml(R,CL)+planHtml(R,CL);
+  h+=fixHtml(R,CL)+planHtml(R,CL)+(EXT?methHtml(R,CL):"");
   h+=`<div class="rsec"><h2>Ocupación de la flota</h2><p class="sub">Con la ocupación cargada, la opción "Automático" corre sola la tarifa sugerida de cada mes.</p>${ocuHtml()}</div>`;
   h+=`<div class="rsec"><h2>Cómo usarlas</h2><div class="rc"><ul class="lst"><li><b>Las fechas caras</b> (Semana Santa, fiestas, Thanksgiving, Art Basel, etc.) ya suman su porcentaje sobre la sugerida del mes. Si a 2 o 3 semanas todavía tenés muchos autos libres, volvé a la sugerida sin el extra.</li><li><b>Alquileres largos:</b> lo habitual es bajar entre 10% y 15% por día desde los 7 días. Tu escala de HQ ya lo hace (abajo de cada tarjeta figura tu tarifa de 22 días o más).</li><li><b>Tu costo manda:</b> si una sugerida queda por debajo de lo que te cuesta el auto por día, ese mes no conviene ir a cantidad.</li><li><b>Una categoría más grande</b> nunca queda sugerida por debajo de una más chica.</li></ul>
   <p class="note" style="margin:10px 0 0">Tus tarifas: ${esc(TAR.fuente)}, leídas el ${esc(fdate(TAR.updated))} (hasta el ${esc(fdate(TAR.hasta))}). ${esc(TAR.nota)} La sugerida es para alquileres cortos (1 a 3 días). ${esc(RECO.tarNote||"")}</p></div></div>`;
