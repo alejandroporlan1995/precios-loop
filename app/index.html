@@ -1051,7 +1051,7 @@ const dim=(y,m)=>new Date(y,m,0).getDate();
 // devuelve el ritmo de un mes: tramos (quincenas o mes), proyección y corrimiento de la tarifa
 function ocuPace(y,m){const O=ocuEff(),k=`${y}-${String(m).padStart(2,"0")}`,e=O.meses[k];if(!e)return null;
   const asof=pd(e.fecha||todayISO()),D=dim(y,m),T=[];
-  const tramo=(pct,d0,d1)=>{if(pct==null||pct==="")return;const mid=new Date(y,m-1,Math.round((d0+d1)/2)),dd=Math.round((mid-asof)/864e5),c=curva(dd),proj=Math.min(100,pct/c);T.push({pct:+pct,d0,d1,proj,dias:d1-d0+1})};
+  const tramo=(pct,d0,d1)=>{if(pct==null||pct==="")return;const mid=new Date(y,m-1,Math.round((d0+d1)/2)),dd=Math.round((mid-asof)/864e5);if(dd>120)return;const c=curva(dd),proj=Math.min(100,pct/c);T.push({pct:+pct,d0,d1,proj,dias:d1-d0+1})};
   if(e.q1!=null||e.q2!=null){tramo(e.q1,1,15);tramo(e.q2,16,D)}else tramo(e.total,1,D);
   if(!T.length)return null;
   const W=T.reduce((s,t)=>s+t.dias,0),pct=T.reduce((s,t)=>s+t.pct*t.dias,0)/W,proj=T.reduce((s,t)=>s+t.proj*t.dias,0)/W,gap=O.objetivo-proj;
@@ -1060,9 +1060,9 @@ function ocuPace(y,m){const O=ocuEff(),k=`${y}-${String(m).padStart(2,"0")}`,e=O
   return {e,T,pct,proj,gap,shift,falta,obj:O.objetivo,flota:O.flota,est:gap>3?"atr":gap<-5||proj>=99?"ade":"ok"}}
 function ocuHtml(T){const O=ocuEff(),MS=tarMonths(),cap=s=>s[0].toUpperCase()+s.slice(1);
   const rows=MS.map(([y,m])=>{const k=`${y}-${String(m).padStart(2,"0")}`,e=O.meses[k]||{},q=e.q1!=null||e.q2!=null,pc=ocuPace(y,m),inp=(f,v,ph)=>`<input class="oin" type="number" inputmode="numeric" min="0" max="100" step="1" data-om="${k}" data-of="${f}" value="${v??""}" placeholder="${ph}" aria-label="${ph} ${MES[m-1]} ${y}">`;
-    return `<tr><td><b>${esc(cap(MES[m-1]))}</b>${y!==MS[0][0]?` <small style="display:inline">${y}</small>`:""}${e.fecha?`<small>al ${esc(fdate(e.fecha))}${e.src==="planilla"?" · de la planilla":e.src==="local"?" · cargado en este equipo":""}</small>`:""}${e.src==="local"&&(OCU?.meses||{})[k]?`<button type="button" class="olk" data-orst="${k}" style="margin:2px 0 0">usar la planilla</button>`:""}</td>
+    return `<tr><td><b>${esc(cap(MES[m-1]))}</b>${y!==MS[0][0]?` <small style="display:inline">${y}</small>`:""}${e.fecha?`<small>al ${esc(fdate(e.fecha))}${e.src==="planilla"?" · "+(/HQ/.test(OCU?.fuente||"")?"del gráfico de HQ":"de la planilla"):e.src==="local"?" · cargado en este equipo":""}</small>`:""}${e.src==="local"&&(OCU?.meses||{})[k]?`<button type="button" class="olk" data-orst="${k}" style="margin:2px 0 0">usar ${/HQ/.test(OCU?.fuente||"")?"el dato de HQ":"la planilla"}</button>`:""}</td>
     <td><span class="oq">${inp("q1",q?e.q1:e.total,"1–15")}${inp("q2",q?e.q2:e.total,"16–"+dim(y,m))}</span></td>
-    <td>${pc?`<b class="${pc.est==="atr"?"red":pc.est==="ade"?"tl":""}">${Math.round(pc.proj)}%</b><small>${pc.est==="atr"?`faltan ~${pc.falta} días-auto`:pc.est==="ade"?"podés subir":"en camino"}</small>`:"·"}</td></tr>`}).join("");
+    <td>${pc?`<b class="${pc.est==="atr"?"red":pc.est==="ade"?"tl":""}">${Math.round(pc.proj)}%</b><small>${pc.est==="atr"?`faltan ~${pc.falta} días-auto`:pc.est==="ade"?"podés subir":"en camino"}</small>`:q||e.total!=null?`<small>muy lejos para proyectar</small>`:"·"}</td></tr>`}).join("");
   const atr=MS.map(([y,m])=>({y,m,pc:ocuPace(y,m)})).filter(x=>x.pc&&x.pc.est==="atr");
   return `<details class="rc ocu" ${atr.length||!Object.keys(O.meses).length?"open":""}><summary><b>Ocupación de la flota</b><span>${Object.keys(O.meses).length?(atr.length?`${atr.length} mes${atr.length>1?"es":""} por debajo del objetivo`:"todo en ritmo"):"cargá la ocupación"}</span></summary>
   <p class="note" style="margin:8px 0 10px">Cargá el % de la flota que ya tenés reservado en cada quincena: del 1 al 15 y del 16 a fin de mes. Con eso la app proyecta cómo cerraría el mes y ajusta sola la tarifa sugerida: si vas atrasado la acerca al lado barato; si vas adelantado, al techo.</p>

@@ -121,6 +121,13 @@ fechas de 3 días o más), y Google de todas las rentadoras.
 - Revisarlo una vez por mes o cuando una rentadora cambie sus cargos: si al cotizar en su web se ven los extras, actualizar su entrada, pasar `q` a "web" y cambiar `updated`. Si Loop cambia sus cargos en HQ, actualizar `ag["Loop Rent a Car"].c.d`.
 - Nunca reservar ni cargar datos: mirar solo hasta la pantalla de extras.
 
+## 3e. Ocupación (app/ocupacion.json)
+- El dueño manda captura del "Gráfico de utilización" de HQ (360 días, autos alquilados por día sobre 105). Leerla con tesseract + largo de barra (filas cada ~22 px; la 1.ª fila es el título).
+- Flota que se usa: la que figura en ocupacion.json (hoy 100; los 5 subalquilados no cuentan). % = autos / flota, tope 100.
+- Cargar en "meses" el promedio de cada quincena (q1 = 1 al 15, q2 = 16 a fin), con fecha y ts de la carga, y sumar una entrada a "historial" para ver el ritmo de reservas entre cargas.
+- El detalle día por día NO se sube al repo (es público): queda en /home/claude/semana/ocupacion_dias.json.
+- La proyección de cierre solo se usa para quincenas a 120 días o menos.
+
 ## 4. Cerrar
 
 1. `python3 scripts/alertas.py fin HOY "Actualizado: búsqueda del día, N quincenas y Google de M rentadoras. X alertas."`
