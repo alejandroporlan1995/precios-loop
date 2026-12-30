@@ -1,0 +1,1773 @@
+{
+ "updated": "2026-12-30",
+ "def": {
+  "Local": {
+   "s": 25,
+   "p": 15
+  },
+  "Grande": {
+   "s": 30,
+   "p": 10
+  }
+ },
+ "nota": "Precio final = lo que paga un turista sin seguro de EE.UU., con la misma cobertura que da Loop (seguro básico de daños y responsabilidad civil) y peajes ilimitados. Los precios de KAYAK ya traen impuestos y cargos de aeropuerto; a eso se le suma por día el seguro y el pase de peajes de cada rentadora. Donde la rentadora no publica sus extras uso lo típico de su tipo (estimado).",
+ "ag": {
+  "Loop Rent a Car": {
+   "s": {
+    "t": "Seguro básico de daños incluido (franquicia de $1.500). El Seguro Total sin franquicia es opcional: $14,99 por día.",
+    "d": 0,
+    "ob": "incluido"
+   },
+   "p": {
+    "t": "Peajes regulares ilimitados incluidos (no incluye carriles Express).",
+    "d": 0
+   },
+   "c": {
+    "t": "Cargos obligatorios por día: Airport Fee $9,50 + Vehicle License Fee $9,25 + Customer Facility Charge $11 + Florida Surcharge $9,91 = $39,66 por día, y encima 7% de impuesto sobre todo.",
+    "d": 39.66,
+    "tax": 0.07
+   },
+   "dep": "$1",
+   "o": [
+    "Conductor adicional incluido sin cargo.",
+    "Silla o booster de bebé: $11,99 por día.",
+    "Devolver con el tanque vacío: $59,99 una vez.",
+    "GPS: $49,99 una vez."
+   ],
+   "f": [
+    "https://loop-rent-a-car.us5.hqrentals.app/public/car-rental/reservations/step1?new=1&brand=gpgvagtt-ihqa-1wdq-spya-3owappkvd4ms"
+   ],
+   "q": "web",
+   "r": "Tu web publica la tarifa sin impuestos ni cargos. Al reservar se suman $39,66 por día de cargos obligatorios y 7% de impuesto: un Economy de $16,41 por día (6 al 9 de enero) termina en $179,97 por 3 días, unos $60 por día, con seguro básico, peajes y conductor adicional incluidos.",
+   "extra": 39.66
+  },
+  "Enterprise": {
+   "s": {
+    "t": "Damage Waiver opcional: $28,99 a $31,99 por día en MIA. La responsabilidad civil mínima de Florida va incluida.",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "TollPass automático: $4,95 por día que usás peajes (máximo $34,65 por alquiler) más el costo de cada peaje.",
+    "d": 8
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "Según tarjeta",
+   "o": [
+    "Conductor adicional: $15 por día."
+   ],
+   "f": [
+    "https://www.enterprise.com/en/car-rental/locations/us/fl/miami-international-airport-41am.html",
+    "https://www.enterprise.com/content/dam/e-links/TollPass-fy26.pdf"
+   ],
+   "q": "políticas",
+   "r": "Precio de KAYAK con impuestos y cargos de aeropuerto. Lo que se suma es la cobertura de daños, si la tomás, y los peajes.",
+   "extra": 38
+  },
+  "Alamo": {
+   "s": {
+    "t": "Collision Damage Waiver opcional; precio en el mostrador (estimado ~$30 por día). La responsabilidad civil mínima va incluida.",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "TollPass automático: $4,95 por día de uso (máximo $34,65 por alquiler) más peajes.",
+    "d": 8
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.alamo.com/en/customer-support/car-rental-faqs/toll-fees/other-states.html",
+    "https://www.enterprise.com/content/dam/e-links/TollPass-fy26.pdf"
+   ],
+   "q": "políticas",
+   "r": "Mismo grupo que Enterprise y National: peajes por día de uso y cobertura de daños opcional.",
+   "extra": 38
+  },
+  "National": {
+   "s": {
+    "t": "Loss Damage Waiver opcional (estimado ~$30 por día). La responsabilidad civil mínima va incluida.",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "TollPass automático: $4,95 por día de uso (máximo $34,65) más peajes.",
+    "d": 8
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [
+    "Conductor adicional: $15 por día (la pareja va gratis)."
+   ],
+   "f": [
+    "https://www.enterprise.com/content/dam/e-links/TollPass-fy26.pdf"
+   ],
+   "q": "políticas",
+   "r": "Mismo esquema que Enterprise.",
+   "extra": 38
+  },
+  "Hertz": {
+   "s": {
+    "t": "Loss Damage Waiver opcional (estimado ~$30 por día); según reseñas, presionan para venderlo.",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "PlatePass ilimitado: $14,99 por día.",
+    "d": 14.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.sunpass.com/en/tolls/rentalVehicles.shtml"
+   ],
+   "q": "políticas",
+   "r": "Precio de KAYAK con impuestos. Peajes con PlatePass a $14,99 por día y cobertura de daños opcional.",
+   "extra": 44.99
+  },
+  "Dollar": {
+   "s": {
+    "t": "Loss Damage Waiver opcional (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "PlatePass ilimitado: $14,99 por día (si no lo tomás, $9,99 de cargo administrativo).",
+    "d": 14.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.sunpass.com/en/tolls/rentalVehicles.shtml"
+   ],
+   "q": "políticas",
+   "r": "Mismo grupo que Hertz.",
+   "extra": 44.99
+  },
+  "Thrifty": {
+   "s": {
+    "t": "Loss Damage Waiver opcional (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "PlatePass ilimitado: $14,99 por día.",
+    "d": 14.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.sunpass.com/en/tolls/rentalVehicles.shtml"
+   ],
+   "q": "políticas",
+   "r": "Mismo grupo que Hertz.",
+   "extra": 44.99
+  },
+  "Avis": {
+   "s": {
+    "t": "Loss Damage Waiver opcional (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "e-Toll: $6,95 por día de uso (máximo $34,95) más peajes, o e-Toll Unlimited de $10,99 a $25,99 por día.",
+    "d": 10
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.avis.com/en/products-and-services/services/avis-e-toll.html",
+    "https://www.sunpass.com/en/tolls/rentalVehicles.shtml"
+   ],
+   "q": "políticas",
+   "r": "Precio de KAYAK con impuestos. Peajes con e-Toll y cobertura opcional.",
+   "extra": 40
+  },
+  "Budget": {
+   "s": {
+    "t": "Loss Damage Waiver opcional (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "e-Toll: $6,95 por día de uso (máximo $34,95) más peajes, o e-Toll Unlimited.",
+    "d": 10
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.sunpass.com/en/tolls/rentalVehicles.shtml"
+   ],
+   "q": "políticas",
+   "r": "Mismo grupo que Avis.",
+   "extra": 40
+  },
+  "Payless": {
+   "s": {
+    "t": "Cobertura de daños opcional (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "$7,95 por día de uso de peajes (máximo $37,95) más peajes.",
+    "d": 11
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.sunpass.com/en/tolls/rentalVehicles.shtml"
+   ],
+   "q": "políticas",
+   "r": "Grupo Avis, versión económica.",
+   "extra": 41
+  },
+  "SIXT": {
+   "s": {
+    "t": "Protecciones opcionales (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "Express Toll Unlimited opcional (precio en la reserva; estimado ~$13 por día).",
+    "d": 13
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "SIXT incluye impuestos en su tarifa; peajes y coberturas aparte.",
+   "extra": 43
+  },
+  "Europcar": {
+   "s": {
+    "t": "Coberturas opcionales (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "Programa de peajes (estimado ~$15 por día).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "Sin datos publicados de sus extras en Miami.",
+   "extra": 45
+  },
+  "Fox": {
+   "s": {
+    "t": "Coberturas opcionales (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "Peajes ilimitados: $14,49 por día (máximo 15 días).",
+    "d": 14.49
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.sunpass.com/en/tolls/rentalVehicles.shtml"
+   ],
+   "q": "políticas",
+   "r": "Hoy no pauta ni aparece en KAYAK para Miami.",
+   "extra": 44.49
+  },
+  "Advantage": {
+   "s": {
+    "t": "Coberturas opcionales (estimado ~$30 por día).",
+    "d": 30,
+    "ob": "opcional (sin ella quedás responsable por daños)"
+   },
+   "p": {
+    "t": "Programa de peajes (estimado ~$15 por día).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "Sin datos publicados.",
+   "extra": 45
+  },
+  "NU Car": {
+   "s": {
+    "t": "Hay que mostrar seguro de EE.UU. con responsabilidad civil, choque y daños (con al menos 4 meses de antigüedad); si no, se compra en el mostrador. Reseñas: unos $25 por día.",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU."
+   },
+   "p": {
+    "t": "SunPass: unos $14 por día según reseñas.",
+    "d": 14
+   },
+   "c": {
+    "t": "Su web ya muestra el total con impuestos y recargo de Florida ($3,60 por día por un Spark del 6 al 9 de enero).",
+    "d": 0
+   },
+   "dep": "$500 a $1.000 (reseñas)",
+   "o": [],
+   "f": [
+    "https://www.discovercars.com/partners/nucarrentals-2203",
+    "https://trustpilot.com/review/www.nucarrentals.com/location/miami"
+   ],
+   "q": "reseñas",
+   "r": "El precio de KAYAK o de su web es casi simbólico: el costo real está en el seguro obligatorio y el pase de peajes.",
+   "extra": 39
+  },
+  "Green Motion": {
+   "s": {
+    "t": "Si tu seguro no califica (aceptan pocas aseguradoras de EE.UU.), compran el suyo en el mostrador. Reseñas: hasta $50 por día.",
+    "d": 50,
+    "ob": "si no tenés seguro de EE.UU."
+   },
+   "p": {
+    "t": "SunPass: $12,99 por día.",
+    "d": 12.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "Varía por categoría",
+   "o": [
+    "Conductor adicional y menores de 26 con cargo extra."
+   ],
+   "f": [
+    "https://www.discovercars.com/partners/greenmotion-2203"
+   ],
+   "q": "políticas",
+   "r": "Uno de los más baratos en KAYAK, pero con seguro obligatorio caro para turistas.",
+   "extra": 62.99
+  },
+  "U-Save": {
+   "s": {
+    "t": "Seguro obligatorio si no tenés $500.000 de responsabilidad civil propia: $20 por día básico o $30 completo.",
+    "d": 20,
+    "ob": "si no tenés seguro de EE.UU."
+   },
+   "p": {
+    "t": "Peajes prepagos: $19,99 por día (el transpondedor no se puede sacar).",
+    "d": 19.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "$300 a $5.000 (FL: $2.000)",
+   "o": [],
+   "f": [
+    "https://www.discovercars.com/partners/usave-2203",
+    "https://parkingaccess.com/airport-parking/lot-u-save-airport-parking-mia"
+   ],
+   "q": "políticas",
+   "r": "Precio bajo en KAYAK; en el mostrador se suman seguro y peajes.",
+   "extra": 39.99
+  },
+  "AddCar": {
+   "s": {
+    "t": "Si no tenés seguro de EE.UU. hay que comprar el suyo (precio no publicado, estimado $25). Residentes de Florida con seguro propio pagan $9,99 por día de cargo administrativo.",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU."
+   },
+   "p": {
+    "t": "Pase de peajes: $15 a $20 por día (si no, $25 de multa por peaje).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "Alto según reseñas (hasta €5.000)",
+   "o": [],
+   "f": [
+    "https://www.discovercars.com/partners/addcar-2203"
+   ],
+   "q": "reseñas",
+   "r": "Reseñas reportan que el total termina en el triple de lo reservado.",
+   "extra": 40
+  },
+  "Zezgo": {
+   "s": {
+    "t": "Exigen seguro de terceros aunque tengas el tuyo (reseñas); precio no publicado (estimado $25).",
+    "d": 25,
+    "ob": "en la práctica"
+   },
+   "p": {
+    "t": "Peajes: $14,99 por día; si no, $26,62 de multa por peaje.",
+    "d": 14.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.discovercars.com/partners/zezgo-2203"
+   ],
+   "q": "reseñas",
+   "r": "Misma plataforma que RightCars.",
+   "extra": 39.99
+  },
+  "RightCars": {
+   "s": {
+    "t": "Seguro adicional poco claro: unos $8 por día según reseñas.",
+    "d": 8,
+    "ob": "en la práctica"
+   },
+   "p": {
+    "t": "SunPass con peajes incluidos: $13,99 por día; si no, $20 por peaje.",
+    "d": 13.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "Desde $300",
+   "o": [],
+   "f": [
+    "https://uk.qeeq.com/stores/store-204487-supplier-426"
+   ],
+   "q": "políticas",
+   "r": "",
+   "extra": 21.99
+  },
+  "America Car Rental": {
+   "s": {
+    "t": "Sin seguro de EE.UU. hay que comprarlo: SLI $39,99 por día (franquicia $1.000).",
+    "d": 39.99,
+    "ob": "si no tenés seguro de EE.UU."
+   },
+   "p": {
+    "t": "Peajes: activación $14,99 por día o prepago $19,99 por día; si no, $30 de multa por peaje.",
+    "d": 19.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "$2.500 ($1.000 si tomás el seguro)",
+   "o": [
+    "Conductor adicional: $9,99 por día.",
+    "Residentes de Florida: 125 millas por día."
+   ],
+   "f": [
+    "https://www.carrentalexpress.com/revolution/america-car-rental/policies/miami-airport/"
+   ],
+   "q": "políticas",
+   "r": "Cadena mexicana. Para turistas es de las más caras al final.",
+   "extra": 59.98
+  },
+  "Carwiz": {
+   "s": {
+    "t": "Seguros del exterior no se aceptan: hay que comprar TPL y CDW en el mostrador (reseñas: unos $39 por día).",
+    "d": 39,
+    "ob": "si no tenés seguro de EE.UU."
+   },
+   "p": {
+    "t": "Peajes prepagos: $19,99 por día (o $14,99 de activación).",
+    "d": 19.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "$500 a $1.000",
+   "o": [
+    "Menores de 25: $10 a $19,99 por día."
+   ],
+   "f": [
+    "https://carwiz.rent/en/important-information/miami-general-rental-requirements"
+   ],
+   "q": "políticas",
+   "r": "",
+   "extra": 58.99
+  },
+  "Priceless": {
+   "s": {
+    "t": "$30 por día de seguro si tu responsabilidad civil es menor a $500.000 (reseñas).",
+    "d": 30,
+    "ob": "si no tenés seguro de EE.UU."
+   },
+   "p": {
+    "t": "Pase de autopistas: $15 a $20 por día (reseñas).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.discovercars.com/partners/priceless-2203"
+   ],
+   "q": "reseñas",
+   "r": "",
+   "extra": 45
+  },
+  "Drivemore by Easirent": {
+   "s": {
+    "t": "Reseñas: seguro obligatorio de $25 a $30 por día.",
+    "d": 25,
+    "ob": "en la práctica"
+   },
+   "p": {
+    "t": "Easi-Express SunPass: $9,99 a $12,99 por día.",
+    "d": 12.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "$250 (con tarjeta de crédito)",
+   "o": [],
+   "f": [
+    "https://us.easirent.com/faqs/",
+    "https://www.discovercars.com/partners/easirent-2203"
+   ],
+   "q": "políticas",
+   "r": "",
+   "extra": 37.99
+  },
+  "Easirent": {
+   "s": {
+    "t": "Reseñas: seguro obligatorio de $25 a $30 por día.",
+    "d": 25,
+    "ob": "en la práctica"
+   },
+   "p": {
+    "t": "Easi-Express SunPass: $9,99 a $12,99 por día.",
+    "d": 12.99
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "$250 (con tarjeta de crédito)",
+   "o": [],
+   "f": [
+    "https://us.easirent.com/faqs/",
+    "https://www.discovercars.com/partners/easirent-2203"
+   ],
+   "q": "políticas",
+   "r": "",
+   "extra": 37.99
+  },
+  "FlexWays": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes recomendado (precio no publicado); si no, $25 de multa por peaje.",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [
+    "https://www.discovercars.com/partners/flexways-2203"
+   ],
+   "q": "estimado",
+   "r": "",
+   "extra": 40
+  },
+  "NextCar": {
+   "s": {
+    "t": "Reseñas: presión para comprar seguro (precio no publicado, estimado $25).",
+    "d": 25,
+    "ob": "en la práctica"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "Hasta $2.500 (reseñas)",
+   "o": [],
+   "f": [
+    "https://www.discovercars.com/partners/nextcar-2203"
+   ],
+   "q": "reseñas",
+   "r": "Comparte shuttle con Routes, Mex y One Switch.",
+   "extra": 40
+  },
+  "Mex Rent A Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "$500 a $2.500 según cobertura",
+   "o": [],
+   "f": [
+    "https://www.mexrentacar.com/en/terms-and-conditions/36-miami-terms-conditions"
+   ],
+   "q": "estimado",
+   "r": "",
+   "extra": 40
+  },
+  "Routes": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "Mismo grupo que NextCar y Mex.",
+   "extra": 40
+  },
+  "Street Rent a Car": {
+   "s": {
+    "t": "Incluye CDW, SLI y robo (franquicia $1.000).",
+    "d": 0,
+    "ob": "incluido"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Su web muestra el total del alquiler.",
+    "d": 0
+   },
+   "dep": "$500",
+   "o": [],
+   "f": [],
+   "q": "web",
+   "r": "Precio de su web con seguro incluido; peajes aparte (estimado).",
+   "extra": 15
+  },
+  "Stride": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "Su web (rentcar.rent) cobra igual todo el año; las coberturas se agregan al reservar.",
+   "extra": 40
+  },
+  "Clubs Car Rental": {
+   "s": {
+    "t": "En sus anuncios ofrece $39,99 por día con LDW, millas ilimitadas y conductor adicional; el precio 'desde' de la web no lo incluye (estimado +$12 por día).",
+    "d": 12,
+    "ob": "opcional"
+   },
+   "p": {
+    "t": "Peajes no incluidos (estimado $15 por día).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "",
+   "extra": 27
+  },
+  "Senda": {
+   "s": {
+    "t": "Seguro a todo riesgo incluido según su web.",
+    "d": 0,
+    "ob": "incluido"
+   },
+   "p": {
+    "t": "SunPass opcional al reservar (estimado $13 por día).",
+    "d": 13
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "web",
+   "r": "",
+   "extra": 13
+  },
+  "Americars": {
+   "s": {
+    "t": "CDW: $20 por día.",
+    "d": 20,
+    "ob": "si no tenés seguro de EE.UU."
+   },
+   "p": {
+    "t": "Peajes: $9,99 por día.",
+    "d": 9.99
+   },
+   "c": {
+    "t": "Precio web sin impuestos: +7% de impuesto, +$6 de recargo y +$3 de tasa de ubicación por alquiler (unos $3 por día en 3 días).",
+    "d": 3,
+    "tax": 0.07
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "web",
+   "r": "",
+   "extra": 32.99
+  },
+  "Super Nice Rent a Car": {
+   "s": {
+    "t": "Dicen que su precio es final, sin cargos ocultos ni depósito.",
+    "d": 0,
+    "ob": "incluido"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "Sin depósito (según su web)",
+   "o": [],
+   "f": [],
+   "q": "web",
+   "r": "",
+   "extra": 15
+  },
+  "Rent Smart": {
+   "s": {
+    "t": "Anuncian precio final garantizado (\"lo que ves es lo que pagás\").",
+    "d": 0,
+    "ob": "incluido"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "",
+   "extra": 15
+  },
+  "MIA Auto Rental": {
+   "s": {
+    "t": "Sus anuncios dicen que el precio incluye impuestos, mantenimiento y seguro.",
+    "d": 0,
+    "ob": "incluido"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "",
+   "extra": 15
+  },
+  "Inter cars rentals": {
+   "s": {
+    "t": "Sus anuncios muestran el total con impuestos.",
+    "d": 0,
+    "ob": "incluido"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "",
+   "extra": 15
+  },
+  "ACO Rent A Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Ace": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [
+    "Menores de 25: unos $25 por día."
+   ],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "American Luxury Rentals": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Auto Rental 504 Miami": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Autounion": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Blue Auto Trading": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Boutique Rent a Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Bsafe Miami Auto Rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "CAR2GO Rent a Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Capital Rent A Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Car Rental Airport": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Drive A Rent a Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Drive Rental Cars": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Drive365": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Drivus": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Dynasty Luxury Rentals": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Economy Rent a Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "Reseñas en Florida: no aceptan seguros propios y cobran extra con tarjeta de débito. Uso lo típico de las locales.",
+   "extra": 40
+  },
+  "Ecovia": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Elite Rent a Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Family Auto Rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Florida Premium Rentacar": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Florida Rental Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Global Rent A Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Hub Rent a Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Miami Life Cars": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Movly": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Mundocar Rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "One Rental - Miami": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "OC Car Rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "PY Rentals": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Prestige Luxury Rentals": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Rent-A-Wreck": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "SKY auto rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Stars Car Rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Surprice": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "TB Florida Car Rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Todo Auto Rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Troy Rent a Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "United Rent A Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Via Rent a Car Miami": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "York Car Rental": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  },
+  "Zoom Rent A Car": {
+   "s": {
+    "t": "No publican el precio: a quien no trae seguro de EE.UU. se le cobra cobertura en el mostrador (lo típico en las locales de Miami es $20 a $40 por día).",
+    "d": 25,
+    "ob": "si no tenés seguro de EE.UU. (estimado)"
+   },
+   "p": {
+    "t": "Pase de peajes: en las locales de Miami cuesta entre $12,99 y $19,99 por día (estimado).",
+    "d": 15
+   },
+   "c": {
+    "t": "Ninguno aparte: el precio publicado ya trae impuestos y cargos de aeropuerto.",
+    "d": 0
+   },
+   "dep": "No informado",
+   "o": [],
+   "f": [],
+   "q": "estimado",
+   "r": "No publican sus extras: uso lo típico de las rentadoras locales de Miami.",
+   "extra": 40
+  }
+ }
+}

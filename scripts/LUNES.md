@@ -114,6 +114,13 @@ fechas de 3 días o más), y Google de todas las rentadoras.
 - Si el calendario se extiende a 2028, cambiar AN en el script.
 - La solapa "Tarifas 2027" de la app compara esto con las sugeridas; no publicar tarifas internas ("RATES INTERNOS") ni la ocupación de HQ.
 
+## 3d. Extras y precio final (app/extras.json)
+- Guarda por rentadora lo que se suma al precio publicado: seguro básico (s), peajes (p), cargos obligatorios (c, con `tax` si el precio publicado no trae impuestos), depósito, otros, fuentes y calidad (`q`: web / políticas / reseñas / estimado). `extra` = lo que se suma por día.
+- Precio final = KAYAK por día + c.d + s.d + p.d. Para precios de web sin impuestos: (precio + c.d) × (1 + tax) + s.d + p.d. Loop: (tarifa HQ + 39,66) × 1,07.
+- Todas las solapas (Comparar, ficha, Tarifas 2027) usan estos finales. Si aparece una rentadora nueva y no está en `ag`, la app usa `def` (Local $25+$15, Grande $30+$10) y la marca como estimado.
+- Revisarlo una vez por mes o cuando una rentadora cambie sus cargos: si al cotizar en su web se ven los extras, actualizar su entrada, pasar `q` a "web" y cambiar `updated`. Si Loop cambia sus cargos en HQ, actualizar `ag["Loop Rent a Car"].c.d`.
+- Nunca reservar ni cargar datos: mirar solo hasta la pantalla de extras.
+
 ## 4. Cerrar
 
 1. `python3 scripts/alertas.py fin HOY "Actualizado: búsqueda del día, N quincenas y Google de M rentadoras. X alertas."`

@@ -201,7 +201,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .vsr details p{margin:4px 0 0}
 #s-cmp .seg{display:flex;overflow-x:auto;max-width:100%}#s-cmp .seg button{flex:1;white-space:nowrap}
 .tabbar button{font-size:11px;min-width:0}
-@media(max-width:600px){.tabbar{padding-left:4px;padding-right:4px}.tabbar .wrap{gap:0}.tabbar button{flex:1 1 auto;min-width:auto;font-size:10px;letter-spacing:-.2px;white-space:nowrap;padding:0 1px}.tabbar button[aria-selected=true] svg{padding:2px 8px;width:38px}}
+@media(max-width:600px){.tabbar{padding-left:4px;padding-right:4px}.tabbar .wrap{gap:0}.tabbar .wrap{overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabbar .wrap::-webkit-scrollbar{display:none}.tabbar button{flex:0 0 auto;min-width:54px;font-size:10px;letter-spacing:-.2px;white-space:nowrap;padding:0 3px}.tabbar button[aria-selected=true] svg{padding:2px 8px;width:38px}}
 .vsr{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .vsr.me{background:var(--teal2);border-color:transparent}
 .vsr .t{display:flex;justify-content:space-between;gap:8px;font-weight:700}
@@ -279,6 +279,14 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
 .tplan td.tc{text-align:center}.tplan td.tc b{font-size:13.5px}.tplan td.mb{background:#e3f5f0}.tplan td.b{background:#f0faf7}.tplan td.c{background:#fef5e4}.tplan td.mc{background:#fde4da}
 .tleg{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
 .rlink button{font:inherit;font-weight:800;color:var(--teal-d);background:none;border:0;padding:0;cursor:pointer}
+.exloop{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal2) inset}.exk{margin-top:10px!important;background:var(--teal2);border-radius:10px;padding:8px 10px;font-size:14px!important}
+.exr{display:grid;grid-template-columns:118px 1fr;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px}.exr span{font-weight:700;color:var(--mute);font-size:12.5px}.exr p{margin:0!important;font-size:13.5px!important;line-height:1.45!important}.exd{white-space:nowrap;color:var(--ink)}
+.exs{font-size:13px!important;margin:6px 0 4px!important}.exu{font-size:12px!important;color:var(--mute)!important;margin-top:8px!important}.exu a{color:var(--teal-d)}
+.exg{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}.exc .m{margin:2px 0 6px!important}
+.exf{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}.exf input{flex:1;min-width:180px;max-width:320px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font:inherit}.exf .seg{margin:0}
+.tv.q1{background:var(--teal2);color:var(--teal-d)}.tv.q2{background:#e6eef8;color:#2c5282}.tv.q3{background:#fdebc8;color:#8a5a00}.tv.q4{background:#f1f1ec;color:#6b6b55}
+.exT td small{display:block;font-size:11px;color:var(--mute);font-weight:600}.exT tr.me td{background:var(--teal2)}.exT td:last-child{white-space:nowrap}
+@media(max-width:600px){.exr{grid-template-columns:96px 1fr}}
 .reps{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
 .rep .hd2{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.rep .rf{font-size:13px;font-weight:700;color:var(--teal-d);white-space:nowrap}
 .rep.due{border-color:#e9a23b;box-shadow:0 0 0 2px #f6d9a6 inset}
@@ -492,8 +500,15 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <!-- TARIFAS 2027 -->
   <section class="screen" id="s-tar" hidden>
     <h1>Tarifas 2027</h1>
-    <p class="sub">Tus tarifas de HQ comparadas con lo que te sugiero según el mercado, las temporadas y tu ocupación. Elegí qué buscás y una fecha.</p>
+    <p class="sub">Tus tarifas comparadas con lo que te sugiero según el mercado, las temporadas y tu ocupación, en <b>precio final</b> (lo que termina pagando el cliente). Elegí qué buscás y una fecha.</p>
     <div id="tarBox"></div>
+  </section>
+
+  <!-- EXTRAS -->
+  <section class="screen" id="s-ext" hidden>
+    <h1>Extras: del precio publicado al final</h1>
+    <p class="sub">Todo lo que cada rentadora suma por fuera del precio que publica: seguro básico, peajes, cargos obligatorios y depósito. Con esto la app calcula los precios finales.</p>
+    <div id="extBox"></div>
   </section>
 
   <!-- RECOMENDACIONES -->
@@ -528,6 +543,7 @@ details.sum p{margin:0 0 4px;font-size:15px;line-height:1.55}
   <button data-v="cmp" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4 3 8l4 4M3 8h13M17 20l4-4-4-4M21 16H8"/></svg>Comparar</button>
   <button data-v="cal" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendario</button>
   <button data-v="tar" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span class="tl">Tarifas</span><span class="tL">Tarifas 2027</span></button>
+  <button data-v="ext" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7h6M9 11h6M9 15h3"/><rect x="5" y="3" width="14" height="18" rx="2"/></svg>Extras</button>
   <button data-v="rec" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span class="tl">Consejos</span><span class="tL">Recomendaciones</span></button>
   <button data-v="promo" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg><span class="tl">Promos</span><span class="tL">Promociones</span></button>
   <button data-v="mas" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg>Más</button>
@@ -561,14 +577,20 @@ const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},s
 let D=null,snaps=[],cfg={loopPrices:{}},cal=[];
 let cat=store.get("cat")||"intermedio",loc="aeropuerto",src=store.get("src")||"kayak",fin=store.get("fin")==="1";
 let vSort="fin",cmpI=-1,view=(location.hash||"").replace("#","")||"hoy",rFilter="all",rAll=false,gSort="rating",calMonth=null;
-if(!["hoy","rank","cmp","cal","tar","rec","promo","mas"].includes(view))view="hoy";
+if(!["hoy","rank","cmp","cal","tar","ext","rec","promo","mas"].includes(view))view="hoy";
 
 const latest=()=>snaps[snaps.length-1],prev=()=>snaps[snaps.length-2];
 const useD=()=>src==="directo"&&loc==="aeropuerto";
 const kp=(a,k)=>a?.cats?.[k]??null,dp=(a,k)=>a?.direct?.cats?.[k]??null;
 const estP=(p,incl)=>{if(p==null)return null;const E=latest()?.estimate||{tax:.07,fees_day:3,cdw_day:20,tolls_day:9.99};incl=incl||{};return Math.round((p+(incl.impuestos?0:p*E.tax+E.fees_day)+(incl.seguro?0:E.cdw_day)+(incl.peajes?0:E.tolls_day))*100)/100};
 const inclOf=a=>useD()?(a?.direct?.incl||{}):(latest()?.kayakIncl||{impuestos:true});
-const price=(a,k)=>{if(!a)return null;const p=a.me?(a.cats?.[k]??null):(useD()?dp(a,k):kp(a,k));return fin?estP(p,a.me?a.incl:inclOf(a)):p};
+let EXT=null;const LOOPX="Loop Rent a Car";
+const extOf=(n,t)=>{if(!EXT)return null;const e=EXT.ag?.[n];if(e)return e;const d=EXT.def?.[t==="Grande"?"Grande":"Local"]||{s:25,p:15};return {s:{d:d.s,t:"Estimado",ob:"estimado"},p:{d:d.p,t:"Estimado"},c:{d:0,t:""},q:"estimado",extra:d.s+d.p,gen:1}};
+const finalOf=(a,p)=>{if(p==null)return null;const e=a?.me?EXT?.ag?.[LOOPX]:extOf(a?.name,a?.type);if(!e)return estP(p,a?.me?a?.incl:inclOf(a));return Math.round(((p+(e.c?.d||0))*(1+(e.c?.tax||0))+(e.s?.d||0)+(e.p?.d||0))*100)/100};
+const LOOPF=p=>p==null?null:finalOf({me:1},p);
+const loopFix=()=>{const e=EXT?.ag?.[LOOPX];return e?{d:e.c.d,t:e.c.tax||0}:{d:0,t:0}};
+const webFor=f=>{const x=loopFix();return Math.max(0,Math.round((f/(1+x.t)-x.d)*100)/100)};
+const price=(a,k)=>{if(!a)return null;const p=a.me?(a.cats?.[k]??null):(useD()?dp(a,k):kp(a,k));return fin?finalOf(a,p):p};
 const LOOPN="Loop (tu web)";
 const loopAg=s=>{if(loc!=="aeropuerto"||!s)return null;const L=s.loop?.cats?s.loop:(s===latest()?{cats:cfg.loopPrices||{},incl:cfg.loopIncl||{}}:null);if(!L)return null;
   const cats=Object.fromEntries(Object.entries(L.cats||{}).filter(([,v])=>+v>0).map(([k,v])=>[k,+v]));if(!Object.keys(cats).length)return null;
@@ -744,10 +766,10 @@ function renderCmp(){
   const sr=s.search||{};
   $("vTitle").textContent=`KAYAK contra su web · ${CN[k]}`;
   $("vSub").textContent=`Retiro ${fdate(sr.from)} → ${fdate(sr.to)} (${sr.days} día${sr.days>1?"s":""}) · buscado el ${fdate(s.date)}. Precio por día. El final estimado le suma a la tarifa de la web lo que no incluye.`;
-  const rows=(s.agencies||[]).map(a=>{const K=kp(a,k),W=dp(a,k),F=estP(W,a.direct?.incl);return {n:a.name,K,W,F,dir:!!a.direct,incl:a.direct?.incl||{},g:a.google,t:a.type,note:a.direct?.note||""}});
+  const rows=(s.agencies||[]).map(a=>{const K=kp(a,k),W=dp(a,k),F=EXT?finalOf(a,W):estP(W,a.direct?.incl);return {n:a.name,K,W,F,dir:!!a.direct,incl:a.direct?.incl||{},g:a.google,t:a.type,note:a.direct?.note||""}});
   const LP=s===L0?{cats:cfg.loopPrices||{},incl:cfg.loopIncl||{},note:cfg.loopNote}:(s.loop||{});
   const me=+LP.cats?.[k]||null;
-  rows.push({n:"Loop (tu web)",K:null,W:me,F:me?estP(me,LP.incl||{}):null,dir:true,incl:LP.incl||{},g:cfg.loopGoogle,me:1,note:LP.note||""});
+  rows.push({n:"Loop (tu web)",K:null,W:me,F:me?(EXT?LOOPF(me):estP(me,LP.incl||{})):null,dir:true,incl:LP.incl||{},g:cfg.loopGoogle,me:1,note:LP.note||""});
   const key=r=>vSort==="web"?r.W:vSort==="dif"?(r.K!=null&&r.W!=null?-Math.abs(r.W-r.K)/r.K:null):r.F;
   const grp=r=>r.W!=null?0:r.K!=null?1:2;
   rows.sort((a,b)=>{const ka=key(a),kb=key(b);if(ka!=null&&kb!=null&&ka!==kb)return ka-kb;if((ka==null)!==(kb==null))return ka==null?1:-1;return grp(a)-grp(b)||((a.K??1e9)-(b.K??1e9))||a.n.localeCompare(b.n)});
@@ -796,6 +818,7 @@ $("gSort").onclick=e=>{const b=e.target.closest("button");if(b){gSort=b.dataset.
 function setView(v,scroll){view=v;
   document.querySelectorAll(".screen").forEach(x=>x.hidden=x.id!=="s-"+v);
   document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-selected",b.dataset.v===v));
+  {const sb=document.querySelector(`#tabs button[data-v="${v}"]`);const w=$("tabs");if(sb&&w&&w.scrollWidth>w.clientWidth){const r=sb.getBoundingClientRect(),q=w.getBoundingClientRect();w.scrollLeft+=r.left-q.left-(q.width-r.width)/2}}
   history.replaceState(history.state,"",v==="hoy"?location.pathname:"#"+v);
   if(scroll)scrollTo({top:0});
 }
@@ -869,11 +892,12 @@ function recoCalc(e){
 /* tarifas sugeridas por mes */
 const TF={1:.85,2:.92,3:1,4:1.1,5:1.25},TP={1:.25,2:.4,3:.5,4:.7,5:.85};
 function tarMonths(){const t=new Date();let y=t.getFullYear(),m=t.getMonth()+1;if(t.getDate()>=20){m++;if(m>12){m=1;y++}}const L=[];for(let i=0;i<12;i++){L.push([y,m]);m++;if(m>12){m=1;y++}}return L}
+const TW=x=>EXT?x:toWeb(x);
 function tarCalc(){
   if(!RECO)return null;const LV=Object.fromEntries(RECO.months.map(x=>[x.m,x.lvl])),MS=tarMonths(),R={};
   for(const [k] of CATS){const M=MS.map(([y,m])=>{const pre=`${y}-${String(m).padStart(2,"0")}`,E=cal.filter(e=>e.search.from.startsWith(pre)),all=[],good=[],lp=[];
-      const allL=[],goodL=[];for(const e of E){const lv=e.loop?.cats?.[k];if(lv!=null)lp.push(lv);for(const a of (e.agencies||[])){if(a.me)continue;const v=kp(a,k);if(v==null||v<20)continue;const g=a.google,gd=g&&g.rating>=4&&g.reviews>=100,lo=a.type!=="Grande";all.push(v);if(gd)good.push(v);if(lo){allL.push(v);if(gd)goodL.push(v)}}}
-      const b=goodL.length>=5?goodL:allL.length>=5?allL:good.length>=5?good:all;return {y,m,lvl:LV[m]||3,n:b.length,q1:b.length?toWeb(qtl(b,.25)):null,md:b.length?toWeb(qtl(b,.5)):null,q3:b.length?toWeb(qtl(b,.75)):null,loop:lp.length?lp.reduce((s,x)=>s+x,0)/lp.length:null}});
+      const allL=[],goodL=[];for(const e of E){const lv=e.loop?.cats?.[k];if(lv!=null)lp.push(lv);for(const a of (e.agencies||[])){if(a.me)continue;const v0=kp(a,k);if(v0==null||v0<20)continue;const v=EXT?finalOf(a,v0):v0;const g=a.google,gd=g&&g.rating>=4&&g.reviews>=100,lo=a.type!=="Grande";all.push(v);if(gd)good.push(v);if(lo){allL.push(v);if(gd)goodL.push(v)}}}
+      const b=goodL.length>=5?goodL:allL.length>=5?allL:good.length>=5?good:all;return {y,m,lvl:LV[m]||3,n:b.length,q1:b.length?TW(qtl(b,.25)):null,md:b.length?TW(qtl(b,.5)):null,q3:b.length?TW(qtl(b,.75)):null,loop:lp.length?lp.reduce((s,x)=>s+x,0)/lp.length:null}});
     const med=A=>A.length?qtl(A,.5):null,B={};for(const s of ["q1","md","q3"])B[s]=med(M.filter(x=>x[s]!=null).map(x=>x[s]/TF[x.lvl]));
     if(B.md==null)continue;
     R[k]=M.map(x=>{const w=x.n>=8?.6:x.n>=4?.5:x.n?.3:0,f=TF[x.lvl],sm={};for(const s of ["q1","md","q3"])sm[s]=(x[s]!=null?w*x[s]:0)+(1-w)*B[s]*f;
@@ -886,6 +910,39 @@ function tarCalc(){
   for(let i=0;i<12;i++){for(let j=1;j<UP.length;j++){const p=R[UP[j-1]][i],c=R[UP[j]][i];for(const f of ["sug","lo","hi"])if(c[f]<p[f])c[f]=p[f]}
     for(let j=1;j<DN.length;j++){const p=R[DN[j-1]][i],c=R[DN[j]][i];for(const f of ["sug","lo","hi"])if(c[f]>p[f])c[f]=p[f]}}
   return R}
+/* ---------- Extras ---------- */
+let extF="all",extQ="",extS="extra";
+const QL={web:["Su web","q1"],"políticas":["Políticas publicadas","q2"],"reseñas":["Según reseñas","q3"],estimado:["Estimado","q4"]};
+function extRow(l,o){return o&&o.t?`<div class="exr"><span>${l}</span><p>${esc(o.t)}${o.d!=null?` <b class="exd">${o.d?"+"+esc(usd(o.d))+"/día":"incluido"}</b>`:""}</p></div>`:""}
+function renderExt(){const box=$("extBox");if(!box)return;if(!EXT){box.innerHTML=`<p class="empty">Cargando…</p>`;return}
+  const L=EXT.ag[LOOPX],k=cat,cl=CATS.find(c=>c[0]===k)?.[1]||k,S=latest();
+  const lp=+(cfg.loopPrices||{})[k]||null,sr=S?.search||{};
+  let h=`<div class="rc exloop"><div class="hd2"><b>Loop Rent a Car (tu web)</b><span class="tv ok">tu precio</span></div>
+  <p class="m">${esc(L.r)}</p>${extRow("Seguro básico",L.s)}${extRow("Peajes",L.p)}${extRow("Cargos obligatorios",{t:L.c.t,d:L.c.d})}
+  <div class="exr"><span>Depósito</span><p>${esc(L.dep)}</p></div>${L.o.length?`<div class="exr"><span>Otros</span><p>${L.o.map(esc).join(" ")}</p></div>`:""}
+  ${lp?`<p class="exk">${esc(cl)} en la búsqueda del día: <b>${esc(usd(lp))}</b> en tu web → <b>${esc(usd(LOOPF(lp)))} por día final</b>. Aunque la tarifa fuera $0, tu final arranca en ${esc(usd(LOOPF(0)))} por día.</p>`:""}</div>`;
+  // comparativa de la búsqueda del día
+  const rows=(S?.agencies||[]).map(a=>{const v=kp(a,k);if(v==null)return null;const e=extOf(a.name,a.type);return {n:a.name,t:a.type,v,f:finalOf(a,v),x:e}}).filter(Boolean).sort((a,b)=>a.f-b.f);
+  if(lp)rows.push({n:"Loop (tu web)",me:1,v:lp,f:LOOPF(lp)});rows.sort((a,b)=>a.f-b.f);
+  h+=`<div class="rsec" style="margin-top:18px"><h2>${esc(cl)}: publicado contra final</h2><p class="sub">Búsqueda del día (${esc(fdate(sr.from))} al ${esc(fdate(sr.to))}), precio por día. Cambiá la categoría arriba.</p>
+  <div class="rc" style="overflow-x:auto;padding:8px"><table class="rt exT"><thead><tr><th>Rentadora</th><th>Publicado</th><th>Se suma</th><th>Final</th></tr></thead><tbody>${rows.map((r,i)=>`<tr class="${r.me?"me":""}"><td><b>${i+1}. ${esc(r.n)}</b>${r.me?"":`<small>${r.t==="Grande"?"Cadena":"Local"} · ${esc(QL[r.x?.q]?.[0]||"Estimado")}</small>`}</td><td>${esc(usd(r.v))}</td><td>+${esc(usd(Math.round((r.f-r.v)*100)/100))}</td><td><b>${esc(usd(r.f))}</b></td></tr>`).join("")}</tbody></table></div>
+  <p class="note" style="margin:8px 0 0">${esc(EXT.nota)}</p></div>`;
+  // fichas
+  const all=Object.entries(EXT.ag).filter(([n])=>n!==LOOPX).map(([n,e])=>{const t=CH.has(n)?"Grande":"Local";return {n,e,t}}).filter(x=>(extF==="all"||(extF==="Grande")===(x.t==="Grande"))&&(!extQ||norm(x.n).includes(norm(extQ))));
+  all.sort((a,b)=>extS==="az"?a.n.localeCompare(b.n):b.e.extra-a.e.extra);
+  h+=`<div class="rsec"><h2>Qué cobra cada rentadora</h2><p class="sub">${Object.keys(EXT.ag).length-1} rentadoras. "Se suma" es lo que agrega por día un turista sin seguro de EE.UU. para tener lo mismo que da Loop.</p>
+  <div class="exf"><input type="search" id="extQ" placeholder="Buscar rentadora" value="${esc(extQ)}"><div class="seg" id="extF"><button data-v="all" aria-pressed="${extF==="all"}">Todas</button><button data-v="Local" aria-pressed="${extF==="Local"}">Locales</button><button data-v="Grande" aria-pressed="${extF==="Grande"}">Cadenas</button></div><div class="seg" id="extS"><button data-v="extra" aria-pressed="${extS==="extra"}">Más se suma</button><button data-v="az" aria-pressed="${extS==="az"}">A–Z</button></div></div>
+  <div class="exg">${all.map(({n,e,t})=>`<div class="rc exc"><div class="hd2"><b>${esc(n)}</b><span class="tv ${QL[e.q]?.[1]||"q4"}">${esc(QL[e.q]?.[0]||"Estimado")}</span></div><p class="m">${t==="Grande"?"Cadena grande":"Local"} · se suma <b>${esc(usd(e.extra))} por día</b></p>
+  ${e.r?`<p class="exs">${esc(e.r)}</p>`:""}${extRow("Seguro básico",e.s)}${extRow("Peajes",e.p)}${e.c?.d?extRow("Cargos obligatorios",e.c):e.c?.t?`<div class="exr"><span>Cargos</span><p>${esc(e.c.t)}</p></div>`:""}
+  <div class="exr"><span>Depósito</span><p>${esc(e.dep||"No informado")}</p></div>${e.o?.length?`<div class="exr"><span>Otros</span><p>${e.o.map(esc).join(" ")}</p></div>`:""}
+  ${e.f?.length?`<p class="exu">Fuentes: ${e.f.map(u=>{let d=u;try{d=new URL(u).hostname.replace("www.","")}catch(x){}return `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(d)}</a>`}).join(" · ")}</p>`:""}</div>`).join("")}</div>
+  <p class="note" style="margin:10px 0 0">Datos al ${esc(fdate(EXT.updated))}. "Su web": lo vi al cotizar en su sistema de reservas. "Políticas publicadas": sus términos o los de las agencias que la venden. "Según reseñas": lo que cuentan clientes en Google, Trustpilot o DiscoverCars. "Estimado": no publican sus extras y uso lo típico de su tipo (locales: $25 de seguro y $15 de peajes por día; cadenas: $30 de cobertura de daños y $10 de peajes).</p></div>`;
+  box.innerHTML=h;
+  $("extQ").oninput=ev=>{extQ=ev.target.value;const p=ev.target.selectionStart;renderExt();const i=$("extQ");i.focus();try{i.setSelectionRange(p,p)}catch(x){}};
+  $("extF").onclick=ev=>{const b=ev.target.closest("[data-v]");if(b){extF=b.dataset.v;renderExt()}};
+  $("extS").onclick=ev=>{const b=ev.target.closest("[data-v]");if(b){extS=b.dataset.v;renderExt()}};
+}
+const CH=new Set(["Hertz","Avis","Budget","Enterprise","Alamo","National","Dollar","Thrifty","SIXT","Payless","Europcar","Fox","Advantage"]);
 /* ---------- Tarifas 2027 ---------- */
 let TAR=null,tarD=null,tarObj=store.get("tarObj")||"auto";
 const OBJ=[["auto","Automático"],["llenar","Llenar rápido"],["equil","Equilibrio"],["precio","Mejor precio"]];
@@ -896,7 +953,7 @@ const OBJT={auto:"Lo decide la app: en meses flojos o si vas atrasado con la ocu
 const TCN={economico:"Económico",grande:"Full-size",suv:"SUV",suv_grande:"SUV grande",van:"Minivan",premium:"Premium"};
 const TSH={"Economy Sedan":"Economy","Large Sedan":"Large Sedan","Standard SUV":"Standard SUV","Large SUV":"Large SUV","Full Size SUV":"Full Size SUV","Minivan":"Minivan","Convertible":"Convertible"};
 const TVL={mb:"muy barato",b:"barato",ok:"bien",c:"caro",mc:"muy caro"};
-function hqR(c,iso){for(const r of c.r)if(r[0]<=iso&&iso<=r[1])return {d:r[2],l:r[3]};return null}
+function hqR(c,iso){for(const r of c.r)if(r[0]<=iso&&iso<=r[1])return EXT?{d:LOOPF(r[2]),l:LOOPF(r[3]),w:r[2],wl:r[3]}:{d:r[2],l:r[3],w:r[2],wl:r[3]};return null}
 function picosOn(iso){return (RECO?.picos||[]).filter(p=>p.f&&p.f<=iso&&iso<=p.to)}
 function sugAt(R,k,iso,noPico){const y=+iso.slice(0,4),m=+iso.slice(5,7),x=R?.[k]?.find(t=>t.y===y&&t.m===m);if(!x)return null;
   const P=noPico?[]:picosOn(iso),pct=P.length?Math.max(...P.map(p=>p.pct)):0,f=1+pct/100,o=tarObj;
@@ -905,7 +962,7 @@ function sugAt(R,k,iso,noPico){const y=+iso.slice(0,4),m=+iso.slice(5,7),x=R?.[k
 function tarV(l,s){if(l==null||!s)return null;const r=l/s.v;return r<.7?"mb":r<.9?"b":r<=1.12?"ok":r<=1.35?"c":"mc"}
 function mktAt(iso){const E=cal.filter(e=>e.search?.from);if(!E.length)return null;
   return E.find(e=>e.search.from<=iso&&iso<e.search.to&&e.search.days>1)||E.slice().sort((a,b)=>Math.abs(pd(a.search.from)-pd(iso))-Math.abs(pd(b.search.from)-pd(iso)))[0]}
-function mktCat(e,k){const A=[],C=[];for(const a of e?.agencies||[]){if(a.me)continue;const v=kp(a,k);if(v==null||v<15)continue;const x={n:a.name,v:toWeb(v),g:!!(a.google&&a.google.rating>=4&&a.google.reviews>=100)};(a.type==="Grande"?C:A).push(x)}
+function mktCat(e,k){const A=[],C=[];for(const a of e?.agencies||[]){if(a.me)continue;const v0=kp(a,k);if(v0==null||v0<15)continue;const v=EXT?finalOf(a,v0):toWeb(v0);const x={n:a.name,v,g:!!(a.google&&a.google.rating>=4&&a.google.reviews>=100)};(a.type==="Grande"?C:A).push(x)}
   const G=A.filter(x=>x.g),B=G.length>=3?G:A;C.sort((a,b)=>a.v-b.v);const ch=C.length?C[Math.floor((C.length-1)/2)].v:null;if(!B.length)return ch==null?null:{lo:null,hi:null,n:0,ch,nc:C.length};B.sort((a,b)=>a.v-b.v);return {lo:B[0],hi:B[B.length-1],n:B.length,good:B===G,ch,nc:C.length}}
 const tLong=iso=>pd(iso).toLocaleDateString("es-AR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 const tShort=(a,b)=>{const A=pd(a),B=pd(b),m=x=>MES[x.getMonth()].slice(0,3).toLowerCase();return a===b?A.getDate()+" "+m(A):A.getMonth()===B.getMonth()?A.getDate()+" al "+B.getDate()+" "+m(B):A.getDate()+" "+m(A)+" al "+B.getDate()+" "+m(B)};
@@ -919,28 +976,28 @@ function dayHtml(R,CL,iso){
   let h=`<div class="rc tday"><div class="tdh"><b>${esc(cap(tLong(iso)))}</b><span class="tt ${tag[0]}">${esc(tag[1])}</span></div>
   <p class="m">${M?`Demanda ${esc(M.t.toLowerCase())} (${lvl} de 5). `:""}${pc?`Ocupación de ${esc(MES[m-1].toLowerCase())}: ${Math.round(pc.pct)}% reservado, cierre proyectado ${Math.round(pc.proj)}% (${pc.est==="atr"?"atrasado":pc.est==="ade"?"adelantado":"en ritmo"}).`:""}</p></div>
   <div class="tcards">${rows.map(({c,q,s,v,mk})=>`<div class="rc tcar ${v||""}"><div class="tch"><span><b>${esc(TCN[c.k]||c.k)}</b><small>${esc(c.n)}</small></span>${v?`<span class="tv ${v}">${TVL[v]}</span>`:""}</div>
-    ${q&&s?`<div class="tnum"><div><small>Cobrás</small><b>${esc(usd(q.d))}</b></div><div><small>Sugerida</small><b class="sg">${esc(usd(s.v))}</b></div><div><small>Rango</small><span>${esc(usd(s.lo))}–${esc(usd(s.hi))}</span></div></div>${tBar(q.d,s)}
-    <p class="tmk">${v==="mb"||v==="b"?`Podés subir ${esc(usd(s.v-q.d))} por día.`:v==="mc"||v==="c"?`Estás ${esc(usd(q.d-s.v))} arriba: si no se alquila, bajala.`:"Bien ubicada."} 22 días o más: ${esc(usd(q.l))}.${mk&&mk.n?(mk.n===1?`<br>Locales: solo encontré a <b>${esc(mk.lo.n)}</b>, ${esc(usd(mk.lo.v))}`:`<br>Locales: más barata <b>${esc(mk.lo.n)}</b> ${esc(usd(mk.lo.v))} · más cara <b>${esc(mk.hi.n)}</b> ${esc(usd(mk.hi.v))}`):""}${mk&&mk.ch!=null?`<br>Cadenas grandes (${mk.nc}): mitad del precio en ${esc(usd(mk.ch))}`:""}</p>`
+    ${q&&s?`<div class="tnum"><div><small>${EXT?"Tu final":"Cobrás"}</small><b>${esc(usd(q.d))}</b></div><div><small>Sugerida</small><b class="sg">${esc(usd(s.v))}</b></div><div><small>Rango</small><span>${esc(usd(s.lo))}–${esc(usd(s.hi))}</span></div></div>${tBar(q.d,s)}
+    <p class="tmk">${EXT?`En HQ hoy: <b>${esc(usd(q.w))}</b>. ${webFor(s.v)>0?`Para llegar a la sugerida, poné <b>${esc(usd(webFor(s.v)))}</b> en HQ.`:`Aunque pongas $0 en HQ tu final queda en ${esc(usd(LOOPF(0)))}: tus cargos obligatorios ya superan la sugerida.`}<br>`:""}${v==="mb"||v==="b"?`Podés subir ${esc(usd(s.v-q.d))} por día.`:v==="mc"||v==="c"?`Estás ${esc(usd(q.d-s.v))} arriba: si no se alquila, bajala.`:"Bien ubicada."} 22 días o más: ${esc(usd(q.l))}.${mk&&mk.n?(mk.n===1?`<br>Locales: solo encontré a <b>${esc(mk.lo.n)}</b>, ${esc(usd(mk.lo.v))}`:`<br>Locales: más barata <b>${esc(mk.lo.n)}</b> ${esc(usd(mk.lo.v))} · más cara <b>${esc(mk.hi.n)}</b> ${esc(usd(mk.hi.v))}`):""}${mk&&mk.ch!=null?`<br>Cadenas grandes (${mk.nc}): mitad del precio en ${esc(usd(mk.ch))}`:""}</p>`
     :`<p class="tmk">${q?"Todavía no hay tarifa sugerida para esta fecha.":"Esta fecha no está cargada en HQ."}</p>`}</div>`).join("")}</div>`;
   const up=rows.filter(r=>r.v==="mb"||r.v==="b"),dn=rows.filter(r=>r.v==="mc"||r.v==="c");
   if(up.length||dn.length)h+=`<div class="rc tadv"><b>En resumen</b><ul class="lst">${up.length?`<li><span>Podés subir en <b>${up.map(r=>esc(TCN[r.c.k]+(r.c.k==="suv_grande"?" ("+TSH[r.c.n]+")":""))).join(", ")}</b>: estás por debajo de la sugerida y seguirías dentro del mercado.</span></li>`:""}${dn.length?`<li><span>Estás arriba en <b>${dn.map(r=>esc(TCN[r.c.k]+(r.c.k==="suv_grande"?" ("+TSH[r.c.n]+")":""))).join(", ")}</b>: si esos autos no se están reservando, bajalos a la sugerida.</span></li>`:""}${pc&&pc.est==="atr"?`<li>Vas atrasado con la ocupación de ${esc(MES[m-1].toLowerCase())}: antes de bajar, probá el repechaje de presupuestos (en Consejos).</li>`:""}</ul></div>`;
-  h+=`<p class="note" style="margin:8px 0 0">Todo es por día y sin impuestos. "Cobrás" es tu tarifa web de 1 a 7 días en HQ. La barra muestra el rango sugerido (gris), la sugerida (línea verde) y tu tarifa (punto). ${e?`Mercado: búsqueda del ${esc(fdate(e.search.from))} (${nd} día${nd===1?"":"s"}) en KAYAK, en precio equivalente sin impuestos. La sugerida se arma con las rentadoras locales (tu competencia directa) con ★ 4,0 o más y 100 reseñas; las cadenas grandes (Hertz, Avis, Enterprise…) se muestran aparte como referencia porque cobran bastante más.`:""}</p>`;
+  h+=`<p class="note" style="margin:8px 0 0">${EXT?`Todo es <b>precio final por día</b>: con impuestos, cargos obligatorios, seguro básico y peajes (como lo paga un turista sin seguro de EE.UU.). "Tu final" es tu tarifa de HQ de 1 a 7 días más tus $${loopFix().d.toFixed(2).replace(".",",")} de cargos por día y el ${Math.round(loopFix().t*100)}% de impuesto. Lo que suma cada competidora está en la solapa Extras.`:`Todo es por día y sin impuestos. "Cobrás" es tu tarifa web de 1 a 7 días en HQ.`} La barra muestra el rango sugerido (gris), la sugerida (línea verde) y tu tarifa (punto). ${e?`Mercado: búsqueda del ${esc(fdate(e.search.from))} (${nd} día${nd===1?"":"s"}) en KAYAK${EXT?", llevada a precio final con los extras de cada rentadora":", en precio equivalente sin impuestos"}. La sugerida se arma con las rentadoras locales (tu competencia directa) con ★ 4,0 o más y 100 reseñas; las cadenas grandes (Hertz, Avis, Enterprise…) se muestran aparte como referencia porque cobran bastante más.`:""}</p>`;
   return h}
 function fixHtml(R,CL){const I=[];
   for(const c of CL)for(const r of c.r){let a=r[0];while(a<=r[1]){const y=+a.slice(0,4),m=+a.slice(5,7),me=`${y}-${String(m).padStart(2,"0")}-${String(dim(y,m)).padStart(2,"0")}`,b=r[1]<me?r[1]:me;
-    const mid=isoAdd(a,Math.floor((pd(b)-pd(a))/864e5/2)),s=sugAt(R,c.k,mid),v=s?tarV(r[2],s):null,n=(pd(b)-pd(a))/864e5+1;
-    if(v==="mb"||v==="mc")I.push({c,a,b,l:r[2],s,v,sc:Math.abs(r[2]-s.v)*n});a=isoAdd(b,1)}}
+    const mid=isoAdd(a,Math.floor((pd(b)-pd(a))/864e5/2)),s=sugAt(R,c.k,mid),v=s?tarV(EXT?LOOPF(r[2]):r[2],s):null,n=(pd(b)-pd(a))/864e5+1;
+    {const lf=EXT?LOOPF(r[2]):r[2];if(v==="mb"||v==="mc")I.push({c,a,b,l:lf,s,v,sc:Math.abs(lf-s.v)*n})}a=isoAdd(b,1)}}
   if(!I.length)return"";const G={};for(const x of I){const k=x.a+"|"+x.b+"|"+x.v;(G[k]=G[k]||{a:x.a,b:x.b,v:x.v,sc:0,L:[]}).L.push(x);G[k].sc+=x.sc}
   const T=Object.values(G).sort((x,y)=>y.sc-x.sc),mc=T.filter(g=>g.v==="mc").slice(0,2),S=[...T.filter(g=>g.v==="mb").slice(0,6-mc.length),...mc].sort((x,y)=>y.sc-x.sc);
   const nm=x=>TCN[x.c.k]+(x.c.k==="suv_grande"?" ("+TSH[x.c.n]+")":"");
-  return `<div class="rsec"><h2>Lo primero que corregiría</h2><p class="sub">Los períodos donde más plata se pierde: por quedarte muy abajo (dejás de ganar) o muy arriba (el auto no sale). Tocá uno para verlo en detalle.</p><div class="rc tfix">${S.map(g=>{const P=g.L[0].s.P;return `<button type="button" class="tfi" data-td="${g.a}"><span class="tv ${g.v}">${TVL[g.v]}</span><span><b>${esc(tShort(g.a,g.b))}${P.length?" · "+esc(P[0].t.split(" (")[0]):""}</b><br>${g.L.length>=3?`<small class="tfl">${g.L.map(x=>`${esc(nm(x))} ${esc(usd(Math.round(x.l)))} → ${esc(usd(x.s.v))}`).join(" · ")}</small>`:g.L.map(x=>`${esc(nm(x))}: cobrás ${esc(usd(x.l))}, sugerida ${esc(usd(x.s.v))}`).join("<br>")}</span></button>`}).join("")}</div></div>`}
+  return `<div class="rsec"><h2>Lo primero que corregiría</h2><p class="sub">Los períodos donde más plata se pierde: por quedarte muy abajo (dejás de ganar) o muy arriba (el auto no sale). Tocá uno para verlo en detalle.</p><div class="rc tfix">${S.map(g=>{const P=g.L[0].s.P;return `<button type="button" class="tfi" data-td="${g.a}"><span class="tv ${g.v}">${TVL[g.v]}</span><span><b>${esc(tShort(g.a,g.b))}${P.length?" · "+esc(P[0].t.split(" (")[0]):""}</b><br>${g.L.length>=3?`<small class="tfl">${g.L.map(x=>`${esc(nm(x))} ${esc(usd(Math.round(x.l)))} → ${esc(usd(x.s.v))}`).join(" · ")}</small>`:g.L.map(x=>`${esc(nm(x))}: ${EXT?"tu final":"cobrás"} ${esc(usd(x.l))}, sugerida ${esc(usd(x.s.v))}`).join("<br>")}</span></button>`}).join("")}</div></div>`}
 function planHtml(R,CL){const hasta=TAR.hasta||"2027-12-31",cap=t=>t[0].toUpperCase()+t.slice(1);
   const rows=Array.from({length:12},(_,i)=>i+1).map(m=>{const y=2027,a=`${y}-${String(m).padStart(2,"0")}-01`,b=`${y}-${String(m).padStart(2,"0")}-${String(dim(y,m)).padStart(2,"0")}`,M=RECO.months.find(x=>x.m===m),lvl=M?.lvl||3;
-    const cells=CL.map(c=>{const V=[];for(const r of c.r)if(r[1]>=a&&r[0]<=b)V.push(r[2]);const s=sugAt(R,c.k,`${y}-${String(m).padStart(2,"0")}-15`,true);if(!V.length||!s)return `<td>·</td>`;
+    const cells=CL.map(c=>{const V=[];for(const r of c.r)if(r[1]>=a&&r[0]<=b)V.push(EXT?LOOPF(r[2]):r[2]);const s=sugAt(R,c.k,`${y}-${String(m).padStart(2,"0")}-15`,true);if(!V.length||!s)return `<td>·</td>`;
       const mn=Math.min(...V),mx=Math.max(...V),avg=(mn+mx)/2,v=tarV(avg,s);return `<td class="tc ${v}"><b>${esc(usd(Math.round(mn)))}${mx-mn>=1?"–"+esc(usd(Math.round(mx))):""}</b><small>→ ${esc(usd(s.v))}</small></td>`}).join("");
     const pk=(RECO.picos||[]).filter(p=>p.f&&+p.f.slice(5,7)===m);
     return `<tr data-td="${a}" class="${a>hasta?"na":""}"><th><b>${esc(cap(MES[m-1]).slice(0,3))}</b><span class="lv" title="Demanda ${lvl} de 5">${[1,2,3,4,5].map(i=>`<i class="${i<=lvl?"on":""}"></i>`).join("")}</span>${pk.length?`<small>${pk.map(p=>"+"+p.pct+"% "+esc(p.t.split(" (")[0].split(" + ")[0])).join("<br>")}</small>`:""}</th>${cells}</tr>`}).join("");
-  return `<div class="rsec"><h2>El año de un vistazo</h2><p class="sub">Cada celda: lo que cobrás ese mes en HQ (de la más baja a la más alta) y abajo la sugerida. Verde = estás barato, naranja = caro. Las barras del mes son la demanda: cuantas más, más cara la fecha. Tocá un mes para ver el detalle.</p>
+  return `<div class="rsec"><h2>El año de un vistazo</h2><p class="sub">Cada celda: tu precio final ese mes (de la más baja a la más alta) y abajo la sugerida final. Verde = estás barato, naranja = caro. Las barras del mes son la demanda: cuantas más, más cara la fecha. Tocá un mes para ver el detalle.</p>
   <div class="rc" style="overflow-x:auto;padding:10px"><table class="rt tplan"><thead><tr><th>Mes</th>${CL.map(c=>`<th>${esc(TCN[c.k])}<small>${esc(TSH[c.n]||c.n)}</small></th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>
   <div class="tleg"><span class="tv mb">muy barato</span><span class="tv b">barato</span><span class="tv ok">bien</span><span class="tv c">caro</span><span class="tv mc">muy caro</span></div></div>`}
 function renderTar(){const box=$("tarBox");if(!box)return;
@@ -1066,7 +1123,7 @@ function renderRec(){
   $("recBox").innerHTML=h;repBind($("recBox"));
   $("goTar").onclick=()=>setView("tar",true);
 }
-function renderAll(){if(!snaps.length)return;renderAlerts();renderRec();renderTar();renderPromo();syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(agN!=null)renderAg();else if(detI!=null)renderDet()}
+function renderAll(){if(!snaps.length)return;renderAlerts();renderRec();renderTar();renderExt();renderPromo();syncSettings();renderCats();renderHoy();renderRank();renderCmp();renderCal();renderMas();if(agN!=null)renderAg();else if(detI!=null)renderDet()}
 
 /* ---------- Buscador y ficha de rentadora ---------- */
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
@@ -1127,10 +1184,10 @@ function renderAg(){
   if(rows.length){
     const tdv=(R,f,k)=>{if(!R)return `<td class="x">·</td>`;const r=me?null:rk(R.S,k,f,R.v),lo=r&&r.i===1,hi=r&&r.i===r.n&&r.n>1;
       return `<td class="num ${lo?"b":hi?"w":""}">${esc(usd(R.v))}<small style="display:block;font-size:11px;color:var(--mute);font-weight:600">${r?(lo?"la más barata":hi?"la más cara":r.i+"° de "+r.n):""}${R.S!==s?`${r?" · ":""}del ${esc(fsh(R.S.date))}`:""}</small></td>`};
-    const fin1=r=>{const R=r.W||r.K;if(!R)return null;const inc=me?(cfg.loopIncl||{}):r.W?(r.W.x.direct?.incl||{}):kI(r.K.S);return estP(R.v,inc)};
+    const fin1=r=>{const R=r.W||r.K;if(!R)return null;const inc=me?(cfg.loopIncl||{}):r.W?(r.W.x.direct?.incl||{}):kI(r.K.S);return EXT?(me?LOOPF(R.v):finalOf(R.x&&!R.x.me?R.x:{name:n},R.v)):estP(R.v,inc)};
     const sK=!me&&rows.some(r=>r.K),sW=rows.some(r=>r.W);
     h+=`<div class="tw"><table class="tb"><thead><tr><th>Categoría</th>${sK?`<th style="cursor:default">KAYAK</th>`:""}${sW?`<th style="cursor:default">${me?"Tu tarifa":"Su web"}</th>`:""}<th style="cursor:default">Final estimado</th></tr></thead><tbody>${rows.map(r=>`<tr class="${r.k===cat?"me":""}"><td><b>${esc(r.l)}</b></td>${sK?tdv(r.K,kp,r.k):""}${sW?tdv(r.W,me?((x,k)=>x.cats?.[k]??null):dp,r.k):""}<td class="num">${fin1(r)!=null?esc(usd(fin1(r))):"·"}<small style="display:block;font-size:11px;color:var(--mute);font-weight:600">${me?"sobre tu tarifa":r.W?"sobre su web":"sobre KAYAK"}</small></td></tr>`).join("")}</tbody></table></div>`;
-    h+=`<p class="note">${!me&&!sK?"No aparece en KAYAK. ":!me&&!sW?"No se pudo cotizar en su web. ":""}El final estimado suma lo que esa tarifa no incluye: impuestos (7% + $3 por día), seguro ($20 por día) y peajes ($9,99 por día).</p>`;
+    h+=`<p class="note">${!me&&!sK?"No aparece en KAYAK. ":!me&&!sW?"No se pudo cotizar en su web. ":""}${EXT?"El final estimado suma lo que esa rentadora cobra aparte (cargos, seguro básico y peajes): el detalle está en la solapa Extras.":"El final estimado suma lo que esa tarifa no incluye: impuestos (7% + $3 por día), seguro ($20 por día) y peajes ($9,99 por día)."}</p>`;
   } else h+=`<div class="card"><p class="empty">No tenemos precios de esta rentadora en ninguna búsqueda, ni en KAYAK ni en su web.</p></div>`;
   // incluye
   const lw=rows.find(r=>r.W&&!me)?.W;const inc=lw?.x?.direct?.incl;
@@ -1167,6 +1224,7 @@ function renderAg(){
 }
 
 fetch("../data.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  fetch("extras.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){EXT=j;if(snaps.length)renderAll()}}).catch(()=>{});
   fetch("tarifas.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){TAR=j;if(snaps.length)renderTar()}}).catch(()=>{});
   fetch("recos.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){RECO=j;renderRepBan();if(snaps.length){renderRec();renderTar()}}}).catch(()=>{});
   fetch("ocupacion.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j){OCU=j;if(snaps.length)renderTar()}}).catch(()=>{});
