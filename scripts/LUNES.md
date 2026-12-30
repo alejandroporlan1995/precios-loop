@@ -95,6 +95,15 @@ fechas de 3 días o más), y Google de todas las rentadoras.
 - Revisar `ins` (lo que más se repite) si cambió algo importante, y poner `updated` = HOY.
 - Las cadenas grandes llevan `"country": "US"` para ver solo lo que pautan en EE.UU.
 
+## 3c. Tarifas de Loop en HQ (app/tarifas.json) — solo lectura
+- Abrir https://loop-rent-a-car.us5.hqrentals.app/settings/car-rental/rate-calendar/5 en Chrome. Si pide iniciar sesión, NO escribir la contraseña: registrar alerta (`python3 scripts/alertas.py agregar FECHA sin_datos tarifas web "Loop Rent a Car" "HQ pidió iniciar sesión"`) y seguir; el dueño entra y se reintenta.
+- **Nunca** tocar celdas, Autopilot, Acciones ni guardar nada. Solo se cambia el filtro de vista "Tipo de tarifa" a "RATES WEB".
+- Con JS: elegir la opción "RATES WEB" del select `.rcc-rate-type-filter` (disparar change), esperar 2,5 s y leer el `aria-label` de cada celda de la tabla de 8 filas (`Clase, AAAA-MM-DD: USD min-max`). min = 22+ días, max = 1 a 7 días. Agrupar días seguidos iguales y devolver una línea por clase con separadores " | " y " a " (no usar "=" ni ";", el navegador lo bloquea):
+  `Economy Sedan :: 01-01 a 01-04 21.9 / 36.5 | 01-05 11.81 / 19.69 | ...`
+- Guardar esas líneas en /home/claude/semana/grid.txt y correr `python3 scripts/tarifas_hq.py /home/claude/semana/grid.txt FECHA`.
+- Si el calendario se extiende a 2028, cambiar AN en el script.
+- La solapa "Tarifas 2027" de la app compara esto con las sugeridas; no publicar tarifas internas ("RATES INTERNOS") ni la ocupación de HQ.
+
 ## 4. Cerrar
 
 1. `python3 scripts/alertas.py fin HOY "Actualizado: búsqueda del día, N quincenas y Google de M rentadoras. X alertas."`
