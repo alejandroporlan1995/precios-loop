@@ -802,13 +802,13 @@
    "o": [
     "Primer conductor adicional gratis.",
     "Pagando online: 5% de descuento.",
-    "Su web dice que la reserva online está abierta hasta el 31 de diciembre; para fechas posteriores piden contactarlos."
+    "La lista de autos de su web siempre dice 'desde $28': el precio real de cada fecha aparece recién en el checkout."
    ],
    "f": [
     "https://www.clubsrentalcar.com/en/fleet"
    ],
    "q": "web",
-   "r": "Cotizado hasta el pago (9 al 12 de enero, turista): Midsize $96,30 por 3 días pagando al retirar; con peajes prepagos, $53,45 por día final. La tarifa es fija: Midsize $28, SUV $40, Minivan $55 por día.",
+   "r": "Cotizado hasta el pago (turista). Tarifa base Midsize $28, SUV $40 y Minivan $55 por día de enero a mayo; en fechas clave sube: vacaciones de julio, Art Basel y Navidad Midsize $42,76, SUV $43,79 y Minivan $55 a $64,80; Thanksgiving Midsize $38,66, SUV $48,36 y Minivan $59,43. Final Midsize en temporada baja: $53,45 por día con peajes.",
    "extra": 25.45
   },
   "Senda": {
@@ -834,13 +834,14 @@
    "dep": "Seña para reservar ~15% del total",
    "o": [
     "Si retirás en el parking del aeropuerto pagás el ticket al salir: $10 a $25, una sola vez.",
-    "La lista de autos de su web muestra un precio por día mucho más bajo (Economy $23,50) que el que cobra al pagar: la tarifa real del checkout es $50 por día."
+    "La lista de autos de su web muestra un precio por día mucho más bajo (Economy $23,50) que el que cobra al pagar: la tarifa real del checkout es $50 por día.",
+    "Del 20 al 31 de diciembre su sistema no permite reservar online (pide consultar)."
    ],
    "f": [
     "https://sendarent.com/es/booking"
    ],
    "q": "web",
-   "r": "Cotizado hasta el pago (9 al 12 de enero): Economy $271,47 por 3 días = $90,49 por día final. La tarifa es la misma todo el año (Economy $50, Intermedio $55, SUV $60, Van $65, SUV XL $80, SUV Luxury $110 por día).",
+   "r": "Cotizado hasta el pago (9 al 12 de enero): Economy $271,47 por 3 días = $90,49 por día final. Revisada en todas las fechas clave de 2027: la tarifa es la misma todo el año (Economy $50, Intermedio $55, SUV $60, Van $65, SUV XL $80, SUV Luxury $110 por día).",
    "extra": 40.49
   },
   "Americars": {

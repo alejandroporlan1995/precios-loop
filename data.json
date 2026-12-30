@@ -18165,13 +18165,13 @@
      },
      "direct": {
       "cats": {
-       "intermedio": 28.0,
-       "compacto": 28.0,
-       "grande": 28.0,
-       "suv": 40.0,
-       "van": 55.0
+       "intermedio": 42.76,
+       "compacto": 42.76,
+       "grande": 42.76,
+       "suv": 43.79,
+       "van": 55
       },
-      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
+      "note": "Tarifa por día del checkout de su web para esta fecha (fecha clave: sube sobre la base de $28/$40/$55). Para turistas incluye CDW; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%.",
       "centro": "",
       "incl": {
        "impuestos": false,
@@ -19796,13 +19796,13 @@
      },
      "direct": {
       "cats": {
-       "intermedio": 28.0,
-       "compacto": 28.0,
-       "grande": 28.0,
-       "suv": 40.0,
-       "van": 55.0
+       "intermedio": 42.76,
+       "compacto": 42.76,
+       "grande": 42.76,
+       "suv": 43.79,
+       "van": 55
       },
-      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
+      "note": "Tarifa por día del checkout de su web para esta fecha (fecha clave: sube sobre la base de $28/$40/$55). Para turistas incluye CDW; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%.",
       "centro": "",
       "incl": {
        "impuestos": false,
@@ -25089,13 +25089,13 @@
      },
      "direct": {
       "cats": {
-       "intermedio": 28.0,
-       "compacto": 28.0,
-       "grande": 28.0,
-       "suv": 40.0,
-       "van": 55.0
+       "intermedio": 38.66,
+       "compacto": 38.66,
+       "grande": 38.66,
+       "suv": 48.36,
+       "van": 59.43
       },
-      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
+      "note": "Tarifa por día del checkout de su web para esta fecha (fecha clave: sube sobre la base de $28/$40/$55). Para turistas incluye CDW; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%.",
       "centro": "",
       "incl": {
        "impuestos": false,
@@ -25624,13 +25624,13 @@
      },
      "direct": {
       "cats": {
-       "intermedio": 28.0,
-       "compacto": 28.0,
-       "grande": 28.0,
-       "suv": 40.0,
-       "van": 55.0
+       "intermedio": 42.76,
+       "compacto": 42.76,
+       "grande": 42.76,
+       "suv": 43.79,
+       "van": 64.8
       },
-      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
+      "note": "Tarifa por día del checkout de su web para esta fecha (fecha clave: sube sobre la base de $28/$40/$55). Para turistas incluye CDW; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%.",
       "centro": "",
       "incl": {
        "impuestos": false,
@@ -26171,13 +26171,13 @@
      "cats": {},
      "direct": {
       "cats": {
-       "intermedio": 28.0,
-       "compacto": 28.0,
-       "grande": 28.0,
-       "suv": 40.0,
-       "van": 55.0
+       "intermedio": 42.76,
+       "compacto": 42.76,
+       "grande": 42.76,
+       "suv": 43.79,
+       "van": 64.8
       },
-      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
+      "note": "Tarifa por día del checkout de su web para esta fecha (fecha clave: sube sobre la base de $28/$40/$55). Para turistas incluye CDW; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%.",
       "centro": "",
       "incl": {
        "impuestos": false,
@@ -26954,13 +26954,13 @@
      },
      "direct": {
       "cats": {
-       "intermedio": 28.0,
-       "compacto": 28.0,
-       "grande": 28.0,
-       "suv": 40.0,
-       "van": 55.0
+       "intermedio": 42.76,
+       "compacto": 42.76,
+       "grande": 42.76,
+       "suv": 43.79,
+       "van": 64.8
       },
-      "note": "Tarifa por día de su web (fija todo el año, antes de impuestos). Para turistas incluye CDW con franquicia $1.000; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%: Midsize $53,45 por día final.",
+      "note": "Tarifa por día del checkout de su web para esta fecha (fecha clave: sube sobre la base de $28/$40/$55). Para turistas incluye CDW; al final se suman Florida surcharge ($2 por día), peajes prepagos ($19,95) y 7%.",
       "centro": "",
       "incl": {
        "impuestos": false,
